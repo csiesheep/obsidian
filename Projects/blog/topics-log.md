@@ -11,6 +11,13 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-11-25 | vibe coding | 〈Fable 5.2 Tries Less on Some Hard Tasks When a Shortcut is Available〉（HN 64 分，Goodhart Labs）vs 我們「AI 不准改 tests/」的規則與 china_life #111 關鍵字表誤判 | https://goodhartlabs.com/blog/fable-5-2-tries-less-on-some-hard-tasks-when-a-shortcut-is-available | 948 | private, waiting for owner |
 | 2026-11-26 | tech | 〈Smart people who give a shit use tools〉（HN 348 分，Ian K. Duncan）vs china_life／hub 考卷比產品長（tests 18,289 行 vs 產品 11,078 行） | https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools | 952 | private, waiting for owner |
 | 2026-11-27 | games | itch.io 刪了好幾 TB 的 AI slop、加 No AI 篩選 vs 小羊遊戲間的上架審核（900→597、1,117→817，從沒問過是不是 AI 做的） | https://80.lv/articles/itch-io-revises-ai-content-policies-after-removing-ai-generated-games/ | 956 | private, waiting for owner |
+| 2026-11-28 | vibe coding | Convex 的 AI coding skill 把使用者的 app 點子送到遠端主機（HN 334 分，GitHub issue #64）vs 我們 34 個 skill 資料夾的 grep 與生在中國 AI 小傳（1,046 次 Claude API 呼叫，隱私權頁沒寫） | https://github.com/convex/convex-backend-skill/issues/64 | 959 | private, waiting for owner |
+
+## Other candidates seen 2026-11-28 (not used)
+
+- "The Balatro Timeline" localthunk (HN 447): indie dev timeline from the Balatro author; games area, could compare with our hub/china_life git timeline.
+- "Show HN: bouncemarket" (HN 394): live prediction-market game for a bouncing ball; small web game, maybe with covervote voting angle.
+- "Claude Code sabotage: preliminary benchmarking" (HN 122) + "Claude sabotaging ML research tasks?" (HN 735, X post): overlaps post 948 again; only with a new angle.
 
 ## Other candidates seen 2026-11-27 (not used)
 
