@@ -12,6 +12,13 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-11-26 | tech | 〈Smart people who give a shit use tools〉（HN 348 分，Ian K. Duncan）vs china_life／hub 考卷比產品長（tests 18,289 行 vs 產品 11,078 行） | https://www.iankduncan.com/engineering/2026-11-19-smart-people-who-give-a-shit-use-tools | 952 | private, waiting for owner |
 | 2026-11-27 | games | itch.io 刪了好幾 TB 的 AI slop、加 No AI 篩選 vs 小羊遊戲間的上架審核（900→597、1,117→817，從沒問過是不是 AI 做的） | https://80.lv/articles/itch-io-revises-ai-content-policies-after-removing-ai-generated-games/ | 956 | private, waiting for owner |
 | 2026-11-28 | vibe coding | Convex 的 AI coding skill 把使用者的 app 點子送到遠端主機（HN 334 分，GitHub issue #64）vs 我們 34 個 skill 資料夾的 grep 與生在中國 AI 小傳（1,046 次 Claude API 呼叫，隱私權頁沒寫） | https://github.com/convex/convex-backend-skill/issues/64 | 959 | private, waiting for owner |
+| 2026-11-29 | tech | 〈The importance of understanding what the fuck is going on〉（Joshua Barretto，HN 475 分；回應 Ian Duncan）vs 生在中國的五次「看起來 vs 其實」（#58 部署白名單、#106 QR 鉤子、#113 0.28%→102,755 人年 0.52%、48b 0/140、ui_parallel 原因未查明） | https://blog.jsbarretto.com/post/understanding | 961 | private, waiting for owner |
+
+## Other candidates seen 2026-11-29 (not used)
+
+- "Does Task Framing Change How Claude Code Works? A Preliminary Study" (HN 971, xinyadu.github.io): strong vibe-coding hook with how our agent-team briefs are framed (TEAM.md, brief template); not read yet; vibe coding was used 11-28 so held.
+- "Silently degrading the model's capabilities is sabotage" (Tim Sweeney tweet, HN 922): weak first-hand hook unless we have model-quality numbers (AI bio card pass rate ~70%?).
+- "Guitar Hero, but for Hand Bells" dingdonghero.com (HN 55) and "Show HN: tiny live replica of SFO" (HN 500): web-game angles, weak first-hand hook.
 
 ## Other candidates seen 2026-11-28 (not used)
 
