@@ -319,8 +319,13 @@ date,account,platform,followers,followers_delta,posts,views,views_7d,nonfollower
 2026-11-29,csiesheep.games,Facebook,5,-1,5,,,,,,2,1,0,,,,Business Suite 追蹤者 5；D 日尚未結算
 2026-11-29,csiesheep.games,Threads,63,0,4,,,,,,11,5,13,,,,"近期 8,004 views；無 insights 日數字；IG csiesheep.games 已移除不收"
 2026-11-29,csiesheep.games,YouTube,4,0,3,,,,,,,,0,,,,28天 views 4.1K；單日沒讀
-2026-11-29,gui.chang.shi,Facebook,105,0,0,,,,,,,,0,,,,30天追蹤 105；D 日（太平洋）尚未結算，D-1 在 backfill
+2026-11-29,gui.chang.shi,Facebook,105,0,0,79,,99.1,,,,,0,,,,30天追蹤 105；D 日（太平洋）尚未結算，D-1 在 backfill
 2026-11-29,gui.chang.shi,Instagram,411,3,0,,3930,70.6,504,1,,,11,,,,"7天 viewers 1,462；30天 views 25,961；回覆數依 progress log 約數；7 天 Reel（D-6）當天沒發 Reel，略過"
 2026-11-29,gui.chang.shi,Pinterest,1,0,0,,,,,,,,0,,,,月瀏覽 48.7k；沒發新故事板
 2026-11-29,gui.chang.shi,Threads,110,5,0,,,,,,,,18,,,,"30天 views 546,694、淨追蹤 +103；單日沒有數字；回覆數依 progress log 約數"
-2026-11-29,gui.chang.shi,YouTube,19,0,0,,,,,,,,0,,,,28天 views 6.7K；單日表格頁 Oops，D-1 由概覽圖讀
+2026-11-29,gui.chang.shi,YouTube,19,0,0,4,,,,,,,0,,,,28天 views 6.7K；單日表格頁 Oops，D-1 由概覽圖讀
+2026-11-30,gui.chang.shi,Facebook,105,0,0,,,99.1,,,,,0,,,,30天瀏覽 4.1 萬；D 日（太平洋）尚未結算，D-1 在 backfill
+2026-11-30,gui.chang.shi,Instagram,415,4,0,,3684,70.1,523,,,,15,,,,"7天 viewers 1,351、互動 99；連結點擊洞察頁沒列；回覆數依 engagement 檔約數；7 天 Reel（D-6=11/24 第 62 首）已記 scorecard"
+2026-11-30,gui.chang.shi,Pinterest,1,0,0,,,,,,,,0,,,,月瀏覽 49k；沒發新故事板
+2026-11-30,gui.chang.shi,Threads,113,3,0,,,,,,,,24,,,,"30天 views 556,748、淨追蹤 +103；單日沒有數字；回覆數依 engagement 檔約數"
+2026-11-30,gui.chang.shi,YouTube,19,0,0,,,,,,,,0,,,,28天 views 6.7K、訂閱 +15；單日表格頁空白，D-1 由概覽圖末值讀
