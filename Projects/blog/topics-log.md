@@ -13,6 +13,13 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-11-27 | games | itch.io 刪了好幾 TB 的 AI slop、加 No AI 篩選 vs 小羊遊戲間的上架審核（900→597、1,117→817，從沒問過是不是 AI 做的） | https://80.lv/articles/itch-io-revises-ai-content-policies-after-removing-ai-generated-games/ | 956 | private, waiting for owner |
 | 2026-11-28 | vibe coding | Convex 的 AI coding skill 把使用者的 app 點子送到遠端主機（HN 334 分，GitHub issue #64）vs 我們 34 個 skill 資料夾的 grep 與生在中國 AI 小傳（1,046 次 Claude API 呼叫，隱私權頁沒寫） | https://github.com/convex/convex-backend-skill/issues/64 | 959 | private, waiting for owner |
 | 2026-11-29 | tech | 〈The importance of understanding what the fuck is going on〉（Joshua Barretto，HN 475 分；回應 Ian Duncan）vs 生在中國的五次「看起來 vs 其實」（#58 部署白名單、#106 QR 鉤子、#113 0.28%→102,755 人年 0.52%、48b 0/140、ui_parallel 原因未查明） | https://blog.jsbarretto.com/post/understanding | 961 | private, waiting for owner |
+| 2026-11-30 | games | LocalThunk〈The Balatro Timeline〉（HN 581 分，2026-11-26 重投）vs 生在中國第一天上線（1,333 commits／17 天；每日玩家 10-23 347 → 11-29 55） | https://localthunk.com/blog/balatro-timeline-3aarh | — | draft 25 saved, NOT uploaded (Chrome lock busy twice; email sent); next run Step 0 uploads it |
+
+## Other candidates seen 2026-11-30 (not used)
+
+- "Self-hosted software development factory" kudmitry.com (HN 246): strong agent-team hook (our TEAM.md / peer worktrees); vibe coding area, held for rotation; not read yet.
+- "The Math Behind Counter-Strike Surfing" (HN 409) and "Sudoku's Hidden Rule" (HN 337): game-math essays; weak first-hand hook unless tied to china_life engine numbers.
+- "Claude and I found a dwarf planet candidate" (HN 430): AI-as-collaborator story; possible angle with our checker/falsify workflow.
 
 ## Other candidates seen 2026-11-29 (not used)
 
