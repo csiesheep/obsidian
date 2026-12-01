@@ -324,11 +324,19 @@ date,account,platform,followers,followers_delta,posts,views,views_7d,nonfollower
 2026-11-29,gui.chang.shi,Pinterest,1,0,0,,,,,,,,0,,,,月瀏覽 48.7k；沒發新故事板
 2026-11-29,gui.chang.shi,Threads,110,5,0,,,,,,,,18,,,,"30天 views 546,694、淨追蹤 +103；單日沒有數字；回覆數依 progress log 約數"
 2026-11-29,gui.chang.shi,YouTube,19,0,0,4,,,,,,,0,,,,28天 views 6.7K；單日表格頁 Oops，D-1 由概覽圖讀
-2026-11-30,csiesheep.games,Facebook,4,-1,5,,,99.6,,,1,0,0,,,,30天瀏覽 1.4 萬；D 日（太平洋）尚未結算，D-1 在 backfill；貼文時間為太平洋
+2026-11-30,csiesheep.games,Facebook,4,-1,5,450,,99.7,,,1,0,0,,,,30天瀏覽 1.4 萬；D 日（太平洋）尚未結算，D-1 在 backfill；貼文時間為太平洋
 2026-11-30,csiesheep.games,Threads,63,0,4,,,,,,9,3,10,,,,"30天 views 9,032、淨追蹤 +7；單日沒有數字；帳號 handle 現為 @csiesheep；回覆數依 engagement 檔約數；IG 已移除不收"
-2026-11-30,csiesheep.games,YouTube,4,0,3,,,,,,,,0,,,,28天 views 3.9K、訂閱 +1；單日表格頁空白，D-1 由概覽圖末值讀
-2026-11-30,gui.chang.shi,Facebook,105,0,0,,,99.1,,,,,0,,,,30天瀏覽 4.1 萬；D 日（太平洋）尚未結算，D-1 在 backfill
+2026-11-30,csiesheep.games,YouTube,4,0,3,3,,,,,,,0,,,,28天 views 3.9K、訂閱 +1；單日表格頁空白，D-1 由概覽圖末值讀
+2026-11-30,gui.chang.shi,Facebook,105,0,0,614,,99.1,,,,,0,,,,30天瀏覽 4.1 萬；D 日（太平洋）尚未結算，D-1 在 backfill
 2026-11-30,gui.chang.shi,Instagram,415,4,0,,3684,70.1,523,,,,15,,,,"7天 viewers 1,351、互動 99；連結點擊洞察頁沒列；回覆數依 engagement 檔約數；7 天 Reel（D-6=11/24 第 62 首）已記 scorecard"
 2026-11-30,gui.chang.shi,Pinterest,1,0,0,,,,,,,,0,,,,月瀏覽 49k；沒發新故事板
 2026-11-30,gui.chang.shi,Threads,113,3,0,,,,,,,,24,,,,"30天 views 556,748、淨追蹤 +103；單日沒有數字；回覆數依 engagement 檔約數"
-2026-11-30,gui.chang.shi,YouTube,19,0,0,,,,,,,,0,,,,28天 views 6.7K、訂閱 +15；單日表格頁空白，D-1 由概覽圖末值讀
+2026-11-30,gui.chang.shi,YouTube,19,0,0,4,,,,,,,0,,,,28天 views 6.7K、訂閱 +15；單日表格頁空白，D-1 由概覽圖末值讀
+2026-12-01,csiesheep.games,Facebook,4,0,5,,,99.7,,,0,0,0,,,,30天瀏覽者 1.1 萬；追蹤數沿用頁面的追蹤者 4；D 日（太平洋）尚未結算，D-1 在 backfill
+2026-12-01,csiesheep.games,Threads,64,1,4,,,99.5,,,8,4,10,,,,"30天 views 11,047、淨追蹤 +7；單日沒有數字；回覆數依 engagement 檔；IG 已移除不收"
+2026-12-01,csiesheep.games,YouTube,4,0,3,,,,,,,,0,,,,28天 views 4.0K、訂閱 +1；D 日未結算，D-1 由概覽圖末值讀
+2026-12-01,gui.chang.shi,Facebook,105,0,3,,,99.1,,,,,0,,,,30天瀏覽者 3.5 萬、淨追蹤 +104；追蹤數頁面只給淨追蹤，沿用 105；D 日（太平洋）尚未結算
+2026-12-01,gui.chang.shi,Instagram,421,6,2,,4170,70.0,610,1,,,30,,,,"7天 viewers 1,545、互動 110；profile_visits 與 link_clicks 為 7 天值；回覆數依 engagement 檔約數；7 天 Reel（D-6=11/25）為第 63 首四集已記過，未重記"
+2026-12-01,gui.chang.shi,Pinterest,1,0,0,,,,,,,,0,,,,月瀏覽 49.3k；沒發新故事板
+2026-12-01,gui.chang.shi,Threads,116,3,3,,,99.98,,,,,9,,,,"30天 views 559,770、淨追蹤 +107；單日沒有數字；回覆數依 engagement 檔約數"
+2026-12-01,gui.chang.shi,YouTube,19,0,1,,,,,,,,0,,,,28天 views 6.7K、訂閱 +15；D-1 由概覽圖末值讀
