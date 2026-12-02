@@ -15,6 +15,13 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-11-29 | tech | 〈The importance of understanding what the fuck is going on〉（Joshua Barretto，HN 475 分；回應 Ian Duncan）vs 生在中國的五次「看起來 vs 其實」（#58 部署白名單、#106 QR 鉤子、#113 0.28%→102,755 人年 0.52%、48b 0/140、ui_parallel 原因未查明） | https://blog.jsbarretto.com/post/understanding | 961 | private, waiting for owner |
 | 2026-11-30 | games | LocalThunk〈The Balatro Timeline〉（HN 581 分，2026-11-26 重投）vs 生在中國第一天上線（1,333 commits／17 天；每日玩家 10-23 347 → 11-29 55） | https://localthunk.com/blog/balatro-timeline-3aarh | 964 | draft 25 written 11-30 (Chrome lock busy twice; email sent); uploaded 2026-12-01 by Step 0 as private, waiting for owner |
 | 2026-12-01 | games | (Step 0) uploaded draft 25 from 2026-11-30, Balatro timeline; no new topic today | https://localthunk.com/blog/balatro-timeline-3aarh | 964 | private, waiting for owner |
+| 2026-12-02 | vibe coding | Simon Willison〈Code-driven AI illustrations are more useful than images from dedicated image models〉（HN 312 分）vs 我們 16 張程式畫的部落格圖表、1,027 張 ComfyUI 水墨畫（219 張重畫過、共 351 次；清代火車、滿籃子、秦漢元衣冠） | https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ | 967 | private, waiting for owner |
+
+## Other candidates seen 2026-12-02 (not used)
+
+- "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses" requesty.ai (HN 423): possible angle with our AI bio card cost (claude-haiku-5-5, cap 1,000/day, tokens_in/out in D1 bios table); not read.
+- "The Bitter Lesson Ate Your AI Factory" zmievsa.org (HN 111): agent-factory critique; pairs with the held "Self-hosted software development factory" candidate and our TEAM.md workflow; not read.
+- "Micromorts – visualizing your chances of dying" (HN 390): risk visualization; games angle with china_life death-cause stats; not read.
 
 ## Other candidates seen 2026-11-30 (not used)
 
