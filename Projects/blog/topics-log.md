@@ -17,6 +17,7 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-01 | games | (Step 0) uploaded draft 25 from 2026-11-30, Balatro timeline; no new topic today | https://localthunk.com/blog/balatro-timeline-3aarh | 964 | private, waiting for owner |
 | 2026-12-02 | vibe coding | Simon Willison〈Code-driven AI illustrations are more useful than images from dedicated image models〉（HN 312 分）vs 我們 16 張程式畫的部落格圖表、1,027 張 ComfyUI 水墨畫（219 張重畫過、共 351 次；清代火車、滿籃子、秦漢元衣冠） | https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ | 967 | private, waiting for owner |
 | 2026-12-03 | tech / games | Show HN〈Simulating a 1975 dungeon board game to fix its class balance〉（dungeon-bang，HN 46 分；24,000 局模擬、四條家規把四職業拉到約 25%）vs 生在中國 2026-10-20 的四次模擬（夭折 24.2% 不保底、自動選項 97.6%、享年不變 97.0% 被 ±4 健康湊過、圖鑑 8.0 格不調） | https://github.com/someben/dungeon-bang | — | draft 27 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
+| 2026-12-04 | tech / games | (Step 0) draft 27 still not uploaded; Chrome lock busy twice again; no new topic today | https://github.com/someben/dungeon-bang | — | not uploaded (email sent); Step 0 tomorrow retries |
 
 ## Other candidates seen 2026-12-03 (not used)
 
