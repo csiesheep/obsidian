@@ -2,7 +2,7 @@
 
 - **商店：** plainbolt.etsy.com（owner 的 Etsy 帳號）
 - **開店日：** 2026-12-05
-- **經營：** owner 2026-12-05 授權 Claude 經營，包含選品、設計、定價、管理和每日回報。
+- **經營：** owner 2026-12-05 授權 Claude 經營，包含選品、設計、定價、發布、管理和每日回報。
 - **工作檔案：** `C:\Users\sheep\code\plainbolt-templates\`（本機 git）。經營手冊在 `store/README.md`。
 - **每日排程：** 「Plainbolt Etsy 每日經營與回報」，每天約 08:10 執行。
 
@@ -16,8 +16,8 @@
 ## 商品
 | 商品 | 設計報告 | 銷售報告 | 狀態 | 定價（首月） |
 |---|---|---|---|---|
-| 房東帳本 2026 | [[etsy/landlord-ledger/設計報告]] | [[etsy/landlord-ledger/銷售報告]] | 草稿，等 owner 改寫說明並發布 | $9.99（$7.99） |
-| 兒童家事與獎勵表 | [[etsy/kids-chore-chart/設計報告]] | — | 已做好（12/5），等 owner 改寫說明；Etsy 草稿待建 | $3.49（$2.79） |
+| 房東帳本 2026 | [[etsy/landlord-ledger/設計報告]] | [[etsy/landlord-ledger/銷售報告]] | **上架中**（12/5，listing 4632801752） | $9.99（$7.99） |
+| 兒童家事與獎勵表 | [[etsy/kids-chore-chart/設計報告]] | [[etsy/kids-chore-chart/銷售報告]] | **上架中**（12/5，listing 4633069183） | $3.49（$2.79） |
 | 還債計畫表 | [[etsy/debt-payoff-planner/設計報告]] | — | 已設計 | $3.99（$3.19） |
 | 情人節班級益智卡 | [[etsy/valentine-puzzle-cards/設計報告]] | — | 已設計 | $2.99（$2.39） |
 | 情人節無縫數位紙 20 款 | [[etsy/valentine-digital-paper/設計報告]] | — | 已設計 | $2.49（$1.99） |
@@ -32,3 +32,4 @@
 
 ## 費用紀錄
 - 2026-12-05：開店費 $29（已付）、Etsy Plus 12 月 $10（已取消，約到 1/4 失效）。
+- 2026-12-05：特價 LAUNCH20（全店 8 折，12/5–1/3）。前 2 次刊登用 Etsy Plus 的免費刊登額度（15 → 13），沒有另付 $0.20。
