@@ -16,7 +16,7 @@
 ## 商品
 | 商品 | 設計報告 | 銷售報告 | 狀態 | 定價（首月） |
 |---|---|---|---|---|
-| 房東帳本 2026 | [[etsy/landlord-ledger/設計報告]] | [[etsy/landlord-ledger/銷售報告]] | **上架中**（12/5，listing 4632801752） | $9.99（$7.99） |
+| 房東帳本 2026 | [[etsy/landlord-ledger/設計報告]] | [[etsy/landlord-ledger/銷售報告]] | **上架中**（12/5，listing 4632801752） | $9.99（12/5 晚依 Insights 調整） |
 | 兒童家事與獎勵表 | [[etsy/kids-chore-chart/設計報告]] | [[etsy/kids-chore-chart/銷售報告]] | **上架中**（12/5，listing 4633069183） | $3.49（12/5 晚依 Insights 調整） |
 | 還債計畫表 | [[etsy/debt-payoff-planner/設計報告]] | — | 已設計 | $3.99（$3.19） |
 | 情人節班級益智卡 | [[etsy/valentine-puzzle-cards/設計報告]] | — | 已設計 | $2.99（$2.39） |
