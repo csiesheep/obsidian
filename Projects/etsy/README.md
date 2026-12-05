@@ -18,6 +18,11 @@
 |---|---|---|---|---|
 | 房東帳本 2026 | [[etsy/landlord-ledger/設計報告]] | [[etsy/landlord-ledger/銷售報告]] | **上架中**（12/5，listing 4632801752） | $9.99（12/5 晚依 Insights 調整） |
 | 兒童家事與獎勵表 | [[etsy/kids-chore-chart/設計報告]] | [[etsy/kids-chore-chart/銷售報告]] | **上架中**（12/5，listing 4633069183） | $3.49（12/5 晚依 Insights 調整） |
+| 兒童閱讀紀錄可列印組 | [[etsy/kids-reading-log/設計報告]] | [[etsy/kids-reading-log/銷售報告]] | **上架中**（12/5，listing 4633271871） | $3.49 |
+| 存錢挑戰可列印組 | [[etsy/savings-challenge/設計報告]] | [[etsy/savings-challenge/銷售報告]] | **上架中**（12/5，listing 4633279324） | $2.49 |
+| 小型企業記帳表 2026 | [[etsy/business-bookkeeping/設計報告]] | [[etsy/business-bookkeeping/銷售報告]] | **上架中**（12/5，listing 4633276431） | $5.99 |
+| 婚禮預算表 | [[etsy/wedding-budget/設計報告]] | [[etsy/wedding-budget/銷售報告]] | **上架中**（12/5，listing 4633282975） | $3.99 |
+| 債務清償規劃表 | [[etsy/debt-payoff/設計報告]] | [[etsy/debt-payoff/銷售報告]] | **上架中**（12/5，listing 4633289146） | $3.99 |
 | 還債計畫表 | [[etsy/debt-payoff-planner/設計報告]] | — | 已設計 | $3.99（$3.19） |
 | 情人節班級益智卡 | [[etsy/valentine-puzzle-cards/設計報告]] | — | 已設計 | $2.99（$2.39） |
 | 情人節無縫數位紙 20 款 | [[etsy/valentine-digital-paper/設計報告]] | — | 已設計 | $2.49（$1.99） |
