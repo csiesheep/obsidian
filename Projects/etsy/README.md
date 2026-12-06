@@ -23,6 +23,7 @@
 | 小型企業記帳表 2026 | [[etsy/business-bookkeeping/設計報告]] | [[etsy/business-bookkeeping/銷售報告]] | **上架中**（12/5，listing 4633276431） | $5.99 |
 | 婚禮預算表 | [[etsy/wedding-budget/設計報告]] | [[etsy/wedding-budget/銷售報告]] | **上架中**（12/5，listing 4633282975） | $3.99 |
 | 債務清償規劃表 | [[etsy/debt-payoff/設計報告]] | [[etsy/debt-payoff/銷售報告]] | **上架中**（12/5，listing 4633289146） | $3.99 |
+| 拼貼手帳素材包 | [[etsy/junk-journal-kit/設計報告]] | [[etsy/junk-journal-kit/銷售報告]] | **上架中**（12/5，listing 4633384504） | $3.99 |
 | 還債計畫表 | [[etsy/debt-payoff-planner/設計報告]] | — | 已設計 | $3.99（$3.19） |
 | 情人節班級益智卡 | [[etsy/valentine-puzzle-cards/設計報告]] | — | 已設計 | $2.99（$2.39） |
 | 情人節無縫數位紙 20 款 | [[etsy/valentine-digital-paper/設計報告]] | — | 已設計 | $2.49（$1.99） |
