@@ -26,7 +26,7 @@
 | 拼貼手帳素材包 | [[etsy/junk-journal-kit/設計報告]] | [[etsy/junk-journal-kit/銷售報告]] | **上架中**（12/5，listing 4633384504） | $3.99 |
 | 聖誕禮物標籤 | [[etsy/christmas-gift-tags/設計報告]] | [[etsy/christmas-gift-tags/銷售報告]] | **上架中**（12/5，listing 4633424748） | $1.99 |
 | 數位手帳貼紙組 | [[etsy/planner-stickers/設計報告]] | [[etsy/planner-stickers/銷售報告]] | **上架中**（12/5，listing 4633475451） | $2.99 |
-| 兒童聖誕著色頁 | [[etsy/christmas-coloring/設計報告]] | [[etsy/christmas-coloring/銷售報告]] | **暫停重畫**（listing 4633439301） | $1.99 |
+| 兒童聖誕著色頁 | [[etsy/christmas-coloring/設計報告]] | [[etsy/christmas-coloring/銷售報告]] | **停產**（下架，listing 4633439301） | $1.99 |
 | 還債計畫表 | [[etsy/debt-payoff-planner/設計報告]] | — | 已設計 | $3.99（$3.19） |
 | 情人節班級益智卡 | [[etsy/valentine-puzzle-cards/設計報告]] | — | 已設計 | $2.99（$2.39） |
 | 情人節無縫數位紙 20 款 | [[etsy/valentine-digital-paper/設計報告]] | — | 已設計 | $2.49（$1.99） |
