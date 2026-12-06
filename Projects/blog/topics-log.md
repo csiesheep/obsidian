@@ -19,6 +19,13 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-03 | tech / games | Show HN〈Simulating a 1975 dungeon board game to fix its class balance〉（dungeon-bang，HN 46 分；24,000 局模擬、四條家規把四職業拉到約 25%）vs 生在中國 2026-10-20 的四次模擬（夭折 24.2% 不保底、自動選項 97.6%、享年不變 97.0% 被 ±4 健康湊過、圖鑑 8.0 格不調） | https://github.com/someben/dungeon-bang | — | draft 27 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
 | 2026-12-04 | tech / games | (Step 0) draft 27 still not uploaded; Chrome lock busy twice again; no new topic today | https://github.com/someben/dungeon-bang | — | not uploaded (email sent); Step 0 tomorrow retries |
 | 2026-12-05 | tech / games | (Step 0) uploaded draft 27 from 2026-12-03, dungeon-bang 24,000-game simulation vs china_life four simulations; no new topic today | https://github.com/someben/dungeon-bang | 976 | private, waiting for owner |
+| 2026-12-06 | vibe coding | Arjun Kumar〈The bitter lesson for agent memory〉（HN 404 分）vs 我們的 20 則 AI 記憶筆記（1 則沒進索引）與 topics-log 摘要過期（12 篇私人草稿裡 931、946、956、959、967 已公開） | https://hatchery.build/blog/the-bitter-lesson-for-agent-memory | — | draft 28 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
+
+## Other candidates seen 2026-12-06 (not used)
+
+- "Your Attention Costs $100k" tornikeo.com (HN 1189, 483 comments): viral AI launches on X are bought via agency Doomers (creator rates, one-hour wave); read in full; promotion angle with our Threads posts (post 861) and game-promote replies.
+- "I gave Claude a $100 drone and some instructions" (HN 247) and "Mistral Vibe: coding agent for chonky codebases" (HN 444): vibe coding; not read.
+- "Local models are good enough now" potluria.com (new, 15 pts): pairs with our local ComfyUI pipeline; not read.
 
 ## Other candidates seen 2026-12-03 (not used)
 
@@ -79,14 +86,3 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 - "Show HN: I built a game where you are an LLM's subagent" worker755 (HN 341): strong hook with our orchestrator and checker workflow, but overlaps post 931 on managing AI; use a new angle such as "how often is the manager wrong".
 - "GLM-5.4" (HN 415) and "Beginner's Guide to Local AI" (HN 608): possible local-model angle with our ComfyUI pipeline; not checked yet.
 
-## Other candidates seen 2026-11-22 (not used)
-
-- "Exponential Behavior in Magic: The Gathering" (HN 112): game design essay; weak first-hand hook (china_life event balance).
-- "87% of the Anthropic power will come from gas/coal in 2028" (HN 285, 388 comments): AI energy; no first-hand material.
-- Simon Willison 2026-10-28 "vibe game development" inflection point: good AI-coding angle with our hub/china_life workflow; not covered yet.
-
-## Other candidates seen 2026-11-21 (not used)
-
-- Slopstrap, a joke CSS framework that makes a site look vibe-coded (HN 564 pts). Our angle would be "what do our own game pages look like" — only 1 first-hand hook, keep for later.
-- "Language Models Can Rewrite Their Own Weights" (HN 467), "ClawDOS: AI coding agent for DOS" (HN 138): no first-hand material, dropped.
-- Math/Riemann news, Nasdaq/AI sell-off: not our area.
