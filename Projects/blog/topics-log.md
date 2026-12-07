@@ -20,6 +20,7 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-04 | tech / games | (Step 0) draft 27 still not uploaded; Chrome lock busy twice again; no new topic today | https://github.com/someben/dungeon-bang | — | not uploaded (email sent); Step 0 tomorrow retries |
 | 2026-12-05 | tech / games | (Step 0) uploaded draft 27 from 2026-12-03, dungeon-bang 24,000-game simulation vs china_life four simulations; no new topic today | https://github.com/someben/dungeon-bang | 976 | private, waiting for owner |
 | 2026-12-06 | vibe coding | Arjun Kumar〈The bitter lesson for agent memory〉（HN 404 分）vs 我們的 20 則 AI 記憶筆記（1 則沒進索引）與 topics-log 摘要過期（12 篇私人草稿裡 931、946、956、959、967 已公開） | https://hatchery.build/blog/the-bitter-lesson-for-agent-memory | — | draft 28 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
+| 2026-12-07 | vibe coding | (Step 0) uploaded draft 28 from 2026-12-06, agent memory vs our AI memory notes and topics-log drift; no new topic today | https://hatchery.build/blog/the-bitter-lesson-for-agent-memory | 981 | private, waiting for owner |
 
 ## Other candidates seen 2026-12-06 (not used)
 
