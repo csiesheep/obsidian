@@ -20,7 +20,7 @@
 | 兒童家事與獎勵表 | [[etsy/kids-chore-chart/設計報告]] | [[etsy/kids-chore-chart/銷售報告]] | **上架中**（12/5，listing 4633069183） | $3.49（12/5 晚依 Insights 調整） |
 | 兒童閱讀紀錄可列印組 | [[etsy/kids-reading-log/設計報告]] | [[etsy/kids-reading-log/銷售報告]] | **上架中**（12/5，listing 4633271871） | $3.49 |
 | 存錢挑戰可列印組 | [[etsy/savings-challenge/設計報告]] | [[etsy/savings-challenge/銷售報告]] | **上架中**（12/5，listing 4633279324） | $2.49 |
-| 小型企業記帳表 2026 | [[etsy/business-bookkeeping/設計報告]] | [[etsy/business-bookkeeping/銷售報告]] | **上架中**（12/5，listing 4633276431） | $5.99 |
+| 小型企業記帳表 2026 | [[etsy/business-bookkeeping/設計報告]] | [[etsy/business-bookkeeping/銷售報告]] | **上架中**（12/5，listing 4633276431）；12/8 改標題 | $5.99 |
 | 婚禮預算表 | [[etsy/wedding-budget/設計報告]] | [[etsy/wedding-budget/銷售報告]] | **上架中**（12/5，listing 4633282975） | $3.99 |
 | 債務清償規劃表 | [[etsy/debt-payoff/設計報告]] | [[etsy/debt-payoff/銷售報告]] | **上架中**（12/5，listing 4633289146） | $3.99 |
 | 拼貼手帳素材包 | [[etsy/junk-journal-kit/設計報告]] | [[etsy/junk-journal-kit/銷售報告]] | **上架中**（12/5，listing 4633384504） | $3.99 |
@@ -28,6 +28,7 @@
 | 數位手帳貼紙組 | [[etsy/planner-stickers/設計報告]] | [[etsy/planner-stickers/銷售報告]] | **上架中**（12/5，listing 4633475451） | $2.99 |
 | 賽博龐克聖誕貼紙 | [[etsy/cyberpunk-xmas-stickers/設計報告]] | [[etsy/cyberpunk-xmas-stickers/銷售報告]] | **上架中**（12/6，listing 4633540488） | $2.99 |
 | Creepmas 恐怖聖誕貼紙 | [[etsy/creepmas-stickers/設計報告]] | [[etsy/creepmas-stickers/銷售報告]] | **上架中**（12/6，listing 4633552969） | $2.99 |
+| 數位貼紙組合包（726 張） | [[etsy/sticker-bundle/設計報告]] | [[etsy/sticker-bundle/銷售報告]] | **上架中**（12/7，listing 4634681629，owner 指名核准） | $5.99 |
 | 兒童聖誕著色頁 | [[etsy/christmas-coloring/設計報告]] | [[etsy/christmas-coloring/銷售報告]] | **停產**（下架，listing 4633439301） | $1.99 |
 | 還債計畫表 | [[etsy/debt-payoff-planner/設計報告]] | — | 已設計 | $3.99（$3.19） |
 | 情人節班級益智卡 | [[etsy/valentine-puzzle-cards/設計報告]] | — | **草稿**（12/6，listing 4633786052），等 owner 核准 | $2.99 入門價 |
@@ -39,10 +40,13 @@
 | 居家托育帳本 | [[etsy/home-daycare-ledger/設計報告]] | — | 已設計 | $9.99（$7.99） |
 | 2027 可列印月曆組 | [[etsy/2027-printable-calendar/設計報告]] | — | **草稿**（12/7，listing 4634547302），等 owner 核准，有時效 | $1.99 入門價（12/7 由 $2.49 下修） |
 | 情侶／夫妻預算表 2027 | [[etsy/couples-budget/設計報告]] | — | **草稿**（12/7，listing 4634551434），等 owner 核准 | $3.99 入門價（12/7 由 $4.49 下修） |
-| 寶寶派對遊戲組 | [[etsy/baby-shower-games/設計報告]] | — | 已設計（12/6） | $2.99 入門價 |
-| 兒童聖誕找字謎組 | [[etsy/christmas-word-search/設計報告]] | — | 已設計（12/7），**下一個建置**，約 12/12 前上架 | $1.99 入門價 |
+| 寶寶派對遊戲組 | [[etsy/baby-shower-games/設計報告]] | — | BUILDBABY | $2.99 入門價 |
+| 兒童聖誕找字謎組 | [[etsy/christmas-word-search/設計報告]] | — | BUILDWS | $1.99 入門價 |
 | 小型企業庫存追蹤表 | [[etsy/inventory-tracker/設計報告]] | — | 已設計（12/7） | $3.99 入門價 |
 | 里程紀錄表 2026–2027 | [[etsy/mileage-log/設計報告]] | — | 已設計（12/7） | $3.49 入門價 |
+| 冬季賓果 100 張 | [[etsy/winter-bingo/設計報告]] | — | 已設計（12/8），下一個建置 | $1.49 入門價 |
+| 打掃排程可列印組 | [[etsy/cleaning-schedule/設計報告]] | — | 已設計（12/8） | $2.49 入門價 |
+| 每月預算表 2027 | [[etsy/monthly-budget/設計報告]] | — | 已設計（12/8），優先度較低 | $2.49 入門價 |
 
 ## 每日回報
 放在 `etsy/daily/YYYY-MM-DD.md`。
