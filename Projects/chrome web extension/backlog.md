@@ -16,7 +16,7 @@ Seeded 2026-12-07 from `C:\Users\sheep\code\plainbolt-ext2\proposal.md` (evidenc
 
 | # | Candidate | Main competitor(s) | Score | Evidence date | Status | Slug / repo | Notes |
 |---|---|---|---|---|---|---|---|
-| 1 | Side-panel notes with version history (Plainbolt Notes) | Sticky Notes 3.8, Note Anywhere | 28 | 2026-12-07 | building | `notes` → [[notes/設計報告]]; repo `C:\Users\sheep\code\plainbolt-notes`; SHA — | recent avg 3.20 / 3.10; "ALL MY NOTES GOT ERASED" (2026-01-29); no host perms; $15 once |
+| 1 | Side-panel notes with version history (Plainbolt Notes) | Sticky Notes 3.8, Note Anywhere | 28 | 2026-12-07 | launch-ready | `notes` → [[notes/設計報告]]; repo `C:\Users\sheep\code\plainbolt-notes`; SHA `761e005` | recent avg 3.20 / 3.10; "ALL MY NOTES GOT ERASED" (2026-01-29); no host perms; $15 once |
 | 2 | Focus / interval timer (Plainbolt Focus) | Focus To-Do (500k, 4.84), Marinara New (20k, 3.23), Otto (60k, `<all_urls>`) | 26 | 2026-12-08 | building | `focus` → [[focus/設計報告]]; repo `C:\Users\sheep\code\plainbolt-focus`; SHA — | Marinara (90k) removed 2026-08-31; Marinara New "Paywalled Stats - for shame." (2026-11-11, 1★); Otto $29/yr, $66 lifetime; no host perms, no tabs; $9 once |
 | 3 | Website blocker / daily time limits | BlockSite, StayFocusd | 24 | 2026-12-04 | researched | | needs site access → design around `declarativeNetRequest` without host perms; LeechBlock NG is free and strong |
 | 4 | Auto refresh | Easy Auto Refresh | 24 | 2026-12-04 | researched | | low pay, strong complaints |
