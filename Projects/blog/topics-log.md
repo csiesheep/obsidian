@@ -21,6 +21,13 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-05 | tech / games | (Step 0) uploaded draft 27 from 2026-12-03, dungeon-bang 24,000-game simulation vs china_life four simulations; no new topic today | https://github.com/someben/dungeon-bang | 976 | private, waiting for owner |
 | 2026-12-06 | vibe coding | Arjun Kumar〈The bitter lesson for agent memory〉（HN 404 分）vs 我們的 20 則 AI 記憶筆記（1 則沒進索引）與 topics-log 摘要過期（12 篇私人草稿裡 931、946、956、959、967 已公開） | https://hatchery.build/blog/the-bitter-lesson-for-agent-memory | — | draft 28 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
 | 2026-12-07 | vibe coding | (Step 0) uploaded draft 28 from 2026-12-06, agent memory vs our AI memory notes and topics-log drift; no new topic today | https://hatchery.build/blog/the-bitter-lesson-for-agent-memory | 981 | private, waiting for owner |
+| 2026-12-08 | tech | Mat Duggan〈So all software is free as in money now?〉（HN 615 分、475 則）vs 生在中國的帳：1,333 commits 前 5 天 916（69%）、之後 27 天 119、最近 17 天 0；AI 小傳卡估每月 $14～$90；玩家 347 → 61 | https://matduggan.com/so-all-software-is-free-as-in-money-now/ | — | draft 29 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
+
+## Other candidates seen 2026-12-08 (not used)
+
+- "Asked coding agents to record the problems while working, they recorded nothing" deepsense.ai (HN 30): strong hook with our peers' reports and orch-checker; vibe coding was used 12-06/07 so held.
+- "Ask HN: Is learning a waste of time?" (HN 831, 733 comments) and "Ask HN: Is AI 'Skill' Irrelevant?" (HN 418): AI and learning; first-hand hook weak unless tied to running the agent team; not read.
+- "They are vibecoding in the field" fig.blue (HN 620): vibe coding; not read.
 
 ## Other candidates seen 2026-12-06 (not used)
 
@@ -81,9 +88,4 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 - "2035 Came Early" fzakaria (HN 454): Linux/Nix in the browser via unkernel (wasm), LLMs pulled Atwood's law forward; weak first-hand hook (our games are plain web pages).
 - "LLM agents work for their parent companies, not for you" (HN 183): possible angle with our agent-team rules on what agents may do; not read yet.
 - itch.io reportedly removing a large volume of AI-generated games (seen in search only, not verified): good fit with our AI-made games if a primary source is found.
-
-## Other candidates seen 2026-11-23 (not used)
-
-- "Show HN: I built a game where you are an LLM's subagent" worker755 (HN 341): strong hook with our orchestrator and checker workflow, but overlaps post 931 on managing AI; use a new angle such as "how often is the manager wrong".
-- "GLM-5.4" (HN 415) and "Beginner's Guide to Local AI" (HN 608): possible local-model angle with our ComfyUI pipeline; not checked yet.
 
