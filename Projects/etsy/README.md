@@ -40,8 +40,8 @@
 | 居家托育帳本 | [[etsy/home-daycare-ledger/設計報告]] | — | 已設計 | $9.99（$7.99） |
 | 2027 可列印月曆組 | [[etsy/2027-printable-calendar/設計報告]] | — | **草稿**（12/7，listing 4634547302），等 owner 核准，有時效 | $1.99 入門價（12/7 由 $2.49 下修） |
 | 情侶／夫妻預算表 2027 | [[etsy/couples-budget/設計報告]] | — | **草稿**（12/7，listing 4634551434），等 owner 核准 | $3.99 入門價（12/7 由 $4.49 下修） |
-| 寶寶派對遊戲組 | [[etsy/baby-shower-games/設計報告]] | — | BUILDBABY | $2.99 入門價 |
-| 兒童聖誕找字謎組 | [[etsy/christmas-word-search/設計報告]] | — | BUILDWS | $1.99 入門價 |
+| 寶寶派對遊戲組 | [[etsy/baby-shower-games/設計報告]] | — | **草稿**（12/8，listing 4635378576），等 owner 改寫 12 行遊戲規則並核准 | $2.99 入門價 |
+| 兒童聖誕找字謎組 | [[etsy/christmas-word-search/設計報告]] | — | **草稿**（12/8，listing 4635371113），等 owner 核准，有時效（約 12/12 前） | $1.99 入門價 |
 | 小型企業庫存追蹤表 | [[etsy/inventory-tracker/設計報告]] | — | 已設計（12/7） | $3.99 入門價 |
 | 里程紀錄表 2026–2027 | [[etsy/mileage-log/設計報告]] | — | 已設計（12/7） | $3.49 入門價 |
 | 冬季賓果 100 張 | [[etsy/winter-bingo/設計報告]] | — | 已設計（12/8），下一個建置 | $1.49 入門價 |
