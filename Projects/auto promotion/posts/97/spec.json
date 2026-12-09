@@ -1,0 +1,81 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/97",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {
+   "title": "檢完消防唸豆干",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/97/src/order.jpg",
+   "crop": [
+    0,
+    640,
+    675,
+    1200
+   ],
+   "lines": [
+    "網頁遊戲《餐廳服務員收銀機點餐模擬器》：85 道台灣小吃飲料",
+    "圖：餐廳服務員收銀機點餐模擬器 遊戲畫面"
+   ]
+  },
+  {
+   "title": "第一位客人：志明",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/97/src/zhiming.jpg",
+   "crop": [
+    20,
+    480,
+    340,
+    740
+   ],
+   "lines": [
+    "消防設備檢查員：「檢查完畢，來享受豆干的幸福！」",
+    "圖：餐廳服務員收銀機點餐模擬器 遊戲畫面"
+   ]
+  },
+  {
+   "title": "點來鹹粥配珍奶",
+   "big": "豆干 0 塊",
+   "lines": [
+    "志明點的是：鹹粥配皮蛋、珍珠奶茶、炸花枝丸",
+    "共 $265，客人付 $1000，找零 $735"
+   ]
+  },
+  {
+   "title": "園藝師阿忠",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/97/src/quote.jpg",
+   "crop": [
+    40,
+    100,
+    640,
+    590
+   ],
+   "lines": [
+    "「值得吃台式雞腿便當慶祝！」點的是蔥油雞腿飯",
+    "圖：餐廳服務員收銀機點餐模擬器 遊戲畫面"
+   ]
+  },
+  {
+   "title": "舞者小月",
+   "big": "炸雞呢？",
+   "lines": [
+    "「練舞後最想來份炸雞！」",
+    "點的是韭菜水餃、冬瓜檸檬、地瓜球"
+   ]
+  },
+  {
+   "title": "雪碧換成可樂",
+   "big": "5.0 → 4.7",
+   "lines": [
+    "客人只給三顆星：",
+    "「似乎有客人指定的餐點漏點了…」"
+   ]
+  },
+  {
+   "title": "更多點了就玩",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": [
+    "games.csiesheep.com",
+    "更多點了就玩的網頁小遊戲，都在小羊遊戲間"
+   ]
+  }
+ ]
+}
