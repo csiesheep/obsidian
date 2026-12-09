@@ -1,0 +1,19 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/95",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {"title": "法典三百一十七", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/95/src/title.jpg", "crop": [0,150,1080,1250],
+   "lines": ["台灣刑事辯護網頁遊戲《無罪推定》", "圖：無罪推定 遊戲畫面"]},
+  {"title": "遊戲內建法典", "big": "317 則", "lines": ["刑訴法 122、刑法 31、國民法官法 10", "釋字與判決 103（遊戲公開程式）"]},
+  {"title": "第一句話就是考題", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/95/src/choice1.jpg", "crop": [0,250,1080,1350],
+   "lines": ["說「我一定讓他無罪」算失誤：不要承諾結果", "圖：無罪推定 遊戲畫面"]},
+  {"title": "筆錄找碴，三處全中", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/95/src/record.jpg", "crop": [0,0,1080,1100],
+   "lines": ["錄音晚開 11 分、兩格權利空白、夜間沒勾", "圖：無罪推定 遊戲畫面"]},
+  {"title": "凌晨一點四十分", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/95/src/night.jpg", "crop": [0,300,1080,1350],
+   "lines": ["警方要繼續問。選「小聲教他怎麼說」，倫理扣一格", "圖：無罪推定 遊戲畫面"]},
+  {"title": "第一幕講評", "big": "S", "lines": ["失誤 0 次，信用 5／5，倫理 3／3", "全遊戲十二章，每章約 60–90 分鐘"]},
+  {"title": "更多點了就玩", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": ["games.csiesheep.com", "更多點了就玩的網頁小遊戲，都在小羊遊戲間"]}
+ ]
+}
