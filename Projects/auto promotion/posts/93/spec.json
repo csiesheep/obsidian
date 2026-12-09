@@ -1,0 +1,96 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/93",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {
+   "title": "一日初成巫師夢",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/93/src/og.jpg",
+   "crop": [
+    0,
+    0,
+    1200,
+    630
+   ],
+   "lines": [
+    "瀏覽器裡當巫師",
+    "圖片來源：Small Magic 官方網站"
+   ]
+  },
+  {
+   "title": "法術書裡十八門",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/93/src/spellbook.jpg",
+   "crop": [
+    30,
+    95,
+    400,
+    510
+   ],
+   "lines": [
+    "書角還寫著：目前十八門",
+    "圖：Small Magic 遊戲畫面"
+   ]
+  },
+  {
+   "title": "瞪一眼，塔矮一層",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/93/src/top-1600.png",
+   "crop": [
+    380,
+    0,
+    1600,
+    900
+   ],
+   "lines": [
+    "「凝視」：一對巨眼張開，底下一次壓下一層樓",
+    "圖片來源：Small Magic 官方網站"
+   ]
+  },
+  {
+   "title": "作者自稱",
+   "big": "一天",
+   "lines": [
+    "用 Claude 做出初版（Yahoo 12/6 報導）",
+    "草地、法杖和法術都是程式畫的",
+    "徽章和魔王卡是 AI 繪圖（遊戲片尾名單）"
+   ]
+  },
+  {
+   "title": "12/5 新魔王",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/93/src/boss-1920.png",
+   "crop": [
+    380,
+    0,
+    1440,
+    1080
+   ],
+   "lines": [
+    "Hyperion，頭是一顆太陽的巨人",
+    "圖片來源：Small Magic 官方網站"
+   ]
+  },
+  {
+   "title": "Patch 上的遊玩次數",
+   "big": "79 萬",
+   "lines": [
+    "Patch 遊戲頁顯示 790K 次遊玩（12/9）",
+    "台灣 Threads 轉貼影片 62.4 萬次瀏覽"
+   ]
+  },
+  {
+   "title": "還能找朋友單挑",
+   "big": "1 對 1",
+   "lines": [
+    "決鬥先贏三回合；另有沙盒、魔王戰、鏡頭手勢施法",
+    "免費、不用註冊；要用電腦鍵盤滑鼠或手把"
+   ]
+  },
+  {
+   "title": "更多點了就玩",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/93/src/hub.png",
+   "lines": [
+    "games.csiesheep.com",
+    "更多點了就玩的網頁小遊戲，都在小羊遊戲間"
+   ]
+  }
+ ]
+}
