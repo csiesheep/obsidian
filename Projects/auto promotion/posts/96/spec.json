@@ -4,7 +4,7 @@
  "series": "熱門遊戲介紹",
  "slides": [
   {
-   "title": "三筊不允才准籤",
+   "title": "一陰兩笑終得聖",
    "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/96/src/hall.jpg",
    "crop": [
     0,
@@ -32,11 +32,17 @@
    ]
   },
   {
-   "title": "參拜指引",
-   "big": "18 步",
+   "title": "參拜指引 18 步",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/96/src/door.jpg",
+   "crop": [
+    0,
+    250,
+    1062,
+    1120
+   ],
    "lines": [
-    "請香、擺供品、14 座香爐一爐一爐拜",
-    "從天公爐拜到虎爺，最後燒化金紙"
+    "先到服務處請香，14 座香爐一爐一爐拜",
+    "圖：雲端天后宮 遊戲畫面"
    ]
   },
   {
