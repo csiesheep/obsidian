@@ -22,6 +22,7 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-06 | vibe coding | Arjun Kumar〈The bitter lesson for agent memory〉（HN 404 分）vs 我們的 20 則 AI 記憶筆記（1 則沒進索引）與 topics-log 摘要過期（12 篇私人草稿裡 931、946、956、959、967 已公開） | https://hatchery.build/blog/the-bitter-lesson-for-agent-memory | — | draft 28 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
 | 2026-12-07 | vibe coding | (Step 0) uploaded draft 28 from 2026-12-06, agent memory vs our AI memory notes and topics-log drift; no new topic today | https://hatchery.build/blog/the-bitter-lesson-for-agent-memory | 981 | private, waiting for owner |
 | 2026-12-08 | tech | Mat Duggan〈So all software is free as in money now?〉（HN 615 分、475 則）vs 生在中國的帳：1,333 commits 前 5 天 916（69%）、之後 27 天 119、最近 17 天 0；AI 小傳卡估每月 $14～$90；玩家 347 → 61 | https://matduggan.com/so-all-software-is-free-as-in-money-now/ | — | draft 29 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
+| 2026-12-09 | tech | (Step 0) uploaded draft 29 from 2026-12-08, "all software free?" vs china_life commits/cost/players; no new topic today | https://matduggan.com/so-all-software-is-free-as-in-money-now/ | 987 | private, waiting for owner |
 
 ## Other candidates seen 2026-12-08 (not used)
 
