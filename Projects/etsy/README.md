@@ -44,9 +44,12 @@
 | 兒童聖誕找字謎組 | [[etsy/christmas-word-search/設計報告]] | — | **草稿**（12/8，listing 4635371113），等 owner 核准，有時效（約 12/12 前） | $1.99 入門價 |
 | 小型企業庫存追蹤表 | [[etsy/inventory-tracker/設計報告]] | — | 已設計（12/7） | $3.99 入門價 |
 | 里程紀錄表 2026–2027 | [[etsy/mileage-log/設計報告]] | — | 已設計（12/7） | $3.49 入門價 |
-| 冬季賓果 100 張 | [[etsy/winter-bingo/設計報告]] | — | 已設計（12/8），下一個建置 | $1.49 入門價 |
-| 打掃排程可列印組 | [[etsy/cleaning-schedule/設計報告]] | — | 已設計（12/8） | $2.49 入門價 |
+| 冬季賓果 100 張 | [[etsy/winter-bingo/設計報告]] | — | **草稿**（12/9，listing 4636259223），等 owner 改寫一行規則並核准 | $1.49 入門價 |
+| 打掃排程可列印組 | [[etsy/cleaning-schedule/設計報告]] | — | **草稿**（12/9，listing 4636256381），等 owner 核准 | $2.49 入門價 |
 | 每月預算表 2027 | [[etsy/monthly-budget/設計報告]] | — | 已設計（12/8），優先度較低 | $2.49 入門價 |
+| 聖誕賓果 100 張 | [[etsy/christmas-bingo/設計報告]] | — | 已設計（12/9），有時效，下一個建置 | $1.49 入門價 |
+| 居家管理活頁本 | [[etsy/home-management-binder/設計報告]] | — | 已設計（12/9） | $5.99 入門價 |
+| Dolch 常見字練習單 | [[etsy/sight-word-worksheets/設計報告]] | — | 已設計（12/9） | $2.49 入門價 |
 
 ## 每日回報
 放在 `etsy/daily/YYYY-MM-DD.md`。
