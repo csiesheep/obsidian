@@ -1,0 +1,87 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/96",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {
+   "title": "三筊不允才准籤",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/96/src/hall.jpg",
+   "crop": [
+    0,
+    90,
+    1062,
+    960
+   ],
+   "lines": [
+    "網頁 3D 廟宇《雲端天后宮》",
+    "圖：雲端天后宮 遊戲畫面"
+   ]
+  },
+  {
+   "title": "先捏一個香客",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/96/src/avatar.jpg",
+   "crop": [
+    0,
+    150,
+    1062,
+    1020
+   ],
+   "lines": [
+    "名字欄已經幫在下填好：「發財莎莉」",
+    "圖：雲端天后宮 遊戲畫面"
+   ]
+  },
+  {
+   "title": "參拜指引",
+   "big": "18 步",
+   "lines": [
+    "請香、擺供品、14 座香爐一爐一爐拜",
+    "從天公爐拜到虎爺，最後燒化金紙"
+   ]
+  },
+  {
+   "title": "第一爐：天公爐",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/96/src/tiangong.jpg",
+   "crop": [
+    0,
+    250,
+    1062,
+    1120
+   ],
+   "lines": [
+    "廟埕面向天空持香參拜",
+    "圖：雲端天后宮 遊戲畫面"
+   ]
+  },
+  {
+   "title": "求籤先請示",
+   "big": "陰・笑・笑・聖",
+   "lines": [
+    "陰筊：媽祖不允；笑筊：媽祖笑而不答",
+    "擲到聖筊，才准搖籤筒"
+   ]
+  },
+  {
+   "title": "第四十七籤",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/96/src/poem.jpg",
+   "crop": [
+    560,
+    700,
+    1062,
+    1110
+   ],
+   "lines": [
+    "第一句：「君爾何須問聖跡」",
+    "圖：雲端天后宮 遊戲畫面"
+   ]
+  },
+  {
+   "title": "更多點了就玩",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": [
+    "games.csiesheep.com",
+    "更多點了就玩的網頁小遊戲，都在小羊遊戲間"
+   ]
+  }
+ ]
+}
