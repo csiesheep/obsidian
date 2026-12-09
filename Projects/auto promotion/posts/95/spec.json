@@ -3,8 +3,8 @@
  "brand": "小羊遊戲間",
  "series": "熱門遊戲介紹",
  "slides": [
-  {"title": "法典三百一十七", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/95/src/title.jpg", "crop": [0,150,1080,1250],
-   "lines": ["台灣刑事辯護網頁遊戲《無罪推定》", "圖：無罪推定 遊戲畫面"]},
+  {"title": "凌晨一點逢夜問", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/95/src/title.jpg", "crop": [0,150,1080,1250],
+   "lines": ["台灣法庭推理網頁遊戲《無罪推定》", "圖：無罪推定 遊戲畫面"]},
   {"title": "遊戲內建法典", "big": "317 則", "lines": ["刑訴法 122、刑法 31、國民法官法 10", "釋字與判決 103（遊戲公開程式）"]},
   {"title": "第一句話就是考題", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/95/src/choice1.jpg", "crop": [0,250,1080,1350],
    "lines": ["說「我一定讓他無罪」算失誤：不要承諾結果", "圖：無罪推定 遊戲畫面"]},
