@@ -1,0 +1,19 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/94",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {"title": "一問不知僅七歲", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/94/src/og.jpg", "crop": [0,0,1200,630],
+   "lines": ["日本網頁遊戲《我知道你幾歲》：答流行回憶，猜你年齡", "圖片來源：KEPIGAME 官方"]},
+  {"title": "官網寫著已挑戰", "big": "741 萬人", "lines": ["11/23 上線，12/9 頁面數字", "繁中最近一週猜中率 67%（日文版 81%）"]},
+  {"title": "它這樣問你", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/94/src/q2_site.jpg", "crop": [170,50,630,520],
+   "lines": ["題目跟著答案變，最多 45 題、最後只猜一次", "圖：我知道你幾歲 遊戲畫面"]},
+  {"title": "試劍一：全選「不知道」", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/94/src/result7.jpg", "crop": [200,150,600,450],
+   "lines": ["30 題後判定：7 歲，記憶地層一片空白", "圖：我知道你幾歲 遊戲畫面"]},
+  {"title": "試劍二：樣樣「超迷」", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/94/src/result51.jpg", "crop": [200,150,600,450],
+   "lines": ["黑白電視、金龍少棒、紅白機全選，20 題判定 51 歲", "圖：我知道你幾歲 遊戲畫面"]},
+  {"title": "官方叮嚀", "big": "老實", "lines": ["不知道就選「不知道」，反而猜得準", "小心冒牌網站，官方只有 kepigame.com"]},
+  {"title": "更多點了就玩", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": ["games.csiesheep.com", "更多點了就玩的網頁小遊戲，都在小羊遊戲間"]}
+ ]
+}
