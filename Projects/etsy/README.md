@@ -47,9 +47,12 @@
 | 冬季賓果 100 張 | [[etsy/winter-bingo/設計報告]] | — | **草稿**（12/9，listing 4636259223），等 owner 改寫一行規則並核准 | $1.49 入門價 |
 | 打掃排程可列印組 | [[etsy/cleaning-schedule/設計報告]] | — | **草稿**（12/9，listing 4636256381），等 owner 核准 | $2.49 入門價 |
 | 每月預算表 2027 | [[etsy/monthly-budget/設計報告]] | — | 已設計（12/8），優先度較低 | $2.49 入門價 |
-| 聖誕賓果 100 張 | [[etsy/christmas-bingo/設計報告]] | — | 已設計（12/9），有時效，下一個建置 | $1.49 入門價 |
-| 居家管理活頁本 | [[etsy/home-management-binder/設計報告]] | — | 已設計（12/9） | $5.99 入門價 |
-| Dolch 常見字練習單 | [[etsy/sight-word-worksheets/設計報告]] | — | 已設計（12/9） | $2.49 入門價 |
+| 聖誕賓果 100 張 | [[etsy/christmas-bingo/設計報告]] | — | 已設計（12/9）；12/10 跳過（owner 沒回「做聖誕賓果」，12/12 前來不及核准上架） | $1.49 入門價 |
+| 居家管理活頁本 | [[etsy/home-management-binder/設計報告]] | — | **草稿**（12/10，listing 4637105057），等 owner 核准 | $5.99 入門價 |
+| Dolch 常見字練習單 | [[etsy/sight-word-worksheets/設計報告]] | — | **草稿**（12/10，listing 4637109836），等 owner 核准 | $2.49 入門價 |
+| 支出追蹤表 2027 | [[etsy/spending-tracker/設計報告]] | — | 已設計（12/10），與每月預算表重疊，擇一或合併 | $2.49 入門價 |
+| 小賣家銷售追蹤表 | [[etsy/sales-tracker/設計報告]] | — | 已設計（12/10） | $3.49 入門價 |
+| 2027 目標規劃本 | [[etsy/2027-goal-planner/設計報告]] | — | 已設計（12/10），約 12/28 前核准才值得做 | $2.49 入門價 |
 
 ## 每日回報
 放在 `etsy/daily/YYYY-MM-DD.md`。
