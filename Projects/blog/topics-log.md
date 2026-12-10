@@ -23,6 +23,13 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-07 | vibe coding | (Step 0) uploaded draft 28 from 2026-12-06, agent memory vs our AI memory notes and topics-log drift; no new topic today | https://hatchery.build/blog/the-bitter-lesson-for-agent-memory | 981 | private, waiting for owner |
 | 2026-12-08 | tech | Mat Duggan〈So all software is free as in money now?〉（HN 615 分、475 則）vs 生在中國的帳：1,333 commits 前 5 天 916（69%）、之後 27 天 119、最近 17 天 0；AI 小傳卡估每月 $14～$90；玩家 347 → 61 | https://matduggan.com/so-all-software-is-free-as-in-money-now/ | — | draft 29 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
 | 2026-12-09 | tech | (Step 0) uploaded draft 29 from 2026-12-08, "all software free?" vs china_life commits/cost/players; no new topic today | https://matduggan.com/so-all-software-is-free-as-in-money-now/ | 987 | private, waiting for owner |
+| 2026-12-10 | vibe coding | deepsense.ai〈Harness Engineering for Coding Agents: 9 Patterns〉（HN 50 分，標題「叫 agent 邊做邊記問題，它什麼都沒記」）vs 生在中國 297 則交付單的「我沒驗到」欄（224／232 張 issue；畫面沒親眼看 176）與 #223 漏掉的清代火車 | https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/ | — | draft 30 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
+
+## Other candidates seen 2026-12-10 (not used)
+
+- "GitHub Sponsors took a $1k fee on a $1k donation" (HN 883): donations; hub v1 has no donations, weak first-hand hook; not read.
+- "Danish nonprofit Facebook alternative passed its two-year user goal in two days" (HN 347): growth story; could pair with our player numbers; not read.
+- "Programming Vehicles in Games" wassimulator (HN 41) and "Qwen-SVG" (HN 119, overlaps post 967): games/tech; not read.
 
 ## Other candidates seen 2026-12-08 (not used)
 
@@ -77,16 +84,3 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 - "Porting Rockbox to an undocumented $9 AliExpress MP3 player with LLMs" (HN 261): AI coding on hardware; our hook would be weak (no hardware work), but a good "how far can LLMs go" story.
 - "The New York Times warns photographers not to update Photoshop over AI features" (HN 480, 398 comments): AI and creative work; possible angle with our ink portraits (no AI label rule) — check carefully before using.
 - "Show HN: Synth Patch Hero" (HN 87): small web game; games area if we can compare with our own hub games.
-
-## Other candidates seen 2026-11-25 (not used)
-
-- itch.io deleted "a couple terabytes of AI slop" (2026-11-02, X post; PC Gamer / GamesRadar) and added a No-AI filter; new game pages doubled in two months without more downloads. Good fit with our AI-made hub games, but the hub vote angle was just used in post 946; pick a different first-hand angle.
-- "Bypassing iOS Safari's 60 FPS Limit to Build Web Applications That Feel Native" (HN 294): web game angle; would need our own frame-rate measurement on a phone.
-- "Button Sounds" collection by Josh Comeau (HN 558): possible angle with china_life year sounds (ui group 69 mute row); weak first-hand hook.
-
-## Other candidates seen 2026-11-24 (not used)
-
-- "2035 Came Early" fzakaria (HN 454): Linux/Nix in the browser via unkernel (wasm), LLMs pulled Atwood's law forward; weak first-hand hook (our games are plain web pages).
-- "LLM agents work for their parent companies, not for you" (HN 183): possible angle with our agent-team rules on what agents may do; not read yet.
-- itch.io reportedly removing a large volume of AI-generated games (seen in search only, not verified): good fit with our AI-made games if a primary source is found.
-
