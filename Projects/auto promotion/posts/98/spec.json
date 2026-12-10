@@ -1,0 +1,21 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/98",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {"title": "虧滿五萬配紙板", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/98/src/park.jpg", "crop": [450, 90, 1350, 860],
+   "lines": ["網頁 3D 多人公園《賠到脫褲？來去公園打地鋪》", "圖：賠到脫褲？來去公園打地鋪 遊戲畫面"]},
+  {"title": "入園先報虧損", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/98/src/register.jpg", "crop": [20, 150, 920, 920],
+   "lines": ["「這次台股有虧嗎？虧多少？（萬元）」", "圖：賠到脫褲？來去公園打地鋪 遊戲畫面"]},
+  {"title": "虧多少，配幾張", "big": "5 萬＝1 張",
+   "lines": ["未滿 5 萬：荷包漏風客，0 張", "5～49 萬：輸到脫褲｜50 萬起：內外掏空客"]},
+  {"title": "第一張罰單", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/98/src/ticket.jpg", "crop": [500, 90, 1400, 860],
+   "lines": ["違規事項：在走道打地鋪", "圖：賠到脫褲？來去公園打地鋪 遊戲畫面"]},
+  {"title": "睡著會長韭菜", "big": "5 分冒芽 15 分熟",
+   "lines": ["離線睡著的人身上長韭菜", "別人拿鐮刀來割，一把 6 園幣"]},
+  {"title": "每週排行榜", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/98/src/rank.jpg", "crop": [606, 30, 1286, 470],
+   "lines": ["園幣王、大善人、割韭菜、抓鴨", "圖：賠到脫褲？來去公園打地鋪 遊戲畫面"]},
+  {"title": "更多點了就玩", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": ["games.csiesheep.com", "更多點了就玩的網頁小遊戲，都在小羊遊戲間"]}
+ ]
+}
