@@ -1,0 +1,21 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/100",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {"title": "熟客說老樣子", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/100/src/open.jpg", "crop": [0, 20, 504, 640],
+   "lines": ["《老樣子豆花攤》：你記得是哪一碗嗎？", "圖：老樣子豆花攤 遊戲畫面（小廢廢後院）"]},
+  {"title": "阿土伯第一天", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/100/src/tu1.jpg", "crop": [0, 0, 504, 640],
+   "lines": ["三杓、紅豆花生、熱薑汁，以後只講老樣子", "圖：老樣子豆花攤 遊戲畫面（小廢廢後院）"]},
+  {"title": "第二天：老樣子。", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/100/src/tu2.jpg", "crop": [0, 0, 504, 640],
+   "lines": ["就三個字。阿嬤的口味簿可以偷翻", "圖：老樣子豆花攤 遊戲畫面（小廢廢後院）"]},
+  {"title": "照單做：三星", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/100/src/day1.jpg", "crop": [80, 60, 424, 690],
+   "lines": ["13 碗全對、收入 751 元、阿嬤准加班", "圖：老樣子豆花攤 遊戲畫面（小廢廢後院）"]},
+  {"title": "全給老樣子：零星", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/100/src/day2.jpg", "crop": [80, 60, 424, 590],
+   "lines": ["12 碗只對 1 碗，10 位沒付錢就走", "圖：老樣子豆花攤 遊戲畫面（小廢廢後院）"]},
+  {"title": "阿嬤的小抄", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/100/src/book.jpg", "crop": [42, 205, 462, 600],
+   "lines": ["熟客口味簿：阿土伯的藍邊碗", "圖：老樣子豆花攤 遊戲畫面（小廢廢後院）"]},
+  {"title": "更多點了就玩", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": ["games.csiesheep.com", "更多點了就玩的網頁小遊戲，都在小羊遊戲間"]}
+ ]
+}

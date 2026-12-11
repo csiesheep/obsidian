@@ -62,6 +62,7 @@
 | 53 | 《Small Magic》（smallmagic.gg，作者 blendi，Patch 平台） | 清單用完後自選（2026-12-09 producer）：AI 一天做出初版的 3D 網頁巫師遊戲（作者自稱用 Claude），Yahoo 12/6 報導台灣爆紅、Threads 轉貼 62.4 萬瀏覽、Patch 79 萬次遊玩 | [Yahoo](https://tw.news.yahoo.com/)、[官網](https://smallmagic.gg/)、[Patch](https://patch.gg/games/blendi/small-magic) | #93 |
 | 54 | 《雲端天后宮》（NOWnews 稱《線上天后宮》，mazu-temple.harper88888.workers.dev，傑昇寫脆友「奇廟旅程」打造） | 清單用完後自選（2026-12-09 producer）：傑昇 11/23「脆上爆紅 21 款」第 15 款、NOWnews 11/5 報導；網頁 3D 廟宇，參拜指引 18 步、香爐 14 座 | [NOWnews](https://www.nownews.com/news/6889616)、[傑昇](https://www.jyes.com.tw/news.php?act=view&id=15960) | #96 |
 | 55 | 《餐廳服務員收銀機點餐模擬器》（傑昇稱《台灣小吃飲料收銀機點餐模擬器》，jasminechuang.github.io/cashier_stimulator） | 清單用完後自選（2026-12-09 producer）：傑昇 11/23「脆上爆紅 21 款」第 8 款；4388 3,719 次遊玩 49%／37 票；實測：志明「來享受豆干的幸福」點鹹粥配皮蛋、珍奶、炸花枝丸；雪碧換可樂 5.0→4.7 | [遊戲](https://jasminechuang.github.io/cashier_stimulator/)、[傑昇](https://www.jyes.com.tw/news.php?act=view&id=15960)、[4388](https://4388.fun/g/3168)（沒說用 AI，不寫 AI） | #97 |
+| 56 | 《老樣子豆花攤》（world.lelunevale.com/tiny-worlds/douhua-stall/，AYE & LELUNE 小廢廢後院） | 4388 熱門榜（12/11 約第 23 款）94% 好玩、4.9k 次遊玩；台灣古早味豆花攤，熟客只講「老樣子」 | [官方頁](https://world.lelunevale.com/tiny-worlds/douhua-stall/)、[4388](https://4388.fun/g/27702)（沒有來源說是 AI 做的，不寫 AI） | #100 |
 不選：AI 反編譯、移植的商業遊戲網頁版（Halo、GTA Vice City 等，有著作權問題）；《傳說對決》（小羊不要）。
 
 ## 候選（2026-11-07 21:58 producer 查到，未寫；來源不足，寫前要再查作者）
@@ -159,3 +160,5 @@
 - 2026-12-09 15:30 producer：寫成 #96《雲端天后宮》（實測一陰兩笑才聖筊、第四十七籤「君爾何須問聖跡」），3 輪評審 8.0，待發。同篇剩下的候選：《上班不要吃鳳梨》（#?已寫，見第 15 項）、《今晚來烤》、《台灣小吃收銀機模擬器》（搜不到網址，要從傑昇原文找）。
 - 2026-12-10 17:15 producer：寫成 #98《賠到脫褲？來去公園打地鋪》（傑昇 11/23 第 11 款；實測報 10 萬領 2 張紙板、在西側入口旁鋪下吃第 1 張罰單「在走道打地鋪」），1 輪評審 8.1，待發。《今晚來烤》（taiwan-moon-bbq…chatgpt.site）有 Cloudflare 驗證擋住，無法實測，未寫。同篇還沒寫過的：《迷你食堂》mini-diner.pages.dev、《真的可以經營的寵物店》、《孩子回家》、《全球生活模擬器》sim.rovugo.com。
 - 2026-12-10 20:48 producer：從 4388 小遊戲「熱門」排序（12/10 第 3 款）挑沒寫過的《台式飯糰》（雪莉小遊戲，《鍋氣炒飯》同一間，sherrygamestudio.com/pnguan/），寫成 #99；實測 6 小時 47 分「黃粱一夢」S 90、0 分「生米沒煮成熟飯」C 48。《迷你食堂》mini-diner.pages.dev 是別人遊戲的連結合集（跟小羊遊戲間同類），不寫；它收錄的 60 多個網址可當找題清單。4388 熱門榜還沒寫過的：《老樣子豆花攤》（94%）、《喀滋捏捏》、《快刀燒臘》、《韓式優格冰淇淋》。
+
+- 2026-12-11 08:45 producer：從 4388 熱門排序挑沒寫過的《老樣子豆花攤》，寫成 #100；實測第 1 天照單 13 碗全對三星 751 元，第 2 天每碗都給阿土伯的老樣子，12 碗只對 1 碗、10 位沒付錢就走、90 元零星。4388 熱門榜還沒寫過的：《喀滋捏捏》《韓式優格冰淇淋》。
