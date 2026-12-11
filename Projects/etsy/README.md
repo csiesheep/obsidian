@@ -16,7 +16,7 @@
 ## 商品
 | 商品 | 設計報告 | 銷售報告 | 狀態 | 定價（首月） |
 |---|---|---|---|---|
-| 房東帳本 2026 | [[etsy/landlord-ledger/設計報告]] | [[etsy/landlord-ledger/銷售報告]] | **上架中**（12/5，listing 4632801752） | $9.99（12/5 晚依 Insights 調整） |
+| 房東帳本 2026 | [[etsy/landlord-ledger/設計報告]] | [[etsy/landlord-ledger/銷售報告]] | **上架中**（12/5，listing 4632801752）；12/11 換 1 個標籤 | $9.99（12/5 晚依 Insights 調整） |
 | 兒童家事與獎勵表 | [[etsy/kids-chore-chart/設計報告]] | [[etsy/kids-chore-chart/銷售報告]] | **上架中**（12/5，listing 4633069183） | $3.49（12/5 晚依 Insights 調整） |
 | 兒童閱讀紀錄可列印組 | [[etsy/kids-reading-log/設計報告]] | [[etsy/kids-reading-log/銷售報告]] | **上架中**（12/5，listing 4633271871） | $3.49 |
 | 存錢挑戰可列印組 | [[etsy/savings-challenge/設計報告]] | [[etsy/savings-challenge/銷售報告]] | **上架中**（12/5，listing 4633279324） | $2.49 |
@@ -42,7 +42,7 @@
 | 情侶／夫妻預算表 2027 | [[etsy/couples-budget/設計報告]] | — | **草稿**（12/7，listing 4634551434），等 owner 核准 | $3.99 入門價（12/7 由 $4.49 下修） |
 | 寶寶派對遊戲組 | [[etsy/baby-shower-games/設計報告]] | — | **草稿**（12/8，listing 4635378576），等 owner 改寫 12 行遊戲規則並核准 | $2.99 入門價 |
 | 兒童聖誕找字謎組 | [[etsy/christmas-word-search/設計報告]] | — | **草稿**（12/8，listing 4635371113），等 owner 核准，有時效（約 12/12 前） | $1.99 入門價 |
-| 小型企業庫存追蹤表 | [[etsy/inventory-tracker/設計報告]] | — | 已設計（12/7） | $3.99 入門價 |
+| 小型企業庫存追蹤表 | [[etsy/inventory-tracker/設計報告]] | — | **草稿**（12/11，listing 4638031657），等 owner 核准 | $3.99 入門價 |
 | 里程紀錄表 2026–2027 | [[etsy/mileage-log/設計報告]] | — | 已設計（12/7） | $3.49 入門價 |
 | 冬季賓果 100 張 | [[etsy/winter-bingo/設計報告]] | — | **草稿**（12/9，listing 4636259223），等 owner 改寫一行規則並核准 | $1.49 入門價 |
 | 打掃排程可列印組 | [[etsy/cleaning-schedule/設計報告]] | — | **草稿**（12/9，listing 4636256381），等 owner 核准 | $2.49 入門價 |
@@ -51,8 +51,11 @@
 | 居家管理活頁本 | [[etsy/home-management-binder/設計報告]] | — | **草稿**（12/10，listing 4637105057），等 owner 核准 | $5.99 入門價 |
 | Dolch 常見字練習單 | [[etsy/sight-word-worksheets/設計報告]] | — | **草稿**（12/10，listing 4637109836），等 owner 核准 | $2.49 入門價 |
 | 支出追蹤表 2027 | [[etsy/spending-tracker/設計報告]] | — | 已設計（12/10），與每月預算表重疊，擇一或合併 | $2.49 入門價 |
-| 小賣家銷售追蹤表 | [[etsy/sales-tracker/設計報告]] | — | 已設計（12/10） | $3.49 入門價 |
+| 小賣家銷售追蹤表 | [[etsy/sales-tracker/設計報告]] | — | **草稿**（12/11，listing 4638022558），等 owner 核准 | $3.49 入門價 |
 | 2027 目標規劃本 | [[etsy/2027-goal-planner/設計報告]] | — | 已設計（12/10），約 12/28 前核准才值得做 | $2.49 入門價 |
+| 乘法練習單 1–12 | [[etsy/multiplication-worksheets/設計報告]] | — | 已設計（12/11） | $1.99 入門價 |
+| 職場團隊遊戲組 | [[etsy/team-building-games/設計報告]] | — | 已設計（12/11） | $2.49 入門價 |
+| 用藥紀錄可列印組 | [[etsy/medication-tracker/設計報告]] | — | 已設計（12/11） | $1.49 入門價 |
 
 ## 每日回報
 放在 `etsy/daily/YYYY-MM-DD.md`。
