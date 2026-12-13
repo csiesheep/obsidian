@@ -54,11 +54,14 @@
 | 小賣家銷售追蹤表 | [[etsy/sales-tracker/設計報告]] | — | **草稿**（12/11，listing 4638022558），等 owner 核准 | $3.49 入門價 |
 | 2027 目標規劃本 | [[etsy/2027-goal-planner/設計報告]] | — | 已設計（12/10），約 12/28 前核准才值得做 | $2.49 入門價 |
 | 乘法練習單 1–12 | [[etsy/multiplication-worksheets/設計報告]] | — | **草稿**（12/12，listing 4638815884），等 owner 核准 | $1.99 入門價 |
-| 職場團隊遊戲組 | [[etsy/team-building-games/設計報告]] | — | 已設計（12/11） | $2.49 入門價 |
+| 職場團隊遊戲組 | [[etsy/team-building-games/設計報告]] | — | **草稿**（12/13，listing 4639368859），等 owner 改寫 8 行規則＋列印說明並核准 | $2.49 入門價 |
 | 用藥紀錄可列印組 | [[etsy/medication-tracker/設計報告]] | — | 已設計（12/11） | $1.49 入門價 |
 | 退休派對遊戲組 | [[etsy/retirement-party-games/設計報告]] | — | 已設計（12/12） | $2.99 入門價 |
 | 冬季無縫數位紙 24 款 | [[etsy/winter-digital-paper/設計報告]] | — | 已設計（12/12） | $1.99 入門價 |
-| 草寫英文練習單 | [[etsy/cursive-handwriting/設計報告]] | — | 已設計（12/12） | $2.49 入門價 |
+| 草寫英文練習單 | [[etsy/cursive-handwriting/設計報告]] | — | **草稿**（12/13，listing 4639366228），等 owner 改寫指示行並核准 | $2.49 入門價 |
+| 減重紀錄表 2027 | [[etsy/weight-loss-tracker/設計報告]] | — | 已設計（12/13） | $1.99 入門價 |
+| 2027 習慣追蹤表可列印組 | [[etsy/2027-habit-tracker/設計報告]] | — | 已設計（12/13），約 12/28 前核准才值得做 | $1.49 入門價 |
+| Excel 發票範本＋追蹤表 | [[etsy/invoice-template/設計報告]] | — | 已設計（12/13） | $2.99 入門價 |
 
 ## 每日回報
 放在 `etsy/daily/YYYY-MM-DD.md`。
