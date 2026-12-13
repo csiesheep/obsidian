@@ -1,0 +1,21 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/101",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {"title": "自己做，再捏碎它", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/101/src/title.jpg", "crop": [0, 20, 504, 660],
+   "lines": ["《喀滋捏捏》脆皮捏捏 ASMR 工坊", "圖：喀滋捏捏 遊戲畫面（怪奇口袋小遊戲）"]},
+  {"title": "盲盒：點三下拆開", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/101/src/bag.jpg", "crop": [0, 0, 504, 640],
+   "lines": ["在下連抽 40 次：普通 27、稀有 10、隱藏 3", "圖：喀滋捏捏 遊戲畫面（怪奇口袋小遊戲）"]},
+  {"title": "第 17 抽：銀河糖殼果凍", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/101/src/galaxy.jpg", "crop": [0, 0, 504, 640],
+   "lines": ["隱藏款共 6 款，在下收到 3/6", "圖：喀滋捏捏 遊戲畫面（怪奇口袋小遊戲）"]},
+  {"title": "水餃沾巧克力", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/101/src/dip.jpg", "crop": [0, 60, 504, 700],
+   "lines": ["20 種造型、8 種材質，在下選了水餃＋水球", "圖：喀滋捏捏 遊戲畫面（怪奇口袋小遊戲）"]},
+  {"title": "喀滋——爆漿", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/101/src/crush.jpg", "crop": [0, 160, 504, 800],
+   "lines": ["殼一裂，巧克力醬從裂縫擠出來", "圖：喀滋捏捏 遊戲畫面（怪奇口袋小遊戲）"]},
+  {"title": "撕開，拉成絲", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/101/src/torn.jpg", "crop": [0, 160, 504, 800],
+   "lines": ["一顆水餃，兩半之間牽著一條絲", "圖：喀滋捏捏 遊戲畫面（怪奇口袋小遊戲）"]},
+  {"title": "更多點了就玩", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": ["games.csiesheep.com", "更多點了就玩的網頁小遊戲，都在小羊遊戲間"]}
+ ]
+}

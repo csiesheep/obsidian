@@ -1,0 +1,99 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/102",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {
+   "title": "今天你是國語老師",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/102/src/intro.jpg",
+   "crop": [
+    0,
+    200,
+    860,
+    1290
+   ],
+   "lines": [
+    "《批改作業小遊戲：測試你的國字腦》",
+    "圖：批改作業小遊戲 遊戲畫面（老師媽咪／范范老師）"
+   ]
+  },
+  {
+   "title": "作業上黏著飯粒",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/102/src/rice.jpg",
+   "crop": [
+    0,
+    330,
+    860,
+    1420
+   ],
+   "lines": [
+    "先撿乾淨才能改，還會蓋「請保持簿本乾淨」",
+    "圖：批改作業小遊戲 遊戲畫面（老師媽咪／范范老師）"
+   ]
+  },
+  {
+   "title": "姓名沒寫也要抓",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/102/src/noname.jpg",
+   "crop": [
+    0,
+    330,
+    860,
+    1420
+   ],
+   "lines": [
+    "這本句子全對，但沒寫姓名：打問號 +5",
+    "圖：批改作業小遊戲 遊戲畫面（老師媽咪／范范老師）"
+   ]
+  },
+  {
+   "title": "一字不改：35 分",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/102/src/lazy35.jpg",
+   "crop": [
+    0,
+    230,
+    860,
+    1150
+   ],
+   "lines": [
+    "十本全按「全部寫對了！」：21%",
+    "圖：批改作業小遊戲 遊戲畫面（老師媽咪／范范老師）"
+   ]
+  },
+  {
+   "title": "每個字都圈：負 405",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/102/src/minus405.jpg",
+   "crop": [
+    0,
+    230,
+    860,
+    1150
+   ],
+   "lines": [
+    "評語竟是「一個都沒錯過，太強了！」",
+    "圖：批改作業小遊戲 遊戲畫面（老師媽咪／范范老師）"
+   ]
+  },
+  {
+   "title": "照答案改：160／160",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/102/src/perfect160.jpg",
+   "crop": [
+    0,
+    230,
+    860,
+    1150
+   ],
+   "lines": [
+    "只圈錯字、改對：國字魔法校長",
+    "圖：批改作業小遊戲 遊戲畫面（老師媽咪／范范老師）"
+   ]
+  },
+  {
+   "title": "更多點了就玩",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": [
+    "games.csiesheep.com",
+    "更多點了就玩的網頁小遊戲，都在小羊遊戲間"
+   ]
+  }
+ ]
+}

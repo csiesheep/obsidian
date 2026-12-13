@@ -1,0 +1,21 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/103",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {"title": "一顆馬鈴薯的修行", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/103/src/preview.jpg",
+   "lines": ["《現炸洋芋片》自己刨、自己炸、自己甩", "圖：現炸洋芋片 官方（雪莉小遊戲）"]},
+  {"title": "推過刨刀：10 片！", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/103/src/slice.jpg", "crop": [200, 100, 600, 400],
+   "lines": ["可換薄片、厚片、波浪刀", "圖：現炸洋芋片 遊戲畫面（雪莉小遊戲）"]},
+  {"title": "第一盤：生馬鈴薯片 C", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/103/src/raw.jpg", "crop": [200, 240, 603, 510],
+   "lines": ["撈太早，健身教練：零油！很好！", "圖：現炸洋芋片 遊戲畫面（雪莉小遊戲）"]},
+  {"title": "第二盤：軟Q洋芋片 D", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/103/src/soft.jpg", "crop": [200, 240, 603, 530],
+   "lines": ["還會彎，37 分，比生的還低", "圖：現炸洋芋片 遊戲畫面（雪莉小遊戲）"]},
+  {"title": "第三盤：慢一步", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/103/src/golden_black.jpg",
+   "lines": ["金黃，撈的時候已經全黑", "圖：現炸洋芋片 遊戲畫面（雪莉小遊戲）"]},
+  {"title": "木炭洋芋片：B 72 分", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/103/src/charcoal.jpg", "crop": [200, 30, 603, 445],
+   "lines": ["94 分貝，跟摩托車差不多大", "圖：現炸洋芋片 遊戲畫面（雪莉小遊戲）"]},
+  {"title": "更多點了就玩", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": ["games.csiesheep.com", "更多點了就玩的網頁小遊戲，都在小羊遊戲間"]}
+ ]
+}

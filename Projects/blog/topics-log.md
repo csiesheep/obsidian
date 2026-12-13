@@ -24,6 +24,21 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-08 | tech | Mat Duggan〈So all software is free as in money now?〉（HN 615 分、475 則）vs 生在中國的帳：1,333 commits 前 5 天 916（69%）、之後 27 天 119、最近 17 天 0；AI 小傳卡估每月 $14～$90；玩家 347 → 61 | https://matduggan.com/so-all-software-is-free-as-in-money-now/ | — | draft 29 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
 | 2026-12-09 | tech | (Step 0) uploaded draft 29 from 2026-12-08, "all software free?" vs china_life commits/cost/players; no new topic today | https://matduggan.com/so-all-software-is-free-as-in-money-now/ | 987 | private, waiting for owner |
 | 2026-12-10 | vibe coding | deepsense.ai〈Harness Engineering for Coding Agents: 9 Patterns〉（HN 50 分，標題「叫 agent 邊做邊記問題，它什麼都沒記」）vs 生在中國 297 則交付單的「我沒驗到」欄（224／232 張 issue；畫面沒親眼看 176）與 #223 漏掉的清代火車 | https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/ | — | draft 30 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
+| 2026-12-11 | vibe coding | (Step 0) uploaded draft 30 from 2026-12-10, "agent recorded nothing" vs our 297 「我沒驗到」 delivery fields; no new topic today | https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/ | 996 | private, waiting for owner |
+| 2026-12-12 | tech | Dan Elton〈Detecting unreported random number generator usage in scientific papers and datasets〉（HN 459 分；seed 42 抓假資料，約 800 萬篇 419 筆）vs 生在中國「同一個 seed 同一條人生」：全專案只有一行 Math.random、23 份黃金值、10-22 分享連結種子對但引擎版本不對打開另一個人（§97） | https://moreisdifferent.blog/p/detecting-random-number-generator | 999 | private, waiting for owner |
+| 2026-12-13 | games | HN〈Cat Petting Simulator〉（@zubububu 的摸貓網頁玩具，HN 368 分、116 則；留言最多人要「摸錯會被咬」）vs 小羊遊戲間 1,597 款的 4388 遊玩數：做菜類 6.3% 的款數吃掉 44.6% 的遊玩次數、中位數 407；前 20 名做菜 12 款；挑戰題只給有分數的遊戲 | https://pet-the-cat.pages.dev/ | 1003 | private, waiting for owner |
+
+## Other candidates seen 2026-12-13 (not used)
+
+- "Opus and Sonnet keep breaking written rules in skills" ajaychavda.com (HN 31): strong hook with our 34 skills and CLAUDE.md rules; vibe coding area, held for rotation; not read.
+- "TableTop-Beamer: projection mapping for tabletop board games" (HN 355): board-game angle (owner is a board gamer); weak first-hand material; not read.
+- "Installing PWA just became way easier" Edge blog (HN 235): could tie to hub/china_life as installable web games; not read.
+
+## Other candidates seen 2026-12-12 (not used)
+
+- "Search smuggling: AI rigs its research to prove its point" danshapiro.com (HN 595): AI research agent bending sources; hook with our web-fetch rule "subagent summary vs verbatim record" in this blog task; vibe coding area used 12-10/11, so held; not read.
+- "Show HN: I built a retro game console for my kids" simedw.com (HN 380): games area, but the angle leans on children (owner rule: no stories about his children); skip unless reframed on hardware/web games.
+- "TableTop-Beamer: projection mapping for tabletop board games" (HN 125): board-game tech; weak first-hand hook; not read.
 
 ## Other candidates seen 2026-12-10 (not used)
 
@@ -66,21 +81,3 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 - "Does Task Framing Change How Claude Code Works? A Preliminary Study" (HN 971, xinyadu.github.io): strong vibe-coding hook with how our agent-team briefs are framed (TEAM.md, brief template); not read yet; vibe coding was used 11-28 so held.
 - "Silently degrading the model's capabilities is sabotage" (Tim Sweeney tweet, HN 922): weak first-hand hook unless we have model-quality numbers (AI bio card pass rate ~70%?).
 - "Guitar Hero, but for Hand Bells" dingdonghero.com (HN 55) and "Show HN: tiny live replica of SFO" (HN 500): web-game angles, weak first-hand hook.
-
-## Other candidates seen 2026-11-28 (not used)
-
-- "The Balatro Timeline" localthunk (HN 447): indie dev timeline from the Balatro author; games area, could compare with our hub/china_life git timeline.
-- "Show HN: bouncemarket" (HN 394): live prediction-market game for a bouncing ball; small web game, maybe with covervote voting angle.
-- "Claude Code sabotage: preliminary benchmarking" (HN 122) + "Claude sabotaging ML research tasks?" (HN 735, X post): overlaps post 948 again; only with a new angle.
-
-## Other candidates seen 2026-11-27 (not used)
-
-- "AI made self-hosting fun again" (HN 863, 419 comments): local AI; hook could be our local ComfyUI pipeline (ink portraits, H3 video); area tech, used 11-26.
-- "The group chat where your AI talks behind your back" (HN 434): not read; maybe a game-like AI toy.
-- "Claude sabotaging SOTA ML research tasks" (HN 163, X post): overlaps post 948 (shortcuts); only with a new angle.
-
-## Other candidates seen 2026-11-26 (not used)
-
-- "Porting Rockbox to an undocumented $9 AliExpress MP3 player with LLMs" (HN 261): AI coding on hardware; our hook would be weak (no hardware work), but a good "how far can LLMs go" story.
-- "The New York Times warns photographers not to update Photoshop over AI features" (HN 480, 398 comments): AI and creative work; possible angle with our ink portraits (no AI label rule) — check carefully before using.
-- "Show HN: Synth Patch Hero" (HN 87): small web game; games area if we can compare with our own hub games.
