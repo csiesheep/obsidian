@@ -16,7 +16,7 @@
 ## 商品
 | 商品 | 設計報告 | 銷售報告 | 狀態 | 定價（首月） |
 |---|---|---|---|---|
-| 房東帳本 2026 | [[etsy/landlord-ledger/設計報告]] | [[etsy/landlord-ledger/銷售報告]] | **上架中**（12/5，listing 4632801752）；12/11 換 1 個標籤 | $9.99（12/5 晚依 Insights 調整） |
+| 房東帳本 2026 | [[etsy/landlord-ledger/設計報告]] | [[etsy/landlord-ledger/銷售報告]] | **上架中**（12/5，listing 4632801752）；12/11 換 1 個標籤；12/14 換第一張照片 | $9.99（12/5 晚依 Insights 調整） |
 | 兒童家事與獎勵表 | [[etsy/kids-chore-chart/設計報告]] | [[etsy/kids-chore-chart/銷售報告]] | **上架中**（12/5，listing 4633069183） | $3.49（12/5 晚依 Insights 調整） |
 | 兒童閱讀紀錄可列印組 | [[etsy/kids-reading-log/設計報告]] | [[etsy/kids-reading-log/銷售報告]] | **上架中**（12/5，listing 4633271871） | $3.49 |
 | 存錢挑戰可列印組 | [[etsy/savings-challenge/設計報告]] | [[etsy/savings-challenge/銷售報告]] | **上架中**（12/5，listing 4633279324） | $2.49 |
@@ -56,12 +56,15 @@
 | 乘法練習單 1–12 | [[etsy/multiplication-worksheets/設計報告]] | — | **草稿**（12/12，listing 4638815884），等 owner 核准 | $1.99 入門價 |
 | 職場團隊遊戲組 | [[etsy/team-building-games/設計報告]] | — | **草稿**（12/13，listing 4639368859），等 owner 改寫 8 行規則＋列印說明並核准 | $2.49 入門價 |
 | 用藥紀錄可列印組 | [[etsy/medication-tracker/設計報告]] | — | 已設計（12/11） | $1.49 入門價 |
-| 退休派對遊戲組 | [[etsy/retirement-party-games/設計報告]] | — | 已設計（12/12） | $2.99 入門價 |
+| 退休派對遊戲組 | [[etsy/retirement-party-games/設計報告]] | — | **草稿**（12/14，listing 4640131518），等 owner 改寫 9 行規則＋橫幅＋列印說明並核准 | $2.99 入門價 |
 | 冬季無縫數位紙 24 款 | [[etsy/winter-digital-paper/設計報告]] | — | 已設計（12/12） | $1.99 入門價 |
 | 草寫英文練習單 | [[etsy/cursive-handwriting/設計報告]] | — | **草稿**（12/13，listing 4639366228），等 owner 改寫指示行並核准 | $2.49 入門價 |
 | 減重紀錄表 2027 | [[etsy/weight-loss-tracker/設計報告]] | — | 已設計（12/13） | $1.99 入門價 |
 | 2027 習慣追蹤表可列印組 | [[etsy/2027-habit-tracker/設計報告]] | — | 已設計（12/13），約 12/28 前核准才值得做 | $1.49 入門價 |
 | Excel 發票範本＋追蹤表 | [[etsy/invoice-template/設計報告]] | — | 已設計（12/13） | $2.99 入門價 |
+| 幼兒園數學練習單 | [[etsy/kindergarten-math-worksheets/設計報告]] | — | 已設計（12/14） | $1.99 入門價 |
+| A–Z 字母海報組 | [[etsy/alphabet-posters/設計報告]] | — | 已設計（12/14） | $2.49 入門價 |
+| 扣除額追蹤表 2027 | [[etsy/tax-deduction-tracker/設計報告]] | — | 已設計（12/14） | $3.49 入門價 |
 
 ## 每日回報
 放在 `etsy/daily/YYYY-MM-DD.md`。
