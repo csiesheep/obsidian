@@ -27,6 +27,13 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-11 | vibe coding | (Step 0) uploaded draft 30 from 2026-12-10, "agent recorded nothing" vs our 297 「我沒驗到」 delivery fields; no new topic today | https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/ | 996 | private, waiting for owner |
 | 2026-12-12 | tech | Dan Elton〈Detecting unreported random number generator usage in scientific papers and datasets〉（HN 459 分；seed 42 抓假資料，約 800 萬篇 419 筆）vs 生在中國「同一個 seed 同一條人生」：全專案只有一行 Math.random、23 份黃金值、10-22 分享連結種子對但引擎版本不對打開另一個人（§97） | https://moreisdifferent.blog/p/detecting-random-number-generator | 999 | private, waiting for owner |
 | 2026-12-13 | games | HN〈Cat Petting Simulator〉（@zubububu 的摸貓網頁玩具，HN 368 分、116 則；留言最多人要「摸錯會被咬」）vs 小羊遊戲間 1,597 款的 4388 遊玩數：做菜類 6.3% 的款數吃掉 44.6% 的遊玩次數、中位數 407；前 20 名做菜 12 款；挑戰題只給有分數的遊戲 | https://pet-the-cat.pages.dev/ | 1003 | private, waiting for owner |
+| 2026-12-14 | vibe coding | Ajay Chavda〈Opus & Sonnet keep breaking written rules in skills〉（HN 259 分、191 則；3,787 次擋下、Olson 42 題 Superpowers 對照）vs 我們 81 個排程任務：規則從文字搬到腳本（chrome_lock 36、run_check 1,079 判決 GO 990／STOP 89、threads_safety 20、私人檢查） | https://ajaychavda.com/blog/turn-off-superpowers-frontier-models | — | draft 33 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
+
+## Other candidates seen 2026-12-14 (not used)
+
+- "AI is writing the equivalent of the public internet every 15 days" sid.ai (HN 423): AI text volume; could pair with our 1,027 ink images / AI bio cards; not read.
+- "I turned my hometown into a 144 km² open world by talking to an old Echo Dot" quesma.com (HN 397): vibe-coded game world; games angle; not read.
+- "Show HN: logic puzzle game guiding lasers with mirrors and portals" lasergrid.app (HN 142): web game; possible hub listing angle; not read.
 
 ## Other candidates seen 2026-12-13 (not used)
 
@@ -76,8 +83,3 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 - "The Math Behind Counter-Strike Surfing" (HN 409) and "Sudoku's Hidden Rule" (HN 337): game-math essays; weak first-hand hook unless tied to china_life engine numbers.
 - "Claude and I found a dwarf planet candidate" (HN 430): AI-as-collaborator story; possible angle with our checker/falsify workflow.
 
-## Other candidates seen 2026-11-29 (not used)
-
-- "Does Task Framing Change How Claude Code Works? A Preliminary Study" (HN 971, xinyadu.github.io): strong vibe-coding hook with how our agent-team briefs are framed (TEAM.md, brief template); not read yet; vibe coding was used 11-28 so held.
-- "Silently degrading the model's capabilities is sabotage" (Tim Sweeney tweet, HN 922): weak first-hand hook unless we have model-quality numbers (AI bio card pass rate ~70%?).
-- "Guitar Hero, but for Hand Bells" dingdonghero.com (HN 55) and "Show HN: tiny live replica of SFO" (HN 500): web-game angles, weak first-hand hook.
