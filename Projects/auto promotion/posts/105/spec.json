@@ -1,0 +1,107 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/105",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {
+   "title": "咖哩一鍋的修行",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/105/src/cover.jpg",
+   "lines": [
+    "《カレー作り》做咖哩（ピコピコP）",
+    "圖：ピコピコP 官方"
+   ]
+  },
+  {
+   "title": "第一鍋：草莓九顆",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/105/src/straw.jpg",
+   "crop": [
+    240,
+    140,
+    560,
+    400
+   ],
+   "lines": [
+    "蔬菜整顆不切，草莓下了九顆",
+    "圖：做咖哩遊戲畫面（ピコピコP）"
+   ]
+  },
+  {
+   "title": "咖哩變粉紅",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/105/src/pink.jpg",
+   "crop": [
+    250,
+    140,
+    550,
+    400
+   ],
+   "lines": [
+    "水加滿、咖哩塊兩塊、燉 53 秒",
+    "圖：做咖哩遊戲畫面（ピコピコP）"
+   ]
+  },
+  {
+   "title": "70 分：B 家常咖哩",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/105/src/r70.jpg",
+   "crop": [
+    190,
+    150,
+    610,
+    430
+   ],
+   "lines": [
+    "「草莓隱味的粉紅大塊蔬菜咖哩飯」",
+    "圖：做咖哩遊戲畫面（ピコピコP）"
+   ]
+  },
+  {
+   "title": "第二鍋：洋蔥切成 210 塊",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/105/src/onion.jpg",
+   "crop": [
+    200,
+    170,
+    600,
+    420
+   ],
+   "lines": [
+    "馬鈴薯 83 塊、紅蘿蔔 36 塊",
+    "圖：做咖哩遊戲畫面（ピコピコP）"
+   ]
+  },
+  {
+   "title": "一塊巧克力，全鍋變黑",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/105/src/black.jpg",
+   "crop": [
+    250,
+    140,
+    550,
+    400
+   ],
+   "lines": [
+    "遊戲判定：巧克力放太多",
+    "圖：做咖哩遊戲畫面（ピコピコP）"
+   ]
+  },
+  {
+   "title": "67 分：C 還算咖哩",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/105/src/r67.jpg",
+   "crop": [
+    190,
+    150,
+    610,
+    430
+   ],
+   "lines": [
+    "認真切的輸給草莓那鍋 3 分",
+    "圖：做咖哩遊戲畫面（ピコピコP）"
+   ]
+  },
+  {
+   "title": "更多點了就玩",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": [
+    "games.csiesheep.com",
+    "更多點了就玩的網頁小遊戲，都在小羊遊戲間"
+   ]
+  }
+ ]
+}
