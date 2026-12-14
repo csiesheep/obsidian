@@ -1,0 +1,21 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/104",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {"title": "夜市鐵板的修行", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/104/src/cover.jpg",
+   "lines": ["《煎蚵！夜市蚵仔煎模擬器》", "圖：煎蚵！官方（yahikoashs／itch.io）"]},
+  {"title": "連三盤：國寶級文物", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/104/src/char.jpg", "crop": [20, 250, 580, 830],
+   "lines": ["碳化蚵仔煎，三盤都是 25 分", "圖：煎蚵！遊戲畫面（yahikoashs）"]},
+  {"title": "第四盤：小火慢煎再翻", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/104/src/golden.jpg", "crop": [40, 250, 560, 800],
+   "lines": ["料鋪好才開火，邊緣金黃才翻", "圖：煎蚵！遊戲畫面（yahikoashs）"]},
+  {"title": "淋醬上菜", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/104/src/plate.jpg", "crop": [30, 280, 570, 800],
+   "lines": ["甜辣醬＋醬油膏，可以混著淋", "圖：煎蚵！遊戲畫面（yahikoashs）"]},
+  {"title": "84 分：這盤賣得出去喔！", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/104/src/a84.jpg", "crop": [20, 255, 580, 830],
+   "lines": ["夜市傳奇要 85，青菜那格是零", "圖：煎蚵！遊戲畫面（yahikoashs）"]},
+  {"title": "結局圖鑑", "big": "2 ／ 20",
+   "lines": ["四盤只解開 2 種結局", "還有液態蚵仔煎（附吸管）、蚵仔麻糬、1000 片拼圖……"]},
+  {"title": "更多點了就玩", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": ["games.csiesheep.com", "更多點了就玩的網頁小遊戲，都在小羊遊戲間"]}
+ ]
+}
