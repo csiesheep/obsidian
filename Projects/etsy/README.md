@@ -59,7 +59,7 @@
 | 退休派對遊戲組 | [[etsy/retirement-party-games/設計報告]] | — | **草稿**（12/14，listing 4640131518），等 owner 改寫 9 行規則＋橫幅＋列印說明並核准 | $2.99 入門價 |
 | 冬季無縫數位紙 24 款 | [[etsy/winter-digital-paper/設計報告]] | — | 已設計（12/12） | $1.99 入門價 |
 | 草寫英文練習單 | [[etsy/cursive-handwriting/設計報告]] | — | **草稿**（12/13，listing 4639366228），等 owner 改寫指示行並核准 | $2.49 入門價 |
-| 減重紀錄表 2027 | [[etsy/weight-loss-tracker/設計報告]] | — | 已設計（12/13） | $1.99 入門價 |
+| 減重紀錄表 2027 | [[etsy/weight-loss-tracker/設計報告]] | — | **草稿**（12/14，listing 4640150101），等 owner 核准 | $1.99 入門價 |
 | 2027 習慣追蹤表可列印組 | [[etsy/2027-habit-tracker/設計報告]] | — | 已設計（12/13），約 12/28 前核准才值得做 | $1.49 入門價 |
 | Excel 發票範本＋追蹤表 | [[etsy/invoice-template/設計報告]] | — | 已設計（12/13） | $2.99 入門價 |
 | 幼兒園數學練習單 | [[etsy/kindergarten-math-worksheets/設計報告]] | — | 已設計（12/14） | $1.99 入門價 |
