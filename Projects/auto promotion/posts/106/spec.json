@@ -1,0 +1,107 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/106",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {
+   "title": "部長的鼻頭 423 根",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/106/src/cover.png",
+   "lines": [
+    "《鼻頭粉刺清除》（大市こんにゃく）",
+    "圖：大市こんにゃく 官方"
+   ]
+  },
+  {
+   "title": "第一招：熱毛巾",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/106/src/towel.jpg",
+   "crop": [
+    150,
+    0,
+    650,
+    330
+   ],
+   "lines": [
+    "先熱敷，結算還會記「熱毛巾：充分」",
+    "圖：遊戲畫面（大市こんにゃく）"
+   ]
+  },
+  {
+   "title": "第二招：粉刺棒",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/106/src/push.jpg",
+   "crop": [
+    100,
+    120,
+    480,
+    380
+   ],
+   "lines": [
+    "一壓，三根黃黃的冒出來",
+    "圖：遊戲畫面（大市こんにゃく）"
+   ]
+  },
+  {
+   "title": "再按 108 下：前後 9 根",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/106/src/push108.jpg",
+   "crop": [
+    140,
+    40,
+    740,
+    300
+   ],
+   "lines": [
+    "大半只冒頭，站在鼻子上不肯走",
+    "圖：遊戲畫面（大市こんにゃく）"
+   ]
+  },
+  {
+   "title": "第三招：粉刺貼",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/106/src/strip_on.jpg",
+   "crop": [
+    180,
+    0,
+    740,
+    260
+   ],
+   "lines": [
+    "貼上去，等它乾",
+    "圖：遊戲畫面（大市こんにゃく）"
+   ]
+  },
+  {
+   "title": "一撕：9 根變 142 根",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/106/src/strip_off.jpg",
+   "crop": [
+    150,
+    20,
+    650,
+    270
+   ],
+   "lines": [
+    "一口氣多 133 根，最長 6.2 mm",
+    "圖：遊戲畫面（大市こんにゃく）"
+   ]
+  },
+  {
+   "title": "結算：142 根、5 分 12 秒",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/106/src/result.jpg",
+   "crop": [
+    0,
+    0,
+    600,
+    600
+   ],
+   "lines": [
+    "還剩 281 根，江湖路遠",
+    "圖：遊戲結算畫面（大市こんにゃく）"
+   ]
+  },
+  {
+   "title": "更多點了就玩",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": [
+    "games.csiesheep.com",
+    "更多點了就玩的網頁小遊戲，都在小羊遊戲間"
+   ]
+  }
+ ]
+}
