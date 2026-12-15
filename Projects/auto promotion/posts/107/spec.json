@@ -1,0 +1,107 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/107",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {
+   "title": "擀一條超長蛋塔",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/107/src/keyart.jpg",
+   "lines": [
+    "《變身！超長蛋塔》（雪莉小遊戲）",
+    "圖：雪莉小遊戲 官方"
+   ]
+  },
+  {
+   "title": "長度榜首：5 公里",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/107/src/home.jpg",
+   "crop": [
+    0,
+    560,
+    469,
+    820
+   ],
+   "lines": [
+    "層數榜首：1 後面 300 個 0 層",
+    "圖：遊戲首頁（雪莉小遊戲）"
+   ]
+  },
+  {
+   "title": "第一條：狂折到 7,027 層",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/107/src/fold7027.jpg",
+   "crop": [
+    0,
+    60,
+    469,
+    640
+   ],
+   "lines": [
+    "只剩 6 公分長",
+    "圖：遊戲畫面（雪莉小遊戲）"
+   ]
+  },
+  {
+   "title": "出爐……變成一碗濃湯",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/107/src/soup.jpg",
+   "crop": [
+    0,
+    80,
+    469,
+    800
+   ],
+   "lines": [
+    "疊起來 10 公分，還沒有一隻貓高",
+    "圖：遊戲畫面（雪莉小遊戲）"
+   ]
+  },
+  {
+   "title": "長度榜：306,294 局裡第 306,294",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/107/src/result1.jpg",
+   "crop": [
+    0,
+    430,
+    469,
+    800
+   ],
+   "lines": [
+    "黑暗酥皮濃湯，C，45 分",
+    "圖：遊戲結算畫面（雪莉小遊戲）"
+   ]
+  },
+  {
+   "title": "第二條：加麵團擀到 2.30 公尺",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/107/src/dough230.jpg",
+   "crop": [
+    0,
+    60,
+    469,
+    800
+   ],
+   "lines": [
+    "只折兩次，4 層",
+    "圖：遊戲畫面（雪莉小遊戲）"
+   ]
+  },
+  {
+   "title": "出爐……變成威靈頓牛排",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/107/src/result2.jpg",
+   "crop": [
+    0,
+    0,
+    469,
+    760
+   ],
+   "lines": [
+    "曲奇威靈頓牛排，B，76 分",
+    "圖：遊戲結算畫面（雪莉小遊戲）"
+   ]
+  },
+  {
+   "title": "更多點了就玩",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": [
+    "games.csiesheep.com",
+    "更多點了就玩的網頁小遊戲，都在小羊遊戲間"
+   ]
+  }
+ ]
+}
