@@ -28,6 +28,7 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-12 | tech | Dan Elton〈Detecting unreported random number generator usage in scientific papers and datasets〉（HN 459 分；seed 42 抓假資料，約 800 萬篇 419 筆）vs 生在中國「同一個 seed 同一條人生」：全專案只有一行 Math.random、23 份黃金值、10-22 分享連結種子對但引擎版本不對打開另一個人（§97） | https://moreisdifferent.blog/p/detecting-random-number-generator | 999 | private, waiting for owner |
 | 2026-12-13 | games | HN〈Cat Petting Simulator〉（@zubububu 的摸貓網頁玩具，HN 368 分、116 則；留言最多人要「摸錯會被咬」）vs 小羊遊戲間 1,597 款的 4388 遊玩數：做菜類 6.3% 的款數吃掉 44.6% 的遊玩次數、中位數 407；前 20 名做菜 12 款；挑戰題只給有分數的遊戲 | https://pet-the-cat.pages.dev/ | 1003 | private, waiting for owner |
 | 2026-12-14 | vibe coding | Ajay Chavda〈Opus & Sonnet keep breaking written rules in skills〉（HN 259 分、191 則；3,787 次擋下、Olson 42 題 Superpowers 對照）vs 我們 81 個排程任務：規則從文字搬到腳本（chrome_lock 36、run_check 1,079 判決 GO 990／STOP 89、threads_safety 20、私人檢查） | https://ajaychavda.com/blog/turn-off-superpowers-frontier-models | — | draft 33 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
+| 2026-12-15 | vibe coding | (Step 0) uploaded draft 33 from 2026-12-14, "AI breaks written rules" vs our 81 scheduled tasks moving rules into scripts; no new topic today | https://ajaychavda.com/blog/turn-off-superpowers-frontier-models | 1005 | private, waiting for owner |
 
 ## Other candidates seen 2026-12-14 (not used)
 
