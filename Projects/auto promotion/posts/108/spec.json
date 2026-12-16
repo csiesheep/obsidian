@@ -1,0 +1,23 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/108",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {"title": "聞臭下馬", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/108/src/keyart.jpg",
+   "lines": ["《臭豆腐》（雪莉小遊戲）", "圖：雪莉小遊戲 官方"]},
+  {"title": "調滷水、泡豆腐，要炸、要烤還是要蒸", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/108/src/home.jpg", "crop": [0, 0, 860, 1500],
+   "lines": ["結局圖鑑一共 60 格", "圖：遊戲首頁（雪莉小遊戲）"]},
+  {"title": "第一缸：莧菜梗丟 8 把", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/108/src/amaranth.jpg", "crop": [0, 40, 323, 430],
+   "lines": ["「滷缸塞滿莧菜梗了！」再泡 2 週", "圖：遊戲畫面（雪莉小遊戲）"]},
+  {"title": "入味到爆炸：D，30 分", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/108/src/boom.jpg", "crop": [0, 60, 538, 680],
+   "lines": ["隔壁攤老闆：「喔，又是你家的臭豆腐。」", "圖：遊戲結算畫面（雪莉小遊戲）"]},
+  {"title": "第二缸：泡 2 天，剛好臭", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/108/src/soak2.jpg", "crop": [0, 30, 323, 420],
+   "lines": ["要炸、要烤還是要蒸？選炸", "圖：遊戲畫面（雪莉小遊戲）"]},
+  {"title": "回鍋大火 257°C……", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/108/src/black.jpg", "crop": [0, 120, 323, 450],
+   "lines": ["起鍋一看，四塊全黑", "圖：遊戲畫面（雪莉小遊戲）"]},
+  {"title": "竹炭臭豆腐：B，64 分", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/108/src/bamboo.jpg", "crop": [0, 60, 538, 650],
+   "lines": ["臭香 100、色澤 0", "圖：遊戲結算畫面（雪莉小遊戲）"]},
+  {"title": "更多點了就玩", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": ["games.csiesheep.com", "更多點了就玩的網頁小遊戲，都在小羊遊戲間"]}
+ ]
+}
