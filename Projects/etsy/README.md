@@ -68,6 +68,9 @@
 | 美式足球方格遊戲派對組 | [[etsy/football-squares/設計報告]] | — | 已設計（12/15） | $1.49 入門價 |
 | 帳單追蹤表 2027 | [[etsy/bill-tracker/設計報告]] | — | 已設計（12/15） | $1.99 入門價 |
 | 小型企業試算表組合包（5 合 1） | [[etsy/small-business-bundle/設計報告]] | — | 已設計（12/15），組成商品至少 3 個上架後才做 | $9.99 入門價 |
+| 禮券範本組（可填寫 PDF，24 款） | [[etsy/gift-certificate-template/設計報告]] | — | 已設計（12/16） | $2.49 入門價 |
+| 債務雪球追蹤表可列印組 | [[etsy/debt-snowball-tracker/設計報告]] | — | 已設計（12/16） | $1.49 入門價 |
+| 生日尋寶遊戲（兒童＋青少年） | [[etsy/birthday-scavenger-hunt/設計報告]] | — | 已設計（12/16） | $1.99 入門價 |
 
 ## 每日回報
 放在 `etsy/daily/YYYY-MM-DD.md`。
