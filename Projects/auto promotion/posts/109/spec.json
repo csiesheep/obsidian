@@ -1,0 +1,23 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/109",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {"title": "生肉上桌稱刺身", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/109/src/keyart.png", "crop": [0, 0, 1200, 630],
+   "lines": ["《雞排模擬器》（西林工作室）", "圖：雞排模擬器 官方"]},
+  {"title": "拍打、醃漬、裹粉、油炸、調味、切塊", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/109/src/title.jpg", "crop": [200, 84, 600, 516],
+   "lines": ["照客人點單做，旁邊還有直播在評分", "圖：遊戲首頁（西林工作室）"]},
+  {"title": "第一片：每一步都跳過", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/109/src/resultF.jpg", "crop": [0, 104, 675, 440],
+   "lines": ["刺身級生雞排，F，5 分，NT$0 慘遭退錢", "圖：遊戲結算畫面（西林工作室）"]},
+  {"title": "第二片：拍 16 下，醃兩面", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/109/src/marinade.jpg", "crop": [0, 50, 405, 470],
+   "lines": ["嫩度 100%，蜂蜜醬燒正反面各 92%", "圖：遊戲畫面（西林工作室）"]},
+  {"title": "大火搶酥……", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/109/src/fry.jpg", "crop": [0, 60, 675, 1060],
+   "lines": ["正面 76% 金黃完美，背面 96% 黑炭", "圖：遊戲畫面（西林工作室）"]},
+  {"title": "碳烤級焦黑雞排：C，48 分", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/109/src/resultC.jpg", "crop": [0, 222, 675, 395],
+   "lines": ["拍打 100、刀工 100，總分 48，賺 NT$60", "圖：遊戲結算畫面（西林工作室）"]},
+  {"title": "切塊、大辣，照單全收", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/109/src/cut.jpg", "crop": [0, 100, 675, 760],
+   "lines": ["做好可以 360° 轉著看自己的雞排", "圖：遊戲畫面（西林工作室）"]},
+  {"title": "更多點了就玩", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": ["games.csiesheep.com", "更多點了就玩的網頁小遊戲，都在小羊遊戲間"]}
+ ]
+}
