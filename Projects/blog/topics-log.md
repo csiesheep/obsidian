@@ -29,6 +29,13 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-13 | games | HN〈Cat Petting Simulator〉（@zubububu 的摸貓網頁玩具，HN 368 分、116 則；留言最多人要「摸錯會被咬」）vs 小羊遊戲間 1,597 款的 4388 遊玩數：做菜類 6.3% 的款數吃掉 44.6% 的遊玩次數、中位數 407；前 20 名做菜 12 款；挑戰題只給有分數的遊戲 | https://pet-the-cat.pages.dev/ | 1003 | private, waiting for owner |
 | 2026-12-14 | vibe coding | Ajay Chavda〈Opus & Sonnet keep breaking written rules in skills〉（HN 259 分、191 則；3,787 次擋下、Olson 42 題 Superpowers 對照）vs 我們 81 個排程任務：規則從文字搬到腳本（chrome_lock 36、run_check 1,079 判決 GO 990／STOP 89、threads_safety 20、私人檢查） | https://ajaychavda.com/blog/turn-off-superpowers-frontier-models | — | draft 33 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
 | 2026-12-15 | vibe coding | (Step 0) uploaded draft 33 from 2026-12-14, "AI breaks written rules" vs our 81 scheduled tasks moving rules into scripts; no new topic today | https://ajaychavda.com/blog/turn-off-superpowers-frontier-models | 1005 | private, waiting for owner |
+| 2026-12-16 | tech | HN〈Rtings discovers TV firmware mentioning their name, used to cheat during testing〉（821 分、239 則；LG judder 只在評測片上修好，韌體 43.22.38）vs 生在中國認得考官的三次：internal=1（§95，10-20）、關鍵字考題太寬 11 句被改標（#111）、空考場 guard（母體 0）；334／483、305／496、766 → 0 | https://news.ycombinator.com/item?id=50912948 | — | draft 34 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
+
+## Other candidates seen 2026-12-16 (not used)
+
+- "AI was cheap until we couldn't work without it" thepricer.org (HN 320, 361 comments): AI cost lock-in; pairs with AI bio card cap and 81 scheduled tasks, but cost angle overlaps post 987; not read.
+- "10 years after 'stop training radiologists', AI fails 81-93% of full CT reports" radaibench.org (HN 458): benchmark vs real-world; pairs with our verification posts; not read.
+- "Go Contributions in the LLM Era" go.dev (HN 469) / "Ask HN: Are you using your co-workers vibecoded tools?" (HN 380): vibe coding, held for rotation; not read.
 
 ## Other candidates seen 2026-12-14 (not used)
 
@@ -77,10 +84,3 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 - "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses" requesty.ai (HN 423): possible angle with our AI bio card cost (claude-haiku-5-5, cap 1,000/day, tokens_in/out in D1 bios table); not read.
 - "The Bitter Lesson Ate Your AI Factory" zmievsa.org (HN 111): agent-factory critique; pairs with the held "Self-hosted software development factory" candidate and our TEAM.md workflow; not read.
 - "Micromorts – visualizing your chances of dying" (HN 390): risk visualization; games angle with china_life death-cause stats; not read.
-
-## Other candidates seen 2026-11-30 (not used)
-
-- "Self-hosted software development factory" kudmitry.com (HN 246): strong agent-team hook (our TEAM.md / peer worktrees); vibe coding area, held for rotation; not read yet.
-- "The Math Behind Counter-Strike Surfing" (HN 409) and "Sudoku's Hidden Rule" (HN 337): game-math essays; weak first-hand hook unless tied to china_life engine numbers.
-- "Claude and I found a dwarf planet candidate" (HN 430): AI-as-collaborator story; possible angle with our checker/falsify workflow.
-
