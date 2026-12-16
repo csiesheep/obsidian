@@ -61,8 +61,8 @@
 | 草寫英文練習單 | [[etsy/cursive-handwriting/設計報告]] | — | **草稿**（12/13，listing 4639366228），等 owner 改寫指示行並核准 | $2.49 入門價 |
 | 減重紀錄表 2027 | [[etsy/weight-loss-tracker/設計報告]] | — | **草稿**（12/14，listing 4640150101），等 owner 核准 | $1.99 入門價 |
 | 2027 習慣追蹤表可列印組 | [[etsy/2027-habit-tracker/設計報告]] | — | **草稿**（12/15，listing 4640988367），等 owner 改寫列印說明並核准（約 12/28 前） | $1.49 入門價 |
-| Excel 發票範本＋追蹤表 | [[etsy/invoice-template/設計報告]] | — | 已設計（12/13） | $2.99 入門價 |
-| 幼兒園數學練習單 | [[etsy/kindergarten-math-worksheets/設計報告]] | — | 已設計（12/14） | $1.99 入門價 |
+| Excel 發票範本＋追蹤表 | [[etsy/invoice-template/設計報告]] | — | **草稿**（12/16，listing 4641866630），等 owner 核准 | $2.99 入門價 |
+| 幼兒園數學練習單 | [[etsy/kindergarten-math-worksheets/設計報告]] | — | **草稿**（12/16，listing 4641852665），等 owner 改寫 17 行指示＋4 行獎狀並核准 | $1.99 入門價 |
 | A–Z 字母海報組 | [[etsy/alphabet-posters/設計報告]] | — | 已設計（12/14） | $2.49 入門價 |
 | 扣除額追蹤表 2027 | [[etsy/tax-deduction-tracker/設計報告]] | — | 已設計（12/14） | $3.49 入門價 |
 | 美式足球方格遊戲派對組 | [[etsy/football-squares/設計報告]] | — | 已設計（12/15） | $1.49 入門價 |
