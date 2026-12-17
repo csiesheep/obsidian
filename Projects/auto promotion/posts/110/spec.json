@@ -1,0 +1,107 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/110",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {
+   "title": "一捲孤冰稱便便",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/110/src/keyart.jpg",
+   "crop": [
+    285,
+    0,
+    915,
+    630
+   ],
+   "lines": [
+    "《炒冰淇淋捲模擬器》（Kosukuma）",
+    "圖：炒冰淇淋捲模擬器 官方"
+   ]
+  },
+  {
+   "title": "第一杯：倒了就抹，抹了就捲",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/110/src/cup1_spread.jpg",
+   "crop": [
+    40,
+    20,
+    440,
+    300
+   ],
+   "lines": [
+    "奶漿 92 ml，小熊說「還很軟，再等等」",
+    "圖：遊戲畫面（Kosukuma）"
+   ]
+  },
+  {
+   "title": "1 捲，便便，0 分",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/110/src/cup1_result.jpg",
+   "crop": [
+    30,
+    170,
+    570,
+    630
+   ],
+   "lines": [
+    "壓扁、毛邊、太小；小熊：「這杯我來吃」",
+    "圖：遊戲結算畫面（Kosukuma）"
+   ]
+  },
+  {
+   "title": "第二杯：等到光澤消失",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/110/src/cup2_ready.jpg",
+   "crop": [
+    40,
+    0,
+    440,
+    300
+   ],
+   "lines": [
+    "切碎抹開，小熊喊「現在，捲吧」",
+    "圖：遊戲畫面（Kosukuma）"
+   ]
+  },
+  {
+   "title": "劃五刀，捲六捲",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/110/src/cup2_rolled.jpg",
+   "crop": [
+    40,
+    0,
+    440,
+    300
+   ],
+   "lines": [
+    "前五捲推完，小熊都說「裂了一點」",
+    "圖：遊戲畫面（Kosukuma）"
+   ]
+  },
+  {
+   "title": "六捲加擠花，仍是 0 分",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/110/src/cup2_result.jpg",
+   "crop": [
+    30,
+    150,
+    570,
+    630
+   ],
+   "lines": [
+    "六捲全寫「碎了」，倒送一台冰淇淋推車",
+    "圖：遊戲結算畫面（Kosukuma）"
+   ]
+  },
+  {
+   "title": "九級功力，在下卡在第一級",
+   "big": "便便 → 神",
+   "lines": [
+    "第 1 級便便，第 9 級炒冰淇淋捲之神",
+    "84 分起才是「夜市名攤」，96 分封神"
+   ]
+  },
+  {
+   "title": "更多點了就玩",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": [
+    "games.csiesheep.com",
+    "更多點了就玩的網頁小遊戲，都在小羊遊戲間"
+   ]
+  }
+ ]
+}
