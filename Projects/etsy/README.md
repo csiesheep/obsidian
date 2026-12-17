@@ -66,11 +66,14 @@
 | A–Z 字母海報組 | [[etsy/alphabet-posters/設計報告]] | — | 已設計（12/14） | $2.49 入門價 |
 | 扣除額追蹤表 2027 | [[etsy/tax-deduction-tracker/設計報告]] | — | 已設計（12/14） | $3.49 入門價 |
 | 美式足球方格遊戲派對組 | [[etsy/football-squares/設計報告]] | — | 已設計（12/15） | $1.49 入門價 |
-| 帳單追蹤表 2027 | [[etsy/bill-tracker/設計報告]] | — | 已設計（12/15） | $1.99 入門價 |
+| 帳單追蹤表 2027 | [[etsy/bill-tracker/設計報告]] | — | **草稿**（12/17，listing 4642703173），等 owner 核准 | $2.49 入門價（12/17 由 $1.99 上調） |
 | 小型企業試算表組合包（5 合 1） | [[etsy/small-business-bundle/設計報告]] | — | 已設計（12/15），組成商品至少 3 個上架後才做 | $9.99 入門價 |
 | 禮券範本組（可填寫 PDF，24 款） | [[etsy/gift-certificate-template/設計報告]] | — | 已設計（12/16） | $2.49 入門價 |
-| 債務雪球追蹤表可列印組 | [[etsy/debt-snowball-tracker/設計報告]] | — | 已設計（12/16） | $1.49 入門價 |
+| 債務雪球追蹤表可列印組 | [[etsy/debt-snowball-tracker/設計報告]] | — | **草稿**（12/17，listing 4642684854），等 owner 改寫 3 行並核准 | $1.49 入門價 |
 | 生日尋寶遊戲（兒童＋青少年） | [[etsy/birthday-scavenger-hunt/設計報告]] | — | 已設計（12/16） | $1.99 入門價 |
+| 密碼紀錄本可列印組 | [[etsy/password-log/設計報告]] | — | 已設計（12/17） | $1.49 入門價 |
+| 小商家訂購單＋收據範本組 | [[etsy/order-form-templates/設計報告]] | — | 已設計（12/17） | $1.99 入門價 |
+| 肯定語小卡可列印組（120 張） | [[etsy/affirmation-cards/設計報告]] | — | 已設計（12/17） | $2.49 入門價 |
 
 ## 每日回報
 放在 `etsy/daily/YYYY-MM-DD.md`。
