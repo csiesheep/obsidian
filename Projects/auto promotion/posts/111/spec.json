@@ -1,0 +1,15 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/111",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {"title": "一壺倒盡成濃湯", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/111/src/keyart.jpg", "lines": ["《水餃職人 3D》（怪奇口袋小遊戲）", "圖：水餃職人 官方"]},
+  {"title": "第一碗：水壺按住不放", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/111/src/A2_pour.jpg", "crop": [0, 150, 504, 720], "lines": ["倒到 60%……再倒到 75%，越過紅線", "圖：遊戲畫面（怪奇口袋小遊戲）"]},
+  {"title": "麵粉濃湯，1 分", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/111/src/A4_result.jpg", "crop": [0, 0, 504, 640], "lines": ["中途失敗，連餃子的影子都沒有", "圖：遊戲結算畫面（怪奇口袋小遊戲）"]},
+  {"title": "客人有話要說", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/111/src/A5_reviews.jpg", "crop": [0, 395, 504, 660], "lines": ["林阿嬤：「我點的是水餃，不是麵粉濃湯。」", "圖：遊戲結算畫面（怪奇口袋小遊戲）"]},
+  {"title": "第二碗：七個褶子", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/111/src/B09_pinch.jpg", "crop": [0, 150, 504, 790], "lines": ["兩手力道到綠色區就放，七褶七個「完美」", "圖：遊戲畫面（怪奇口袋小遊戲）"]},
+  {"title": "泡沫快滿就點水", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/111/src/B10_boil_1.jpg", "crop": [0, 140, 504, 800], "lines": ["點水三次；在下撈晚一步，熟度偏軟", "圖：遊戲畫面（怪奇口袋小遊戲）"]},
+  {"title": "92 分，S 大師級", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/111/src/B14_result.jpg", "crop": [0, 0, 504, 720], "lines": ["還解鎖隱藏的「金元寶餃」", "圖：遊戲結算畫面（怪奇口袋小遊戲）"]},
+  {"title": "更多點了就玩", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png", "lines": ["games.csiesheep.com", "更多點了就玩的網頁小遊戲，都在小羊遊戲間"]}
+ ]
+}
