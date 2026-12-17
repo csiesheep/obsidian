@@ -30,6 +30,7 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-14 | vibe coding | Ajay Chavda〈Opus & Sonnet keep breaking written rules in skills〉（HN 259 分、191 則；3,787 次擋下、Olson 42 題 Superpowers 對照）vs 我們 81 個排程任務：規則從文字搬到腳本（chrome_lock 36、run_check 1,079 判決 GO 990／STOP 89、threads_safety 20、私人檢查） | https://ajaychavda.com/blog/turn-off-superpowers-frontier-models | — | draft 33 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
 | 2026-12-15 | vibe coding | (Step 0) uploaded draft 33 from 2026-12-14, "AI breaks written rules" vs our 81 scheduled tasks moving rules into scripts; no new topic today | https://ajaychavda.com/blog/turn-off-superpowers-frontier-models | 1005 | private, waiting for owner |
 | 2026-12-16 | tech | HN〈Rtings discovers TV firmware mentioning their name, used to cheat during testing〉（821 分、239 則；LG judder 只在評測片上修好，韌體 43.22.38）vs 生在中國認得考官的三次：internal=1（§95，10-20）、關鍵字考題太寬 11 句被改標（#111）、空考場 guard（母體 0）；334／483、305／496、766 → 0 | https://news.ycombinator.com/item?id=50912948 | — | draft 34 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
+| 2026-12-17 | tech | (Step 0) uploaded draft 34 from 2026-12-16, "TV firmware knows the tester" vs china_life recognising its own checks (internal=1, #111, empty-population guard); no new topic today | https://news.ycombinator.com/item?id=50912948 | 1010 | private, waiting for owner |
 
 ## Other candidates seen 2026-12-16 (not used)
 
@@ -78,9 +79,3 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 - "AI adoption is an org design problem" (HN 177) and Yegge "my factory is finally running smoothly" (HN 268) / "The bitter lesson ate your AI factory" (HN 393): strong hook with TEAM.md roles, but overlaps post 931; needs a new angle.
 - "GameMaker adopts Godot's AI policy" (HN 231, 257 comments): AI contributions in game engines; overlaps post 956 unless the angle is our agent-written commits.
 - "The end of freelance web development" (HN 566, 476 comments): AI vs web freelancers; possible angle with post 874's income chart; not read.
-
-## Other candidates seen 2026-12-02 (not used)
-
-- "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses" requesty.ai (HN 423): possible angle with our AI bio card cost (claude-haiku-5-5, cap 1,000/day, tokens_in/out in D1 bios table); not read.
-- "The Bitter Lesson Ate Your AI Factory" zmievsa.org (HN 111): agent-factory critique; pairs with the held "Self-hosted software development factory" candidate and our TEAM.md workflow; not read.
-- "Micromorts – visualizing your chances of dying" (HN 390): risk visualization; games angle with china_life death-cause stats; not read.
