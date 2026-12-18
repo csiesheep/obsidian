@@ -1,0 +1,15 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/113",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {"title": "一碗炸出十一物", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/113/src/keyart.jpg", "lines": ["《滷肉飯專家！》（怪奇口袋小遊戲）", "圖：滷肉飯專家 官方"]},
+  {"title": "第一碗：洗米太用力", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/113/src/A02_wash_fail.jpg", "crop": [20, 250, 484, 790], "lines": ["米粒搓碎，意外炸出【炸米香】", "圖：遊戲畫面（怪奇口袋小遊戲）"]},
+  {"title": "大火燒乾：炸豬皮", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/113/src/A14_stew_fail.jpg", "crop": [20, 250, 484, 790], "lines": ["失敗評分五顆星：肉燥沒了，剩下脆脆的豬皮", "圖：遊戲畫面（怪奇口袋小遊戲）"]},
+  {"title": "香菜十一把：炸四季豆", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/113/src/A21_top_fail.jpg", "crop": [20, 250, 484, 790], "lines": ["配料疊成聖母峰，飯都看不到了", "圖：遊戲畫面（怪奇口袋小遊戲）"]},
+  {"title": "結算 0 分", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/113/src/AR0.jpg", "crop": [390, 20, 830, 580], "lines": ["「燒焦大災難」，一碗炸出 11 樣炸物", "圖：遊戲結算畫面（怪奇口袋小遊戲）"]},
+  {"title": "第二碗：紅蔥頭金黃就起鍋", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/113/src/B09_fry.jpg", "crop": [0, 130, 504, 790], "lines": ["五花切丁 18 塊，肉色、紅蔥頭都停在綠區", "圖：遊戲畫面（怪奇口袋小遊戲）"]},
+  {"title": "99 分，零失誤", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/113/src/BR0.jpg", "crop": [390, 20, 830, 580], "lines": ["解鎖圖鑑「滷肉飯之神」", "圖：遊戲結算畫面（怪奇口袋小遊戲）"]},
+  {"title": "更多點了就玩", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png", "lines": ["games.csiesheep.com", "更多點了就玩的網頁小遊戲，都在小羊遊戲間"]}
+ ]
+}
