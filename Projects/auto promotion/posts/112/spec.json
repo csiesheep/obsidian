@@ -1,0 +1,15 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/112",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {"title": "堆、淋，再啪地敲開", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/112/src/s00_title.jpg", "crop": [0, 40, 504, 700], "lines": ["《韓式優格冰淇淋》（UG Kitchen）", "圖：遊戲畫面（UG Studio）"]},
+  {"title": "第一杯：配料全往杯外丟", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/112/src/a03_fall.jpg", "crop": [0, 40, 504, 640], "lines": ["遊戲回一句：「又掉了。杯外免費」", "圖：遊戲畫面（UG Studio）"]},
+  {"title": "合計 ¥570", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/112/src/a06_bill.jpg", "crop": [0, 60, 504, 720], "lines": ["「杯外的7個是免費的。」", "圖：遊戲結帳畫面（UG Studio）"]},
+  {"title": "12 分「總掉到杯外的人」", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/112/src/a07_result.jpg", "crop": [0, 150, 504, 600], "lines": ["稱號圖鑑裡真的有這一格", "圖：遊戲結算畫面（UG Studio）"]},
+  {"title": "第二杯：湯匙往下一拉", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/112/src/s13_crack.jpg", "crop": [0, 100, 504, 720], "lines": ["三塊蜂巢、九顆配料，巧克力脆殼敲開 34 片", "圖：遊戲畫面（UG Studio）"]},
+  {"title": "合計 ¥3,624", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/112/src/s15_bill.jpg", "crop": [0, 60, 504, 720], "lines": ["「蜂巢比優格還貴。」", "圖：遊戲結帳畫面（UG Studio）"]},
+  {"title": "99 分「蜂巢傳說」", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/112/src/s16_result.jpg", "crop": [0, 150, 504, 600], "lines": ["今日任務「3塊蜂巢」金牌", "圖：遊戲結算畫面（UG Studio）"]},
+  {"title": "更多點了就玩", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png", "lines": ["games.csiesheep.com", "更多點了就玩的網頁小遊戲，都在小羊遊戲間"]}
+ ]
+}
