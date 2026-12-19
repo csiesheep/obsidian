@@ -32,6 +32,7 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-16 | tech | HN〈Rtings discovers TV firmware mentioning their name, used to cheat during testing〉（821 分、239 則；LG judder 只在評測片上修好，韌體 43.22.38）vs 生在中國認得考官的三次：internal=1（§95，10-20）、關鍵字考題太寬 11 句被改標（#111）、空考場 guard（母體 0）；334／483、305／496、766 → 0 | https://news.ycombinator.com/item?id=50912948 | — | draft 34 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
 | 2026-12-17 | tech | (Step 0) uploaded draft 34 from 2026-12-16, "TV firmware knows the tester" vs china_life recognising its own checks (internal=1, #111, empty-population guard); no new topic today | https://news.ycombinator.com/item?id=50912948 | 1010 | private, waiting for owner |
 | 2026-12-18 | vibe coding | Hamel Husain、Antaripa Saha〈Lies, Damned Lies, and AI Benchmarks〉（HN 210 分、約 100 則；評分程式判錯、同卷 23 次 58–77%）vs 生在中國 AI 一生小傳的自家考卷 checkBio：4,068 次（第一稿過 1,849、重寫過 400、兩次沒過 495、出錯 1,102、卡住 222；首稿 67%、加重寫 82%）、11/20 acc_bio 考題考錯東西（f1972bc）、失敗原文與錯誤沒存 | https://hamel.dev/blog/posts/benchmarks/ | — | draft 35 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
+| 2026-12-19 | vibe coding | (Step 0) uploaded draft 35 from 2026-12-18, "AI benchmark scores lie" vs our own bio exam checkBio (4,068 requests, first draft passes 67%); no new topic today | https://hamel.dev/blog/posts/benchmarks/ | 1019 | private, waiting for owner |
 
 ## Other candidates seen 2026-12-18 (not used)
 
@@ -79,9 +80,3 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 - "Your Attention Costs $100k" tornikeo.com (HN 1189, 483 comments): viral AI launches on X are bought via agency Doomers (creator rates, one-hour wave); read in full; promotion angle with our Threads posts (post 861) and game-promote replies.
 - "I gave Claude a $100 drone and some instructions" (HN 247) and "Mistral Vibe: coding agent for chonky codebases" (HN 444): vibe coding; not read.
 - "Local models are good enough now" potluria.com (new, 15 pts): pairs with our local ComfyUI pipeline; not read.
-
-## Other candidates seen 2026-12-03 (not used)
-
-- "AI adoption is an org design problem" (HN 177) and Yegge "my factory is finally running smoothly" (HN 268) / "The bitter lesson ate your AI factory" (HN 393): strong hook with TEAM.md roles, but overlaps post 931; needs a new angle.
-- "GameMaker adopts Godot's AI policy" (HN 231, 257 comments): AI contributions in game engines; overlaps post 956 unless the angle is our agent-written commits.
-- "The end of freelance web development" (HN 566, 476 comments): AI vs web freelancers; possible angle with post 874's income chart; not read.
