@@ -1,0 +1,67 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/114",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {
+   "title": "一隻孔雀，五個保育員",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/114/src/og.jpg",
+   "lines": [
+    "《動物方舟 Arkwood Zoo》免費網頁動物園",
+    "圖：動物方舟 官方"
+   ]
+  },
+  {
+   "title": "從一條步道開始",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/114/src/A_tutorial.jpg",
+   "crop": [
+    440,
+    90,
+    900,
+    560
+   ],
+   "lines": [
+    "圍欄、餵食槽、水槽，新手任務一步一步帶",
+    "圖：遊戲畫面（動物方舟）"
+   ]
+  },
+  {
+   "title": "12 天：評分 7、保育員 7 件事",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/114/src/G_round1.jpg",
+   "lines": [
+    "一隻孔雀、一位保育員，每天還淨賺約 $31",
+    "圖：遊戲統計與員工畫面（動物方舟）"
+   ]
+  },
+  {
+   "title": "加到 5 個保育員",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/114/src/E_keeper5_c.jpg",
+   "lines": [
+    "#2、#4 一件都沒做；7 天淨額 -$1,279",
+    "圖：遊戲員工畫面（動物方舟）"
+   ]
+  },
+  {
+   "title": "圖鑑 1／118",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/114/src/D_dex.jpg",
+   "crop": [
+    600,
+    185,
+    1120,
+    410
+   ],
+   "lines": [
+    "另有台灣本土、恐龍、冰河、海洋擴充包",
+    "圖：遊戲圖鑑畫面（動物方舟）"
+   ]
+  },
+  {
+   "title": "更多點了就玩",
+   "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": [
+    "games.csiesheep.com",
+    "更多點了就玩的網頁小遊戲，都在小羊遊戲間"
+   ]
+  }
+ ]
+}
