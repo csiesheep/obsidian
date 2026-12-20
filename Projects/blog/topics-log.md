@@ -33,6 +33,13 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-17 | tech | (Step 0) uploaded draft 34 from 2026-12-16, "TV firmware knows the tester" vs china_life recognising its own checks (internal=1, #111, empty-population guard); no new topic today | https://news.ycombinator.com/item?id=50912948 | 1010 | private, waiting for owner |
 | 2026-12-18 | vibe coding | Hamel Husain、Antaripa Saha〈Lies, Damned Lies, and AI Benchmarks〉（HN 210 分、約 100 則；評分程式判錯、同卷 23 次 58–77%）vs 生在中國 AI 一生小傳的自家考卷 checkBio：4,068 次（第一稿過 1,849、重寫過 400、兩次沒過 495、出錯 1,102、卡住 222；首稿 67%、加重寫 82%）、11/20 acc_bio 考題考錯東西（f1972bc）、失敗原文與錯誤沒存 | https://hamel.dev/blog/posts/benchmarks/ | — | draft 35 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
 | 2026-12-19 | vibe coding | (Step 0) uploaded draft 35 from 2026-12-18, "AI benchmark scores lie" vs our own bio exam checkBio (4,068 requests, first draft passes 67%); no new topic today | https://hamel.dev/blog/posts/benchmarks/ | 1019 | private, waiting for owner |
+| 2026-12-20 | games | （無外部來源，自家材料）生在中國水墨圖庫的「不畫清單」：引擎沒紀錄就不配圖；4b 728 格畫 379、4c 65 格畫 49；守寡不畫（2.6%）；出家、為奴、守節不畫（理由沒記）；3,000 世模擬一世平均 5.52 張、非農民人生年 37.6% 退回農民頭像 | （無；china_life docs/design.md §98.17） | — | draft 36 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
+
+## Other candidates seen 2026-12-20 (not used)
+
+- "ADHD Simulator" Straits Times interactive (HN 323, 198 comments): simulation-and-empathy angle with china_life; straitstimes.com refuses web-fetch, HN thread read only in part; health topic, held.
+- "Fast Software Rendered 3D Graphics in an Interpreted Language" pointersgonewild.com (HN 54): read in full; tech, weak first-hand hook.
+- "Don't pay Claude API rates" lukasschwab.me (HN 849): AI cost; pairs with AI bio card cost, but overlaps post 987; not read.
 
 ## Other candidates seen 2026-12-18 (not used)
 
