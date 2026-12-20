@@ -1,0 +1,21 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/116",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {"title": "掰開，能拉幾公分？", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/116/src/cover.jpg",
+   "lines": ["《杜拜巧克力麻糬》炒、包、掰開", "圖：UG Studio 官方"]},
+  {"title": "第一顆：包的時候破了", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/116/src/a_torn.jpg", "crop": [300, 170, 910, 650],
+   "lines": ["皮拉太薄、沒冰就搓，餡從破洞露出來", "圖：杜拜巧克力麻糬遊戲畫面（UG Studio）"]},
+  {"title": "17 分：卡達菲絲軟趴趴的人", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/116/src/a_card17.jpg", "crop": [313, 65, 881, 632],
+   "lines": ["七項幾乎全打叉，猛力一扯只拉 11.4 公分", "圖：杜拜巧克力麻糬遊戲畫面（UG Studio）"]},
+  {"title": "第二顆：照著圈拉皮", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/116/src/b_stretch.jpg", "crop": [150, 200, 1060, 770],
+   "lines": ["白圈拉到變綠，餡先冰透再搓圓", "圖：杜拜巧克力麻糬遊戲畫面（UG Studio）"]},
+  {"title": "87 分：超會拉的上班族", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/116/src/b_result87.jpg", "crop": [0, 240, 1211, 870],
+   "lines": ["慢慢拉，拉長 22.3 公分；只輸在卡達菲絲炒太白", "圖：杜拜巧克力麻糬遊戲畫面（UG Studio）"]},
+  {"title": "今日題目：已達成", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/116/src/b_home.jpg", "crop": [100, 20, 1111, 880],
+   "lines": ["抹茶：包好不破，拉長 15 公分", "圖：杜拜巧克力麻糬遊戲畫面（UG Studio）"]},
+  {"title": "更多點了就玩", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": ["games.csiesheep.com", "更多點了就玩的網頁小遊戲，都在小羊遊戲間"]}
+ ]
+}
