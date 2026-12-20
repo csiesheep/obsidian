@@ -1,0 +1,21 @@
+{
+ "out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/115",
+ "brand": "小羊遊戲間",
+ "series": "熱門遊戲介紹",
+ "slides": [
+  {"title": "手掌大的馬卡龍", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/115/src/cover.jpg",
+   "lines": ["《巨大マカロン作り》直徑 9 公分", "圖：ピコピコP 官方"]},
+  {"title": "第一批：一口氣做 10 顆", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/115/src/a_tray.jpg", "crop": [110, 80, 620, 500],
+   "lines": ["20 片全擠到「はみだした！」，色素沒拌開", "圖：巨大マカロン作り遊戲畫面（ピコピコP）"]},
+  {"title": "出爐：一片片裂開", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/115/src/a_baked.jpg", "crop": [0, 170, 727, 500],
+   "lines": ["只晾 16 分、180℃ 烤：裙邊沒長出來", "圖：巨大マカロン作り遊戲畫面（ピコピコP）"]},
+  {"title": "21 分：ドンマイ", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/115/src/a_result21.jpg", "crop": [0, 60, 727, 400],
+   "lines": ["「10色の 巨大マカロン」，十顆全是大理石紋", "圖：巨大マカロン作り遊戲畫面（ピコピコP）"]},
+  {"title": "第二批：只做 1 顆", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/115/src/b_baked.jpg", "crop": [0, 150, 727, 400],
+   "lines": ["晾滿 40 分、140℃：「フリフリの 足！」", "圖：巨大マカロン作り遊戲畫面（ピコピコP）"]},
+  {"title": "100 分：パティシエ級", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/115/src/b_result100.jpg", "crop": [100, 40, 627, 400],
+   "lines": ["「コーラルの 巨大マカロン」，八項全滿", "圖：巨大マカロン作り遊戲畫面（ピコピコP）"]},
+  {"title": "更多點了就玩", "image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/91/src/hub.png",
+   "lines": ["games.csiesheep.com", "更多點了就玩的網頁小遊戲，都在小羊遊戲間"]}
+ ]
+}
