@@ -34,6 +34,13 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-18 | vibe coding | Hamel Husain、Antaripa Saha〈Lies, Damned Lies, and AI Benchmarks〉（HN 210 分、約 100 則；評分程式判錯、同卷 23 次 58–77%）vs 生在中國 AI 一生小傳的自家考卷 checkBio：4,068 次（第一稿過 1,849、重寫過 400、兩次沒過 495、出錯 1,102、卡住 222；首稿 67%、加重寫 82%）、11/20 acc_bio 考題考錯東西（f1972bc）、失敗原文與錯誤沒存 | https://hamel.dev/blog/posts/benchmarks/ | — | draft 35 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
 | 2026-12-19 | vibe coding | (Step 0) uploaded draft 35 from 2026-12-18, "AI benchmark scores lie" vs our own bio exam checkBio (4,068 requests, first draft passes 67%); no new topic today | https://hamel.dev/blog/posts/benchmarks/ | 1019 | private, waiting for owner |
 | 2026-12-20 | games | （無外部來源，自家材料）生在中國水墨圖庫的「不畫清單」：引擎沒紀錄就不配圖；4b 728 格畫 379、4c 65 格畫 49；守寡不畫（2.6%）；出家、為奴、守節不畫（理由沒記）；3,000 世模擬一世平均 5.52 張、非農民人生年 37.6% 退回農民頭像 | （無；china_life docs/design.md §98.17） | — | draft 36 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
+| 2026-12-21 | games | (Step 0) uploaded draft 36 from 2026-12-20, 生在中國水墨圖庫的「不畫清單」; no new topic today | （無；china_life docs/design.md §98.17） | 1023 | private, waiting for owner |
+
+## Other candidates seen 2026-12-21 (not used)
+
+- "Block Anthropic traffic from your websites" github.com/LEXUGE/robotic (HN 1594, 644 comments) / "Goodbye, Anthropic" verne.sh (HN 1578): vibe coding; hook: our games and workflow lean on one AI vendor (china_life AI bio card calls the Claude API); not read.
+- "Hacks went exponential in 2026 – CVEs hit a 32x pace" petervijeh.com (HN 232): tech; could pair with our own site/deploy checks; not read.
+- "I got a live feed of everyone's Gemini chat titles" paul.koeck.dev (HN 818): privacy; overlaps post 959; not read.
 
 ## Other candidates seen 2026-12-20 (not used)
 
@@ -81,9 +88,3 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 - "Asked coding agents to record the problems while working, they recorded nothing" deepsense.ai (HN 30): strong hook with our peers' reports and orch-checker; vibe coding was used 12-06/07 so held.
 - "Ask HN: Is learning a waste of time?" (HN 831, 733 comments) and "Ask HN: Is AI 'Skill' Irrelevant?" (HN 418): AI and learning; first-hand hook weak unless tied to running the agent team; not read.
 - "They are vibecoding in the field" fig.blue (HN 620): vibe coding; not read.
-
-## Other candidates seen 2026-12-06 (not used)
-
-- "Your Attention Costs $100k" tornikeo.com (HN 1189, 483 comments): viral AI launches on X are bought via agency Doomers (creator rates, one-hour wave); read in full; promotion angle with our Threads posts (post 861) and game-promote replies.
-- "I gave Claude a $100 drone and some instructions" (HN 247) and "Mistral Vibe: coding agent for chonky codebases" (HN 444): vibe coding; not read.
-- "Local models are good enough now" potluria.com (new, 15 pts): pairs with our local ComfyUI pipeline; not read.
