@@ -18,7 +18,7 @@
 |---|---|---|---|---|
 | 房東帳本 2026 | [[etsy/landlord-ledger/設計報告]] | [[etsy/landlord-ledger/銷售報告]] | **上架中**（12/5，listing 4632801752）；12/11 換 1 個標籤；12/14 換第一張照片 | $9.99（12/5 晚依 Insights 調整） |
 | 兒童家事與獎勵表 | [[etsy/kids-chore-chart/設計報告]] | [[etsy/kids-chore-chart/銷售報告]] | **上架中**（12/5，listing 4633069183）；12/19 滿 14 天換第一張照片 | $3.49（12/5 晚依 Insights 調整） |
-| 兒童閱讀紀錄可列印組 | [[etsy/kids-reading-log/設計報告]] | [[etsy/kids-reading-log/銷售報告]] | **上架中**（12/5，listing 4633271871） | $3.49 |
+| 兒童閱讀紀錄可列印組 | [[etsy/kids-reading-log/設計報告]] | [[etsy/kids-reading-log/銷售報告]] | **上架中**（12/5，listing 4633271871）；12/22 換 1 個標籤 | $3.49 |
 | 存錢挑戰可列印組 | [[etsy/savings-challenge/設計報告]] | [[etsy/savings-challenge/銷售報告]] | **上架中**（12/5，listing 4633279324）；12/21 換 1 個標籤 | $2.49 |
 | 小型企業記帳表 2026 | [[etsy/business-bookkeeping/設計報告]] | [[etsy/business-bookkeeping/銷售報告]] | **上架中**（12/5，listing 4633276431）；12/8 改標題 | $5.99 |
 | 婚禮預算表 | [[etsy/wedding-budget/設計報告]] | [[etsy/wedding-budget/銷售報告]] | **上架中**（12/5，listing 4633282975）；12/20 改標題 | $3.99 |
@@ -85,8 +85,11 @@
 | 2027 數位教師手帳 | [[etsy/digital-teacher-planner/設計報告]] | — | 已設計（12/20） | $3.99 入門價 |
 | 告別式程序單範本組 | [[etsy/funeral-program-template/設計報告]] | — | 已設計（12/20） | $2.99 入門價 |
 | 書籍追蹤試算表 2027 | [[etsy/book-tracker/設計報告]] | — | **草稿**（12/21，listing 4645559038），等 owner 核准（新年旺季） | $4.99 入門價 |
-| 2027 閱讀手帳可列印組 | [[etsy/reading-journal/設計報告]] | — | 已設計（12/21） | $2.99 入門價 |
+| 2027 閱讀手帳可列印組 | [[etsy/reading-journal/設計報告]] | — | **草稿**（12/22，listing 4646343138），等 owner 改寫 1 行並核准 | $2.99 入門價 |
 | 可列印密室逃脫（10 道謎題） | [[etsy/printable-escape-room/設計報告]] | — | 已設計（12/21），1 月再查一次需求 | $4.49 入門價 |
+| 2027 願景板素材包（600+ 文字短語、物件插圖、無人物） | [[etsy/vision-board-kit/設計報告]] | — | 已設計（12/22），約 12/30 前核准才值得做 | $2.99 入門價 |
+| 座位表範本 Excel（名單打一次自動排好） | [[etsy/seating-chart-template/設計報告]] | — | 已設計（12/22） | $3.99 入門價 |
+| 如廁訓練貼紙表（8 個原創主題） | [[etsy/potty-training-chart/設計報告]] | — | 已設計（12/22） | $1.99 入門價 |
 
 ## 每日回報
 放在 `etsy/daily/YYYY-MM-DD.md`。
