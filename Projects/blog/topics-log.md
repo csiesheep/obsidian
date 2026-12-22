@@ -35,6 +35,13 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-19 | vibe coding | (Step 0) uploaded draft 35 from 2026-12-18, "AI benchmark scores lie" vs our own bio exam checkBio (4,068 requests, first draft passes 67%); no new topic today | https://hamel.dev/blog/posts/benchmarks/ | 1019 | private, waiting for owner |
 | 2026-12-20 | games | （無外部來源，自家材料）生在中國水墨圖庫的「不畫清單」：引擎沒紀錄就不配圖；4b 728 格畫 379、4c 65 格畫 49；守寡不畫（2.6%）；出家、為奴、守節不畫（理由沒記）；3,000 世模擬一世平均 5.52 張、非農民人生年 37.6% 退回農民頭像 | （無；china_life docs/design.md §98.17） | — | draft 36 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
 | 2026-12-21 | games | (Step 0) uploaded draft 36 from 2026-12-20, 生在中國水墨圖庫的「不畫清單」; no new topic today | （無；china_life docs/design.md §98.17） | 1023 | private, waiting for owner |
+| 2026-12-22 | tech | JFrog〈LeaderboardCoup〉（HN 322 分、98 則；skills.sh 熱門榜 9,844 個 skill 約 2,870 個是 Windows 木馬，安裝數疑似灌的）vs 小羊遊戲間的上架紀錄：4388 熱門前 1000 名上架 692、三成沒上；複查 2,017 款建議不上 679；品質分數不看點擊數；我們 32 個 skill 30 個自寫、nuwa 釘 commit | https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ | 1029 | private, waiting for owner |
+
+## Other candidates seen 2026-12-22 (not used)
+
+- Opus 5.6 / Sonnet 5.6 refusal wave (HN 1,230 release; "XSS audit refused" 1,065; number theory 646; family tree 637; "canceling Max" 751): big Chinese interest too, but we found no refusal records in our own files; usable only if the owner has first-hand refusals; not read.
+- "Upload your agent logs to accelerate open-source LLM research" commontraces.org (HN 845): ties to our session logs / memory posts (981); privacy angle; not read.
+- Skills security angle already covered twice (959 data destination, 1029 leaderboard); do not repeat skills for 60 days.
 
 ## Other candidates seen 2026-12-21 (not used)
 
