@@ -1,8 +1,10 @@
 # 遊戲樓系列（@csiesheep，Threads，週日 21:00，每棟不同主題）
 
-狀態：等 owner 看過才發（owner 2026-12-24：「每一篇不同主題 遊戲類型，AI model 等」）。不放圖，連結只放第一則自己的回覆。
+狀態：第 1 棟已發（owner「現在先發一篇」）；第 2–4 棟等 owner 說好才發，日期是提議（owner 2026-12-24：「每一篇不同主題 遊戲類型，AI model 等」）。不放圖，連結只放第一則自己的回覆。
 
-## 第 1 棟 2026-12-27 AI 模型
+## 第 1 棟 AI 模型
+
+已發 2026-12-24 06:50：https://www.threads.com/@csiesheep/post/DhTvV1tI71i （第一則回覆 https://www.threads.com/@csiesheep/post/DhTvZb2I8bH ）
 
 ### 主文
 最近脆上一堆 AI 做的小遊戲
