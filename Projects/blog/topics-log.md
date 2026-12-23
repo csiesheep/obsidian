@@ -36,6 +36,13 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-20 | games | （無外部來源，自家材料）生在中國水墨圖庫的「不畫清單」：引擎沒紀錄就不配圖；4b 728 格畫 379、4c 65 格畫 49；守寡不畫（2.6%）；出家、為奴、守節不畫（理由沒記）；3,000 世模擬一世平均 5.52 張、非農民人生年 37.6% 退回農民頭像 | （無；china_life docs/design.md §98.17） | — | draft 36 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
 | 2026-12-21 | games | (Step 0) uploaded draft 36 from 2026-12-20, 生在中國水墨圖庫的「不畫清單」; no new topic today | （無；china_life docs/design.md §98.17） | 1023 | private, waiting for owner |
 | 2026-12-22 | tech | JFrog〈LeaderboardCoup〉（HN 322 分、98 則；skills.sh 熱門榜 9,844 個 skill 約 2,870 個是 Windows 木馬，安裝數疑似灌的）vs 小羊遊戲間的上架紀錄：4388 熱門前 1000 名上架 692、三成沒上；複查 2,017 款建議不上 679；品質分數不看點擊數；我們 32 個 skill 30 個自寫、nuwa 釘 commit | https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ | 1029 | private, waiting for owner |
+| 2026-12-23 | vibe coding | HN〈Claude won't finish an XSS audit on my own website without “Defense Access”〉（1,717 分、515 則）＋〈Tell HN: Claude Is Stopping My Everything〉（819 分、312 則）vs 我們 58 筆「卡住，已寄 email」（11-02→12-23）：平台 24、Chrome 21、本機 9、自家檢查 3、權限檢查 1、模型拒絕 0；10/25–10/31 權限檢查擋 8 次（登出切帳號、AI 標籤），11/01 寫明允許點擊、11/07 兩個 Chrome 後只剩 1 次 | https://news.ycombinator.com/item?id=51002442 | 1034 | private, waiting for owner |
+
+## Other candidates seen 2026-12-23 (not used)
+
+- "The bitter lesson is still upon us" plicara.ai (HN 254, 147 comments): AI scaling vs hand-built rules; could pair with our scripts-over-prompts posts; not read.
+- "Mistral launching new Max-Tier: $1.8k in Vibe usage" (HN 380): vibe-coding cost; overlaps post 987 cost angle; not read.
+- "Walkable Library of Alexandria in 154 KB of procedural Three.js" sunfield.dev (HN 6): tiny web world; games area, possible hub angle; not read.
 
 ## Other candidates seen 2026-12-22 (not used)
 
@@ -90,8 +97,3 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 - "Danish nonprofit Facebook alternative passed its two-year user goal in two days" (HN 347): growth story; could pair with our player numbers; not read.
 - "Programming Vehicles in Games" wassimulator (HN 41) and "Qwen-SVG" (HN 119, overlaps post 967): games/tech; not read.
 
-## Other candidates seen 2026-12-08 (not used)
-
-- "Asked coding agents to record the problems while working, they recorded nothing" deepsense.ai (HN 30): strong hook with our peers' reports and orch-checker; vibe coding was used 12-06/07 so held.
-- "Ask HN: Is learning a waste of time?" (HN 831, 733 comments) and "Ask HN: Is AI 'Skill' Irrelevant?" (HN 418): AI and learning; first-hand hook weak unless tied to running the agent team; not read.
-- "They are vibecoding in the field" fig.blue (HN 620): vibe coding; not read.
