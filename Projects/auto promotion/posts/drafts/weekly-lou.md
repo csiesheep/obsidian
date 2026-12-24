@@ -30,7 +30,7 @@ Claude、GPT、Gemini 都可以
 
 ### 第一則自己的回覆
 先上一道：《鹽酥雞攤，今晚你顧》
-👉 https://games.csiesheep.com/g/th-saltstall
+👉 https://games.csiesheep.com/g/th-saltstall?src=th_mylou_2
 這款是別人做的，我收在自己做的小羊遊戲間裡，裡面還有炒飯、牛排、章魚燒
 
 ## 第 3 棟 兩個人玩
@@ -45,7 +45,7 @@ Claude、GPT、Gemini 都可以
 
 ### 第一則自己的回覆
 先丟一款：《羽球對決 2.5D》，可以開線上房間跟朋友對打
-👉 https://games.csiesheep.com/g/668
+👉 https://games.csiesheep.com/g/668?src=th_mylou_3
 這款是別人做的，收在我做的小羊遊戲間裡。樓裡丟上來的，適合的我也會收進去～
 
 ## 第 4 棟 做的第一款遊戲
@@ -61,7 +61,7 @@ Claude、GPT、Gemini 都可以
 ### 第一則自己的回覆
 我丟現在還在做的這個：小羊遊戲間，把網頁小遊戲收在一起，點開就能玩
 想讓更多人玩到你的遊戲，在樓裡說一聲，適合的我會收進去～
-👉 https://games.csiesheep.com/
+👉 https://games.csiesheep.com/?src=th_mylou_4
 
 ## 之後的主題
 上班摸魚、療癒、猜謎、射擊；單一模型：Claude 做的、GPT 做的、Gemini 做的
