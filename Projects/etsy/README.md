@@ -83,16 +83,19 @@
 | 購物清單可列印組 | [[etsy/grocery-list/設計報告]] | — | 已設計（12/19） | $1.49 入門價 |
 | 社群內容行事曆 2027 | [[etsy/content-calendar/設計報告]] | — | **草稿**（12/21，listing 4645603425），等 owner 改寫 1 行並核准 | $4.49 入門價（12/21 由 $2.99 上調） |
 | 2027 數位教師手帳 | [[etsy/digital-teacher-planner/設計報告]] | — | 已設計（12/20） | $3.99 入門價 |
-| 告別式程序單範本組 | [[etsy/funeral-program-template/設計報告]] | — | 已設計（12/20） | $2.99 入門價 |
+| 告別式程序單範本組 | [[etsy/funeral-program-template/設計報告]] | — | **草稿**（12/24，listing 4647863273），等 owner 改寫 1 行並核准 | $3.49 入門價（12/24 由 $2.99 上調） |
 | 書籍追蹤試算表 2027 | [[etsy/book-tracker/設計報告]] | — | **草稿**（12/21，listing 4645559038），等 owner 核准（新年旺季） | $4.99 入門價 |
 | 2027 閱讀手帳可列印組 | [[etsy/reading-journal/設計報告]] | — | **草稿**（12/22，listing 4646343138），等 owner 改寫 1 行並核准 | $2.99 入門價 |
 | 可列印密室逃脫（10 道謎題） | [[etsy/printable-escape-room/設計報告]] | — | 已設計（12/21），1 月再查一次需求 | $4.49 入門價 |
 | 2027 願景板素材包（600+ 文字短語、物件插圖、無人物） | [[etsy/vision-board-kit/設計報告]] | — | 已設計（12/22）；12/23 跳過（來不及 12/30 前核准），留到明年 12 月 | $2.99 入門價 |
 | 座位表範本 Excel（名單打一次自動排好） | [[etsy/seating-chart-template/設計報告]] | — | **草稿**（12/23，listing 4647174623），等 owner 改寫 1 行並核准 | $3.99 入門價 |
 | 如廁訓練貼紙表（8 個原創主題） | [[etsy/potty-training-chart/設計報告]] | — | 已設計（12/22） | $1.99 入門價 |
-| 曼陀羅著色頁 100 張（程式生成） | [[etsy/mandala-coloring-pages/設計報告]] | — | 已設計（12/23） | $1.99 入門價 |
+| 曼陀羅著色頁 100 張（程式生成） | [[etsy/mandala-coloring-pages/設計報告]] | — | **草稿**（12/24，listing 4647935581），缺 2 個 PNG 壓縮檔待補；之後等 owner 改寫 1 行並核准 | $1.99 入門價 |
 | 兒童數字著色 60 張（附解答） | [[etsy/color-by-number-kids/設計報告]] | — | 已設計（12/23） | $1.99 入門價 |
 | 營業計畫書範本（可填 PDF＋Excel 財務） | [[etsy/business-plan-template/設計報告]] | — | 已設計（12/23） | $3.99 入門價 |
+| 旅行行程表範本（Excel＋可填 PDF） | [[etsy/travel-itinerary-template/設計報告]] | — | 已設計（12/24） | $3.49 入門價 |
+| 愛情兌換券小本（40 張原創＋20 張空白） | [[etsy/love-coupon-book/設計報告]] | — | 已設計（12/24），1 月中前做（情人節） | $1.99 入門價 |
+| 2027 園藝手帳可列印組 | [[etsy/garden-planner-printable/設計報告]] | — | 已設計（12/24） | $2.99 入門價 |
 
 ## 每日回報
 放在 `etsy/daily/YYYY-MM-DD.md`。
