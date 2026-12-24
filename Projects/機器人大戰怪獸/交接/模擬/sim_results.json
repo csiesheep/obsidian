@@ -1,0 +1,121 @@
+{
+ "equal": {
+  "win": {
+   "monster-collapse": 41.2,
+   "monster-forced": 3.7,
+   "monster-meta": 4.2,
+   "robot": 49.1,
+   "robot-late": 1.9
+  },
+  "days": [
+   24,
+   31,
+   39
+  ],
+  "attacks": 11.0,
+  "peak": 24.4,
+  "assaults": 1.58
+ },
+ "no relief": {
+  "win": {
+   "monster-collapse": 43.8,
+   "monster-forced": 2.0,
+   "monster-meta": 3.9,
+   "robot": 48.4,
+   "robot-late": 1.8
+  },
+  "days": [
+   24,
+   30,
+   37
+  ],
+  "attacks": 10.4,
+  "peak": 22.9,
+  "assaults": 1.48
+ },
+ "no adapt": {
+  "win": {
+   "monster-collapse": 24.3,
+   "monster-forced": 14.0,
+   "monster-meta": 6.0,
+   "robot": 49.6,
+   "robot-late": 6.1
+  },
+  "days": [
+   24,
+   32,
+   42
+  ],
+  "attacks": 9.5,
+  "peak": 19.7,
+  "assaults": 1.72
+ },
+ "robot+20%": {
+  "win": {
+   "monster-collapse": 11.2,
+   "monster-forced": 12.6,
+   "monster-meta": 3.0,
+   "robot": 65.3,
+   "robot-late": 8.0
+  },
+  "days": [
+   22,
+   31,
+   42
+  ],
+  "attacks": 3.8,
+  "peak": 11.5,
+  "assaults": 1.9
+ },
+ "monster+20%": {
+  "win": {
+   "monster-collapse": 66.7,
+   "monster-forced": 0.4,
+   "monster-meta": 5.0,
+   "robot": 27.2,
+   "robot-late": 0.6
+  },
+  "days": [
+   24,
+   28,
+   34
+  ],
+  "attacks": 13.6,
+  "peak": 32.8,
+  "assaults": 0.91
+ },
+ "robot+40%": {
+  "win": {
+   "monster-collapse": 2.0,
+   "monster-forced": 8.4,
+   "monster-meta": 2.1,
+   "robot": 78.2,
+   "robot-late": 9.3
+  },
+  "days": [
+   22,
+   28,
+   41
+  ],
+  "attacks": 1.2,
+  "peak": 3.9,
+  "assaults": 1.95
+ },
+ "monster+40%": {
+  "win": {
+   "monster-collapse": 93.8,
+   "monster-forced": 0.0,
+   "monster-meta": 2.2,
+   "robot": 4.0,
+   "robot-late": 0.0
+  },
+  "days": [
+   17,
+   21,
+   28
+  ],
+  "attacks": 13.9,
+  "peak": 34.2,
+  "assaults": 0.14
+ }
+}
