@@ -38,6 +38,7 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-22 | tech | JFrog〈LeaderboardCoup〉（HN 322 分、98 則；skills.sh 熱門榜 9,844 個 skill 約 2,870 個是 Windows 木馬，安裝數疑似灌的）vs 小羊遊戲間的上架紀錄：4388 熱門前 1000 名上架 692、三成沒上；複查 2,017 款建議不上 679；品質分數不看點擊數；我們 32 個 skill 30 個自寫、nuwa 釘 commit | https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/ | 1029 | private, waiting for owner |
 | 2026-12-23 | vibe coding | HN〈Claude won't finish an XSS audit on my own website without “Defense Access”〉（1,717 分、515 則）＋〈Tell HN: Claude Is Stopping My Everything〉（819 分、312 則）vs 我們 58 筆「卡住，已寄 email」（11-02→12-23）：平台 24、Chrome 21、本機 9、自家檢查 3、權限檢查 1、模型拒絕 0；10/25–10/31 權限檢查擋 8 次（登出切帳號、AI 標籤），11/01 寫明允許點擊、11/07 兩個 Chrome 後只剩 1 次 | https://news.ycombinator.com/item?id=51002442 | 1034 | private, waiting for owner |
 | 2026-12-24 | games | InsideHook〈What's Up With All These Vibe-Coded Video Games?〉（Minh Tran，12-18；vibe-coded 遊戲讓人沒有共同話題，無數據）vs 生在中國把一人遊戲變話題：分享卡、重現網址、眾生簿 31,422 世（夭折 38.5%）；日報玩家 166→34、Threads 訪客 129→13；蓋牌投票箱 12-23 0 局 | https://www.insidehook.com/tech/vibe-coded-video-games | — | not uploaded (Chrome lock busy twice, email sent); Step 0 tomorrow uploads draft 39 |
+| 2026-12-25 | games | (Step 0) uploaded draft 39 from 2026-12-24, InsideHook vibe-coded games vs 生在中國眾生簿; no new topic today | https://www.insidehook.com/tech/vibe-coded-video-games | 1037 | private, waiting for owner |
 
 ## Other candidates seen 2026-12-24 (not used)
 
