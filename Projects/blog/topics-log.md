@@ -39,6 +39,13 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-23 | vibe coding | HN〈Claude won't finish an XSS audit on my own website without “Defense Access”〉（1,717 分、515 則）＋〈Tell HN: Claude Is Stopping My Everything〉（819 分、312 則）vs 我們 58 筆「卡住，已寄 email」（11-02→12-23）：平台 24、Chrome 21、本機 9、自家檢查 3、權限檢查 1、模型拒絕 0；10/25–10/31 權限檢查擋 8 次（登出切帳號、AI 標籤），11/01 寫明允許點擊、11/07 兩個 Chrome 後只剩 1 次 | https://news.ycombinator.com/item?id=51002442 | 1034 | private, waiting for owner |
 | 2026-12-24 | games | InsideHook〈What's Up With All These Vibe-Coded Video Games?〉（Minh Tran，12-18；vibe-coded 遊戲讓人沒有共同話題，無數據）vs 生在中國把一人遊戲變話題：分享卡、重現網址、眾生簿 31,422 世（夭折 38.5%）；日報玩家 166→34、Threads 訪客 129→13；蓋牌投票箱 12-23 0 局 | https://www.insidehook.com/tech/vibe-coded-video-games | — | not uploaded (Chrome lock busy twice, email sent); Step 0 tomorrow uploads draft 39 |
 | 2026-12-25 | games | (Step 0) uploaded draft 39 from 2026-12-24, InsideHook vibe-coded games vs 生在中國眾生簿; no new topic today | https://www.insidehook.com/tech/vibe-coded-video-games | 1037 | private, waiting for owner |
+| 2026-12-26 | tech | HN〈The Grug Brained Developer (2022)〉（695 分、212 則；說不是對付複雜度最好的武器、說 ok 做 80/20、Chesterton 籬笆；無數據）vs 小羊遊戲間 design.md 94 條決策：15 條拿掉／不做／延後（我的分類）；D15 「ok, we can do v1 first.」；D25→D27 說兩次不；D56 先不做匿名 log → D65/65a/65b 說好：24 個 commit、新 Worker 撞名蓋掉 monitor 約一小時；搬家碼 transfer.js 留著＋理由 | https://news.ycombinator.com/item?id=51049398 | — | draft 40 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
+
+## Other candidates seen 2026-12-26 (not used)
+
+- "Abandonment of safe medical advice by LLMs under patient resistance" Science (HN 108, 125 comments): LLM sycophancy under pushback; pairs with our verify-before-landing / orch-checker; medical topic, not read.
+- "Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails" (HN 417): pairs with ghost tasks on Opus 5.6, but overlaps post 1034 (refusals); not read.
+- "StarCraft 2 WannaCry malware: map publishing disabled" Blizzard forums (HN 10): games + user-made content security; could pair with hub listing review; not read.
 
 ## Other candidates seen 2026-12-24 (not used)
 
@@ -98,10 +105,3 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 - "Search smuggling: AI rigs its research to prove its point" danshapiro.com (HN 595): AI research agent bending sources; hook with our web-fetch rule "subagent summary vs verbatim record" in this blog task; vibe coding area used 12-10/11, so held; not read.
 - "Show HN: I built a retro game console for my kids" simedw.com (HN 380): games area, but the angle leans on children (owner rule: no stories about his children); skip unless reframed on hardware/web games.
 - "TableTop-Beamer: projection mapping for tabletop board games" (HN 125): board-game tech; weak first-hand hook; not read.
-
-## Other candidates seen 2026-12-10 (not used)
-
-- "GitHub Sponsors took a $1k fee on a $1k donation" (HN 883): donations; hub v1 has no donations, weak first-hand hook; not read.
-- "Danish nonprofit Facebook alternative passed its two-year user goal in two days" (HN 347): growth story; could pair with our player numbers; not read.
-- "Programming Vehicles in Games" wassimulator (HN 41) and "Qwen-SVG" (HN 119, overlaps post 967): games/tech; not read.
-
