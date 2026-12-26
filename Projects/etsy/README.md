@@ -91,9 +91,9 @@
 | 座位表範本 Excel（名單打一次自動排好） | [[etsy/seating-chart-template/設計報告]] | — | **草稿**（12/23，listing 4647174623），等 owner 改寫 1 行並核准 | $3.99 入門價 |
 | 如廁訓練貼紙表（8 個原創主題） | [[etsy/potty-training-chart/設計報告]] | — | **草稿**（12/25，listing 4648425319），等 owner 改寫 1 行並核准 | $2.49 入門價（12/25 由 $1.99 上調） |
 | 曼陀羅著色頁 100 張（程式生成） | [[etsy/mandala-coloring-pages/設計報告]] | — | **草稿**（12/24，listing 4647935581），12/25 補齊 5 個檔案；等 owner 改寫 1 行並核准 | $1.99 入門價 |
-| 兒童數字著色 60 張（附解答） | [[etsy/color-by-number-kids/設計報告]] | — | 已設計（12/23） | $1.99 入門價 |
+| 兒童數字著色 60 張（附解答） | [[etsy/color-by-number-kids/設計報告]] | — | **本機已做好**（12/26，110,150 項 0 失敗）；Chrome 未連線，**尚未建草稿** | $1.99 入門價 |
 | 營業計畫書範本（可填 PDF＋Excel 財務） | [[etsy/business-plan-template/設計報告]] | — | **草稿**（12/25，listing 4648429009），等 owner 改寫 1 行並核准 | $4.49 入門價（12/25 由 $3.99 上調） |
-| 旅行行程表範本（Excel＋可填 PDF） | [[etsy/travel-itinerary-template/設計報告]] | — | 已設計（12/24） | $3.49 入門價 |
+| 旅行行程表範本（Excel＋可填 PDF） | [[etsy/travel-itinerary-template/設計報告]] | — | **本機已做好**（12/26，0 公式錯誤、全部測試 0 失敗）；Chrome 未連線，**尚未建草稿** | $3.49 入門價 |
 | 愛情兌換券小本（40 張原創＋20 張空白） | [[etsy/love-coupon-book/設計報告]] | — | 已設計（12/24），1 月中前做（情人節） | $1.99 入門價 |
 | 2027 園藝手帳可列印組 | [[etsy/garden-planner-printable/設計報告]] | — | 已設計（12/24） | $2.99 入門價 |
 | CVC 字族練習單（20 個字族，100+ 頁） | [[etsy/cvc-word-family-worksheets/設計報告]] | — | 已設計（12/25） | $2.49 入門價 |
