@@ -97,9 +97,9 @@
 | 愛情兌換券小本（40 張原創＋20 張空白） | [[etsy/love-coupon-book/設計報告]] | — | 已設計（12/24），1 月中前做（情人節） | $1.99 入門價 |
 | 2027 園藝手帳可列印組 | [[etsy/garden-planner-printable/設計報告]] | — | 已設計（12/24）；12/27 往後排（轉換 Very low） | $2.99 入門價 |
 | CVC 字族練習單（20 個字族，100+ 頁） | [[etsy/cvc-word-family-worksheets/設計報告]] | — | 已設計（12/25） | $2.49 入門價 |
-| 集點卡＋名片範本組（可填 PDF＋Word，24 款） | [[etsy/loyalty-business-card-templates/設計報告]] | — | LOYALZH | $2.99 入門價（12/27 由 $2.49 上調） |
+| 集點卡＋名片範本組（可填 PDF＋Word，24 款） | [[etsy/loyalty-business-card-templates/設計報告]] | — | **草稿**（12/27，listing 4649608175），等 owner 改寫 1 行並核准 | $2.99 入門價（12/27 由 $2.49 上調） |
 | 帳單追蹤可列印組＋每週預算 | [[etsy/bill-tracker-printable/設計報告]] | — | 已設計（12/25） | $1.49 入門價 |
-| 目標打洞卡可列印組（50 張現成＋10 張可填） | [[etsy/goal-punch-cards/設計報告]] | — | GOALZH | $3.49 入門價 |
+| 目標打洞卡可列印組（50 張現成＋10 張可填） | [[etsy/goal-punch-cards/設計報告]] | — | **草稿**（12/27，listing 4649592711），等 owner 改寫 1 行並核准（新年檔期，越快越好） | $3.49 入門價 |
 | 演唱會票券範本組（12 款送禮／紀念票，可填 PDF） | [[etsy/concert-ticket-template/設計報告]] | — | 已設計（12/27），下一個做 | $1.99 入門價 |
 | 可編輯姓名描寫練習單 | [[etsy/name-tracing-worksheets/設計報告]] | — | 已設計（12/27），先測字型 | $1.99 入門價 |
 
