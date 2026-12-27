@@ -187,4 +187,7 @@ owner：Threads 用 @csiesheep；「改變主意，不用等20站，現在就可
 - 介紹文 13:03 已發：https://www.threads.com/@csiesheep/post/DhcIcWyjmat
 - knowtopia-scout（台灣 14:30，Sonnet 5.6）：上架 owner 在 https://hub-monitor.csiesheep.com/knowtopia/ 按過的站並部署、通知作者（每天最多 3 位）、從 Threads 找新網站送審（每天最多 5 個）。
 - knowtopia-replies（台灣 17:10，Sonnet 5.6）：回覆在找教學／知識網頁的人，每天最多 3 則，沒有合適的就不回。
+- knowtopia-daily-site（台灣 11:30，Sonnet 5.6；owner 12/27「再加」）：每天一篇 Threads，介紹一個收錄的網站；同一頁不發第二次。
+- knowtopia-new-sites（台灣 17:30，Sonnet 5.6）：當天新收錄的網站合成一篇 Threads；沒有新站就不發。
+- 兩種貼文格式 owner 12/27 核准（「可以，兩種格式都打開」），posts/formats_approved.txt 已建立；刪掉它就會停發。
 - 記錄：C:/Users/sheep/Pictures/csiesheep_games/knowtopia/；程式：~/code/knowtopia（只給這個任務用）。
