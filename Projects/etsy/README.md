@@ -17,11 +17,11 @@
 | 商品 | 設計報告 | 銷售報告 | 狀態 | 定價（首月） |
 |---|---|---|---|---|
 | 房東帳本 2026 | [[etsy/landlord-ledger/設計報告]] | [[etsy/landlord-ledger/銷售報告]] | **上架中**（12/5，listing 4632801752）；12/11 換 1 個標籤；12/14 換第一張照片 | $9.99（12/5 晚依 Insights 調整） |
-| 兒童家事與獎勵表 | [[etsy/kids-chore-chart/設計報告]] | [[etsy/kids-chore-chart/銷售報告]] | **上架中**（12/5，listing 4633069183）；12/19 滿 14 天換第一張照片 | $3.49（12/5 晚依 Insights 調整） |
+| 兒童家事與獎勵表 | [[etsy/kids-chore-chart/設計報告]] | [[etsy/kids-chore-chart/銷售報告]] | **上架中**（12/5，listing 4633069183）；12/19 換第一張照片；12/27 加影片 | $3.49（12/5 晚依 Insights 調整） |
 | 兒童閱讀紀錄可列印組 | [[etsy/kids-reading-log/設計報告]] | [[etsy/kids-reading-log/銷售報告]] | **上架中**（12/5，listing 4633271871）；12/22 換 1 個標籤 | $3.49 |
 | 存錢挑戰可列印組 | [[etsy/savings-challenge/設計報告]] | [[etsy/savings-challenge/銷售報告]] | **上架中**（12/5，listing 4633279324）；12/21 換 1 個標籤 | $2.49 |
 | 小型企業記帳表 2026 | [[etsy/business-bookkeeping/設計報告]] | [[etsy/business-bookkeeping/銷售報告]] | **上架中**（12/5，listing 4633276431）；12/8 改標題 | $5.99 |
-| 婚禮預算表 | [[etsy/wedding-budget/設計報告]] | [[etsy/wedding-budget/銷售報告]] | **上架中**（12/5，listing 4633282975）；12/20 改標題 | $3.99 |
+| 婚禮預算表 | [[etsy/wedding-budget/設計報告]] | [[etsy/wedding-budget/銷售報告]] | **上架中**（12/5，listing 4633282975）；12/27 改標題 | $3.99 |
 | 債務清償規劃表 | [[etsy/debt-payoff/設計報告]] | [[etsy/debt-payoff/銷售報告]] | **上架中**（12/5，listing 4633289146）；12/21 換第一張照片 | $3.99 |
 | 拼貼手帳素材包 | [[etsy/junk-journal-kit/設計報告]] | [[etsy/junk-journal-kit/銷售報告]] | **上架中**（12/5，listing 4633384504） | $3.99 |
 | 聖誕禮物標籤 | [[etsy/christmas-gift-tags/設計報告]] | [[etsy/christmas-gift-tags/銷售報告]] | **上架中**（12/5，listing 4633424748） | $1.99 |
@@ -91,14 +91,17 @@
 | 座位表範本 Excel（名單打一次自動排好） | [[etsy/seating-chart-template/設計報告]] | — | **草稿**（12/23，listing 4647174623），等 owner 改寫 1 行並核准 | $3.99 入門價 |
 | 如廁訓練貼紙表（8 個原創主題） | [[etsy/potty-training-chart/設計報告]] | — | **草稿**（12/25，listing 4648425319），等 owner 改寫 1 行並核准 | $2.49 入門價（12/25 由 $1.99 上調） |
 | 曼陀羅著色頁 100 張（程式生成） | [[etsy/mandala-coloring-pages/設計報告]] | — | **草稿**（12/24，listing 4647935581），12/25 補齊 5 個檔案；等 owner 改寫 1 行並核准 | $1.99 入門價 |
-| 兒童數字著色 60 張（附解答） | [[etsy/color-by-number-kids/設計報告]] | — | **本機已做好**（12/26，110,150 項 0 失敗）；Chrome 未連線，**尚未建草稿** | $1.99 入門價 |
+| 兒童數字著色 60 張（附解答） | [[etsy/color-by-number-kids/設計報告]] | — | **草稿**（12/27，listing 4649580752），等 owner 改寫 1 行並核准 | $1.99 入門價 |
 | 營業計畫書範本（可填 PDF＋Excel 財務） | [[etsy/business-plan-template/設計報告]] | — | **草稿**（12/25，listing 4648429009），等 owner 改寫 1 行並核准 | $4.49 入門價（12/25 由 $3.99 上調） |
-| 旅行行程表範本（Excel＋可填 PDF） | [[etsy/travel-itinerary-template/設計報告]] | — | **本機已做好**（12/26，0 公式錯誤、全部測試 0 失敗）；Chrome 未連線，**尚未建草稿** | $3.49 入門價 |
+| 旅行行程表範本（Excel＋可填 PDF） | [[etsy/travel-itinerary-template/設計報告]] | — | **草稿**（12/27，listing 4649579544），等 owner 改寫 1 行並核准 | $3.49 入門價 |
 | 愛情兌換券小本（40 張原創＋20 張空白） | [[etsy/love-coupon-book/設計報告]] | — | 已設計（12/24），1 月中前做（情人節） | $1.99 入門價 |
-| 2027 園藝手帳可列印組 | [[etsy/garden-planner-printable/設計報告]] | — | 已設計（12/24） | $2.99 入門價 |
+| 2027 園藝手帳可列印組 | [[etsy/garden-planner-printable/設計報告]] | — | 已設計（12/24）；12/27 往後排（轉換 Very low） | $2.99 入門價 |
 | CVC 字族練習單（20 個字族，100+ 頁） | [[etsy/cvc-word-family-worksheets/設計報告]] | — | 已設計（12/25） | $2.49 入門價 |
-| 集點卡＋名片範本組（可填 PDF＋Word，24 款） | [[etsy/loyalty-business-card-templates/設計報告]] | — | 已設計（12/25） | $2.49 入門價 |
+| 集點卡＋名片範本組（可填 PDF＋Word，24 款） | [[etsy/loyalty-business-card-templates/設計報告]] | — | LOYALZH | $2.99 入門價（12/27 由 $2.49 上調） |
 | 帳單追蹤可列印組＋每週預算 | [[etsy/bill-tracker-printable/設計報告]] | — | 已設計（12/25） | $1.49 入門價 |
+| 目標打洞卡可列印組（50 張現成＋10 張可填） | [[etsy/goal-punch-cards/設計報告]] | — | GOALZH | $3.49 入門價 |
+| 演唱會票券範本組（12 款送禮／紀念票，可填 PDF） | [[etsy/concert-ticket-template/設計報告]] | — | 已設計（12/27），下一個做 | $1.99 入門價 |
+| 可編輯姓名描寫練習單 | [[etsy/name-tracing-worksheets/設計報告]] | — | 已設計（12/27），先測字型 | $1.99 入門價 |
 
 ## 每日回報
 放在 `etsy/daily/YYYY-MM-DD.md`。
