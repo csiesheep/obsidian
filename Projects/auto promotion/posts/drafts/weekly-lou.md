@@ -20,7 +20,7 @@ Claude、GPT、Gemini 都可以
 
 ## 第 2 棟 做菜
 
-待發 2026-12-27
+已發 2026-12-27 21:05：https://www.threads.com/@csiesheep/post/Dhc_lGvju_f （第一則回覆 https://www.threads.com/@csiesheep/post/Dhc_pZLDjj2 ）
 
 ### 主文
 脆上的小遊戲，不是在炒飯就是在顧攤子😂
