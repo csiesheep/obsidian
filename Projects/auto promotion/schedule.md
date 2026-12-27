@@ -179,3 +179,12 @@ owner：「let's re-start the tasks of csiesheep.games on thread but another acc
 ## 2026-11-14 任務做完要關 Chrome 分頁
 
 owner：「修改 scheduled tasks，在開了 chrome tab 後，task 作完，把 tab 關掉」。36 個用 Chrome 的任務（含 2 個已停用的開發日記、1 個停用的作者通知）加了「## 關分頁」：每個 burst 做完先關自己開的分頁再放 Chrome 鎖；結束前 tabs_context_mcp 檢查並關掉剩下的；不動 owner 原本開著的分頁；擋住的分頁不按 Leave／Discard，改開新分頁並在進度紀錄寫「分頁沒關：…」。
+
+## 2026-12-27 知識烏托邦（knowtopia.csiesheep.com）開始推廣
+
+owner：Threads 用 @csiesheep；「改變主意，不用等20站，現在就可以發」；「新開的tasks都用sonnet 5.6」
+
+- 介紹文 13:03 已發：https://www.threads.com/@csiesheep/post/DhcIcWyjmat
+- knowtopia-scout（台灣 14:30，Sonnet 5.6）：上架 owner 在 https://hub-monitor.csiesheep.com/knowtopia/ 按過的站並部署、通知作者（每天最多 3 位）、從 Threads 找新網站送審（每天最多 5 個）。
+- knowtopia-replies（台灣 17:10，Sonnet 5.6）：回覆在找教學／知識網頁的人，每天最多 3 則，沒有合適的就不回。
+- 記錄：C:/Users/sheep/Pictures/csiesheep_games/knowtopia/；程式：~/code/knowtopia（只給這個任務用）。
