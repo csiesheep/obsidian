@@ -1,0 +1,111 @@
+{
+"out": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/128",
+"brand": "小羊遊戲間",
+"series": "熱門遊戲介紹",
+"slides": [
+{
+"title": "名偵探快睡著了，遞椅子",
+"image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/128/src/title.jpg",
+"crop": [
+0,
+90,
+504,
+720
+],
+"lines": [
+"《沉睡的名偵探》日本ひらこ製作",
+"作者網站計 212,741 次遊玩",
+"圖：ひらこ《沉睡的名偵探》遊戲畫面"
+]
+},
+{
+"title": "「就是現在！」只亮一下",
+"image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/128/src/c_cue.jpg",
+"crop": [
+0,
+40,
+504,
+670
+],
+"lines": [
+"提示出現到倒下，實測約三分之一秒",
+"只能點一次，椅子從右邊滑過去",
+"圖：ひらこ《沉睡的名偵探》遊戲畫面"
+]
+},
+{
+"title": "第一回：按兵不動",
+"image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/128/src/a_result.jpg",
+"crop": [
+0,
+60,
+504,
+690
+],
+"lines": [
+"偵探倒在地毯上「呼呼…」",
+"案件未解",
+"圖：ひらこ《沉睡的名偵探》遊戲畫面"
+]
+},
+{
+"title": "第二回：提早出手",
+"image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/128/src/b_result.jpg",
+"crop": [
+0,
+60,
+504,
+690
+],
+"lines": [
+"晃到第 5 秒就推椅子",
+"椅子到了，人走了，案件未解",
+"圖：ひらこ《沉睡的名偵探》遊戲畫面"
+]
+},
+{
+"title": "第三回：一見提示就點",
+"image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/128/src/c_result.jpg",
+"crop": [
+0,
+100,
+504,
+730
+],
+"lines": [
+"入座準確度 100%",
+"偵探坐定便道：「兇手就是你！」",
+"圖：ひらこ《沉睡的名偵探》遊戲畫面"
+]
+},
+{
+"title": "晚 0.35 秒才點",
+"image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/128/src/e_result.jpg",
+"crop": [
+0,
+100,
+504,
+730
+],
+"lines": [
+"只得 78%，再一回 69%",
+"滿分時間誤差從 ±0.02 秒放寬到 ±0.05 秒",
+"圖：ひらこ《沉睡的名偵探》遊戲畫面"
+]
+},
+{
+"title": "更多點了就玩",
+"image": "C:/Users/sheep/code/obsidian/Projects/auto promotion/posts/128/src/hub.jpg",
+"crop": [
+0,
+20,
+504,
+650
+],
+"lines": [
+"games.csiesheep.com",
+"上千款網頁小遊戲，都在小羊遊戲間"
+]
+}
+]
+}
