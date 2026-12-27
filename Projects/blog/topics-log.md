@@ -40,6 +40,7 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-24 | games | InsideHook〈What's Up With All These Vibe-Coded Video Games?〉（Minh Tran，12-18；vibe-coded 遊戲讓人沒有共同話題，無數據）vs 生在中國把一人遊戲變話題：分享卡、重現網址、眾生簿 31,422 世（夭折 38.5%）；日報玩家 166→34、Threads 訪客 129→13；蓋牌投票箱 12-23 0 局 | https://www.insidehook.com/tech/vibe-coded-video-games | — | not uploaded (Chrome lock busy twice, email sent); Step 0 tomorrow uploads draft 39 |
 | 2026-12-25 | games | (Step 0) uploaded draft 39 from 2026-12-24, InsideHook vibe-coded games vs 生在中國眾生簿; no new topic today | https://www.insidehook.com/tech/vibe-coded-video-games | 1037 | private, waiting for owner |
 | 2026-12-26 | tech | HN〈The Grug Brained Developer (2022)〉（695 分、212 則；說不是對付複雜度最好的武器、說 ok 做 80/20、Chesterton 籬笆；無數據）vs 小羊遊戲間 design.md 94 條決策：15 條拿掉／不做／延後（我的分類）；D15 「ok, we can do v1 first.」；D25→D27 說兩次不；D56 先不做匿名 log → D65/65a/65b 說好：24 個 commit、新 Worker 撞名蓋掉 monitor 約一小時；搬家碼 transfer.js 留著＋理由 | https://news.ycombinator.com/item?id=51049398 | — | draft 40 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
+| 2026-12-27 | tech | (Step 0) uploaded draft 40 from 2026-12-26, Grug Brained Developer 說不 vs 小羊遊戲間 94 條決策; no new topic today | https://news.ycombinator.com/item?id=51049398 | 1040 | private, waiting for owner |
 
 ## Other candidates seen 2026-12-26 (not used)
 
