@@ -53,6 +53,7 @@ owner 2026-12-26：「我們改成每天 post 一篇鬼故事/鬼影片，只有
 | 22:00–22:55 | 深夜回覆（新，games-replies-night-2200：遊戲＋小羊遊戲間，找文＋當場回） | 7 | |
 | 23:00 | 今日新收錄（hub-new-games-post：3 款新上架遊戲 → Threads、IG、FB） | | |
 | 02:30 | 從 Threads 找新網頁遊戲（hub-threads-scout：只讀，最多 10 款進審核頁「Threads 找到的」；上架後通知作者） | | |
+| 06:30 | 從 Threads 以外找新網頁遊戲（hub-web-scout，12/28 起：搜不到的、作者網站、itch.io 等平台、新聞論壇；只讀，最多 10 款進審核頁） | | |
 
 同一天也改了：
 
