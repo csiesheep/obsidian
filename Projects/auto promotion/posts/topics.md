@@ -217,3 +217,5 @@
 
 - 2026-12-27 09:40 producer：清單無「待寫」，寫 ひらこ站上第三的《沉睡的名偵探》（眠る名探偵，tesaguridesu.com/games/detective-seat/，11/22 上架，作者站 212,741 次；製作記 article-game-detective-seat 寫 Unity＋Codex）成 #128；實測五回：不點未解、第 5 秒提早未解、提示一亮就點 100
 - 2026-12-27 09:40 producer：清單無「待寫」，寫 ひらこ站上第三的《沉睡的名偵探》（眠る名探偵，tesaguridesu.com/games/detective-seat/，11/22 上架，作者站 212,741 次；製作記 article-game-detective-seat 寫 Unity＋Codex）成 #128；實測五回：不點未解、第 5 秒提早未解、提示一亮就點 100%「兇手就是你！」、提示亮後 0.35 秒才點 78%／69%。1 輪評審 8.1，待發。注意：頁面 [data-state] 的 dataset 有 state／catchCue／fallAt／outcome／accuracy，空白鍵開始與出手（post_frames/128_detective/run.js）；小羊遊戲間未收錄，已記 hub 待補清單。下一題候選：ひらこ《爆走！じいちゃんグランプリ》（12.5 萬次）、《お家へ帰ろう》（7.9 萬次）、《極限切吐司》、けいゲームズ其他款。
+
+- 2026-12-27 21:00 producer：清單無「待寫」，寫けいゲームズ《親手做煙火彈》（打ち上げ花火の玉をつくる，keigamesstudio.com/baka/hanabi/?lang=tw，#125 同站；4388 /g/661 65%／20 票、2,110 次；小羊遊戲間 /g/661）成 #129，跨年應景，最好 12/31 前發；實測三發：顆粒倒滿 41 分傳說「走火了」、只糊一張紙 34 分「幾乎光著的彈」、愛心 97 分 SS「初戀的大花」。2 輪評審 8.1，待發。注意：headless Chrome 可跑（post_frames/129_hanabi/play.js，window.__hn 可讀狀態）；畫面上的 🥶 別看成企鵝。下一題候選：けいゲームズ《七輪でさんまを焼く》、ひらこ《お家へ帰ろう》、《極限切吐司》。
