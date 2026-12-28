@@ -41,6 +41,12 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-25 | games | (Step 0) uploaded draft 39 from 2026-12-24, InsideHook vibe-coded games vs 生在中國眾生簿; no new topic today | https://www.insidehook.com/tech/vibe-coded-video-games | 1037 | private, waiting for owner |
 | 2026-12-26 | tech | HN〈The Grug Brained Developer (2022)〉（695 分、212 則；說不是對付複雜度最好的武器、說 ok 做 80/20、Chesterton 籬笆；無數據）vs 小羊遊戲間 design.md 94 條決策：15 條拿掉／不做／延後（我的分類）；D15 「ok, we can do v1 first.」；D25→D27 說兩次不；D56 先不做匿名 log → D65/65a/65b 說好：24 個 commit、新 Worker 撞名蓋掉 monitor 約一小時；搬家碼 transfer.js 留著＋理由 | https://news.ycombinator.com/item?id=51049398 | — | draft 40 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
 | 2026-12-27 | tech | (Step 0) uploaded draft 40 from 2026-12-26, Grug Brained Developer 說不 vs 小羊遊戲間 94 條決策; no new topic today | https://news.ycombinator.com/item?id=51049398 | 1040 | private, waiting for owner |
+| 2026-12-28 | games | HN〈I Give Up on Games〉（ivysly.com 12-17，無署名；HN 269 分、213 則；設計長在程式裡、交出程式像委託不懂你想法的人；無數據）vs 生在中國 design.md 78 行 owner 原話挑 7 個小決定：節奏 2.4/1.2/0.4 秒→看字數（10/16）、再慢一倍（11/06）、去世停 3 秒→一秒漸暗、每年音效拿掉（剩 14）、賤籍 60 條 26 條多行當→一生一行當、富家餵豬 893 次（1.1%）→加條件、頭像紅圈歲數÷80→滿圈；AI 自己抓到的：中進士 0/20000→中舉 0→進學 0.27% | https://ivysly.com/blog/i-give-up-on-games | 1042 | private, waiting for owner |
+
+## Other candidates seen 2026-12-28 (not used)
+
+- "My Little Software Factory" obryant.dev (HN 121, 50 comments): k3s + Forgejo + agent account that cannot merge; pairs with our TEAM.md / orch-checker, but agent-team angle covered in posts 931, 1010-ish and draft 33; source has no data; read via web-fetch.
+- "I'm Exhausted" (Ask/Tell HN 1,335, 507 comments): AI makes us work more and lonelier; overlaps post 860 (用了 AI 我沒有變輕鬆); not read beyond the text.
 
 ## Other candidates seen 2026-12-26 (not used)
 
@@ -89,20 +95,3 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 - "10 years after 'stop training radiologists', AI fails 81-93% of full CT reports" radaibench.org (HN 458): benchmark vs real-world; pairs with our verification posts; not read.
 - "Go Contributions in the LLM Era" go.dev (HN 469) / "Ask HN: Are you using your co-workers vibecoded tools?" (HN 380): vibe coding, held for rotation; not read.
 
-## Other candidates seen 2026-12-14 (not used)
-
-- "AI is writing the equivalent of the public internet every 15 days" sid.ai (HN 423): AI text volume; could pair with our 1,027 ink images / AI bio cards; not read.
-- "I turned my hometown into a 144 km² open world by talking to an old Echo Dot" quesma.com (HN 397): vibe-coded game world; games angle; not read.
-- "Show HN: logic puzzle game guiding lasers with mirrors and portals" lasergrid.app (HN 142): web game; possible hub listing angle; not read.
-
-## Other candidates seen 2026-12-13 (not used)
-
-- "Opus and Sonnet keep breaking written rules in skills" ajaychavda.com (HN 31): strong hook with our 34 skills and CLAUDE.md rules; vibe coding area, held for rotation; not read.
-- "TableTop-Beamer: projection mapping for tabletop board games" (HN 355): board-game angle (owner is a board gamer); weak first-hand material; not read.
-- "Installing PWA just became way easier" Edge blog (HN 235): could tie to hub/china_life as installable web games; not read.
-
-## Other candidates seen 2026-12-12 (not used)
-
-- "Search smuggling: AI rigs its research to prove its point" danshapiro.com (HN 595): AI research agent bending sources; hook with our web-fetch rule "subagent summary vs verbatim record" in this blog task; vibe coding area used 12-10/11, so held; not read.
-- "Show HN: I built a retro game console for my kids" simedw.com (HN 380): games area, but the angle leans on children (owner rule: no stories about his children); skip unless reframed on hardware/web games.
-- "TableTop-Beamer: projection mapping for tabletop board games" (HN 125): board-game tech; weak first-hand hook; not read.

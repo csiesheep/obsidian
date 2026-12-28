@@ -37,3 +37,5 @@
 - 2026-12-26 06:24 PST  no post id (not uploaded)  【技術筆記】「說不」是對付複雜度最好的武器?我翻了自己遊戲大廳的 94 條決策：先不做的那條什麼都沒建，說好的那天多了 24 個 commit  1,987 chars in draft body, 1 image (say-no-say-yes.png, 600 px, not uploaded), owner_check 8; 卡住，已寄 email：Chrome lock BUSY twice (ghost-reply-post-2309 since 22:14 TW, twelfth clash: 11-30, 12-03, 12-04, 12-06, 12-08, 12-10, 12-14, 12-16, 12-18, 12-20, 12-24, 12-26); draft 40 left as status: draft for tomorrow's Step 0; no Chrome tabs opened
 
 - 2026-12-27 06:10 PST  post 1040  [技術筆記] 「說不」是對付複雜度最好的武器?我翻了自己遊戲大廳的 94 條決策：先不做的那條什麼都沒建，說好的那天多了 24 個 commit  Step 0: uploaded draft 40 (written 12-26); 1,987 chars in draft body (2,085 on page), 1 image (say-no-say-yes.png, 600 px, media 1039), owner_check 8; no new draft today; Chrome lock GO first try; wpApiSettings nonce; public curl 404
+
+- 2026-12-28 06:35 PST  post 1042  [遊戲開發日記] 把程式交給 AI，遊戲的「小決定」就不見了?我翻了自己遊戲的設計文件：七個小決定，沒有一個是 AI 自己改回來的  1,850 chars in draft body (1,929 on page), 1 image (small-decisions.png, 600 px, media 1041), owner_check 8; Chrome lock BUSY first try (ghost-reply-post-2309 since 22:11), GO second try; wpApiSettings nonce; public curl 404
