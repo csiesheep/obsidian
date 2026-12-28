@@ -39,7 +39,7 @@
 | 新娘派對遊戲 20 合 1 | [[etsy/bridal-shower-games/設計報告]] | — | 已設計，優先度低 | $3.99（$3.19） |
 | 居家托育帳本 | [[etsy/home-daycare-ledger/設計報告]] | — | 已設計 | $9.99（$7.99） |
 | 2027 可列印月曆組 | [[etsy/2027-printable-calendar/設計報告]] | — | **草稿**（12/7，listing 4634547302），等 owner 核准，有時效 | $1.99 入門價（12/7 由 $2.49 下修） |
-| 情侶／夫妻預算表 2027 | [[etsy/couples-budget/設計報告]] | [[etsy/couples-budget/銷售報告]] | **上架中**（12/19，listing 4634551434；非排程發布，請 owner 確認） | $3.99 入門價（12/7 由 $4.49 下修） |
+| 情侶／夫妻預算表 2027 | [[etsy/couples-budget/設計報告]] | [[etsy/couples-budget/銷售報告]] | **上架中**（12/19，listing 4634551434；非排程發布，請 owner 確認）；12/28 改標題、加影片 | $3.99 入門價（12/7 由 $4.49 下修） |
 | 寶寶派對遊戲組 | [[etsy/baby-shower-games/設計報告]] | — | **草稿**（12/8，listing 4635378576），等 owner 改寫 12 行遊戲規則並核准 | $2.99 入門價 |
 | 兒童聖誕找字謎組 | [[etsy/christmas-word-search/設計報告]] | [[etsy/christmas-word-search/銷售報告]] | **上架中**（12/19，listing 4635371113；非排程發布，請 owner 確認） | $1.99 入門價 |
 | 小型企業庫存追蹤表 | [[etsy/inventory-tracker/設計報告]] | — | **草稿**（12/11，listing 4638031657），等 owner 核准 | $3.99 入門價 |
@@ -60,7 +60,7 @@
 | 冬季無縫數位紙 24 款 | [[etsy/winter-digital-paper/設計報告]] | — | 已設計（12/12） | $1.99 入門價 |
 | 草寫英文練習單 | [[etsy/cursive-handwriting/設計報告]] | [[etsy/cursive-handwriting/銷售報告]] | **上架中**（12/19，listing 4639366228；非排程發布，請 owner 確認；指示行是否改寫未知） | $2.49 入門價 |
 | 減重紀錄表 2027 | [[etsy/weight-loss-tracker/設計報告]] | — | **草稿**（12/14，listing 4640150101），等 owner 核准 | $1.99 入門價 |
-| 2027 數位手帳＋預算 | [[etsy/2027-budget-digital-planner/設計報告]] | [[etsy/2027-budget-digital-planner/銷售報告]] | **上架中**（12/19，listing 4639524736；非排程發布，請 owner 確認） | $3.99 入門價 |
+| 2027 數位手帳＋預算 | [[etsy/2027-budget-digital-planner/設計報告]] | [[etsy/2027-budget-digital-planner/銷售報告]] | **上架中**（12/19，listing 4639524736；非排程發布，請 owner 確認）；12/28 改標題、加影片 | $3.99 入門價 |
 | 2027 習慣追蹤表可列印組 | [[etsy/2027-habit-tracker/設計報告]] | — | **草稿**（12/15，listing 4640988367），等 owner 改寫列印說明並核准（約 12/28 前） | $1.49 入門價 |
 | Excel 發票範本＋追蹤表 | [[etsy/invoice-template/設計報告]] | — | **草稿**（12/16，listing 4641866630），等 owner 核准 | $2.99 入門價 |
 | 幼兒園數學練習單 | [[etsy/kindergarten-math-worksheets/設計報告]] | [[etsy/kindergarten-math-worksheets/銷售報告]] | **上架中**（12/19，listing 4641852665；非排程發布，請 owner 確認；指示行是否改寫未知） | $1.99 入門價 |
@@ -94,14 +94,17 @@
 | 兒童數字著色 60 張（附解答） | [[etsy/color-by-number-kids/設計報告]] | — | **草稿**（12/27，listing 4649580752），等 owner 改寫 1 行並核准 | $1.99 入門價 |
 | 營業計畫書範本（可填 PDF＋Excel 財務） | [[etsy/business-plan-template/設計報告]] | — | **草稿**（12/25，listing 4648429009），等 owner 改寫 1 行並核准 | $4.49 入門價（12/25 由 $3.99 上調） |
 | 旅行行程表範本（Excel＋可填 PDF） | [[etsy/travel-itinerary-template/設計報告]] | — | **草稿**（12/27，listing 4649579544），等 owner 改寫 1 行並核准 | $3.49 入門價 |
-| 愛情兌換券小本（40 張原創＋20 張空白） | [[etsy/love-coupon-book/設計報告]] | — | 已設計（12/24），1 月中前做（情人節） | $1.99 入門價 |
+| 愛情兌換券小本（50 張原創＋10 張空白） | [[etsy/love-coupon-book/設計報告]] | — | **草稿**（12/28，listing 4650332350），等 owner 改寫 1 行並核准（1 月中前，情人節） | $1.99 入門價 |
 | 2027 園藝手帳可列印組 | [[etsy/garden-planner-printable/設計報告]] | — | 已設計（12/24）；12/27 往後排（轉換 Very low） | $2.99 入門價 |
-| CVC 字族練習單（20 個字族，100+ 頁） | [[etsy/cvc-word-family-worksheets/設計報告]] | — | 已設計（12/25） | $2.49 入門價 |
+| CVC 字族練習單（20 個字族，100+ 頁） | [[etsy/cvc-word-family-worksheets/設計報告]] | — | 已設計（12/25）；12/28 往後排（「cvc worksheets」掉到 Very low） | $2.49 入門價 |
 | 集點卡＋名片範本組（可填 PDF＋Word，24 款） | [[etsy/loyalty-business-card-templates/設計報告]] | — | **草稿**（12/27，listing 4649608175），等 owner 改寫 1 行並核准 | $2.99 入門價（12/27 由 $2.49 上調） |
 | 帳單追蹤可列印組＋每週預算 | [[etsy/bill-tracker-printable/設計報告]] | — | 已設計（12/25） | $1.49 入門價 |
 | 目標打洞卡可列印組（50 張現成＋10 張可填） | [[etsy/goal-punch-cards/設計報告]] | — | **草稿**（12/27，listing 4649592711），等 owner 改寫 1 行並核准（新年檔期，越快越好） | $3.49 入門價 |
-| 演唱會票券範本組（12 款送禮／紀念票，可填 PDF） | [[etsy/concert-ticket-template/設計報告]] | — | 已設計（12/27），下一個做 | $1.99 入門價 |
+| 演唱會票券範本組（12 款送禮／紀念票，可填 PDF） | [[etsy/concert-ticket-template/設計報告]] | — | **草稿**（12/28，listing 4650337144），等 owner 改寫 1 行並核准 | $1.99 入門價 |
 | 可編輯姓名描寫練習單 | [[etsy/name-tracing-worksheets/設計報告]] | — | 已設計（12/27），先測字型 | $1.99 入門價 |
+| 員工排班表 2027（Excel，工時＋人事成本） | [[etsy/employee-schedule-template/設計報告]] | — | 已設計（12/28），下一個做 | $3.99 入門價 |
+| 登機證範本組（10 款驚喜旅行，可填 PDF） | [[etsy/boarding-pass-template/設計報告]] | — | 已設計（12/28） | $1.99 入門價 |
+| 剪刀練習單（60 頁、5 個難度） | [[etsy/scissor-skills/設計報告]] | — | 已設計（12/28），優先度低 | $1.49 入門價 |
 
 ## 每日回報
 放在 `etsy/daily/YYYY-MM-DD.md`。
@@ -109,3 +112,4 @@
 ## 費用紀錄
 - 2026-12-05：開店費 $29（已付）、Etsy Plus 12 月 $10（已取消，約到 1/4 失效）。
 - 2026-12-05：特價 LAUNCH20（全店 8 折，12/5–1/3）。前 2 次刊登用 Etsy Plus 的免費刊登額度（15 → 13），沒有另付 $0.20。 **同日提早結束**（Etsy 政策檢查：劃線原價必須是真的賣過的價格），改成入門價 $7.99 / $2.79。
+- 2026-12-19：7 個商品上架，每個 $0.20，共 $1.40（Etsy Plus 免費額度已用完）。12/28 讀帳單確認：累計 $40.40，Etsy 餘額 −$11.40。
