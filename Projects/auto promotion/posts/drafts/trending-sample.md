@@ -1,6 +1,6 @@
 # 脆上正在紅（@csiesheep，Threads，每天 23:00）樣稿
 
-狀態：已核准（owner 2026-12-29 「1,2都好」）。待發：等 /g/web-volleyball3d（或上架時給的 id）打得開就發，由 hub-trending-post 發。這篇也是之後每天的範本。
+狀態：已核准（owner 2026-12-29 「1,2都好」）。待發：遊戲已上線（/g/web-volleyball3d），可以發，由 hub-trending-post 發。這篇也是之後每天的範本。
 
 ## 主文
 對面發球過來了，你還在找哪一顆是「下手」😂
@@ -23,7 +23,7 @@
 https://enyu913-3dvolleyball.static.hf.space/
 
 🐑 這款在小羊遊戲間的頁面
-https://games.csiesheep.com/g/<上架後的 id>?src=th_hot_1
+https://games.csiesheep.com/g/web-volleyball3d?src=th_hot_1
 
 🏠 還想打球？《羽球對決 2.5D》《星語萌寵排球》也在這裡
 https://games.csiesheep.com/?src=th_hot_1
