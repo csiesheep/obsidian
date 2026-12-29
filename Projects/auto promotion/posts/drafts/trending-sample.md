@@ -1,35 +1,35 @@
 # 脆上正在紅（@csiesheep，Threads，每天 23:00）樣稿
 
-狀態：等 owner 看（2026-12-29）。沒說好之前不發、不換現在的貼文。
+狀態：等 owner 看（2026-12-29）。這款還沒收錄進小羊遊戲間，owner 同意上架、頁面打得開之後才能發；沒說好之前不換現在的貼文。
 
 ## 主文
-外面好冷，可是肚子好餓
-有人做了一款遊戲，讓你裹著棉被滾去買便當😂
+對面發球過來了，你還在找哪一顆是「下手」😂
+最近脆上被分享兩千多次的 3D 排球，就是這款
 
-《裹棉被去買飯》
-手指左右拖，躲開冷風和水窪，沿路撿暖暖包
-冷風是一朵一朵張嘴吹氣的雲，被吹到，棉被會變薄，臉也會變藍
+《VOLLEYBALL 3D 排球》
+沙灘 2 對 2、室內 6 對 6，手機橫過來打
+墊球、托球、助跑扣球都自己來，也能開房間跟朋友一起打
 
-滾到便當店，它說「人跟便當都還是熱的」
-凍僵在半路，它說「還是回家泡麵吧」
+留言有人喊超難，卡在扣球起跳的時間
+先玩「新手教學」，電腦強度選「簡單」，會好很多
 
-手機打開就玩，一趟 30 秒
-你滾到店裡，體溫剩幾 %？
+打開就玩，不用下載
+你打排球都站哪個位置？
 
-![[trending-sample/01.jpg]] ![[trending-sample/02.jpg]] ![[trending-sample/03.jpg]] ![[trending-sample/04.jpg]]
+![[trending-sample/01.jpg]] ![[trending-sample/02.jpg]] ![[trending-sample/03.jpg]]
 
 ## 唯一一則回覆
-🎮 直接玩《裹棉被去買飯》，作者 @onandon1017
-https://quilt-bento-run.vercel.app/
+🎮 直接玩《VOLLEYBALL 3D 排球》，作者 Enyu Chen
+https://enyu913-3dvolleyball.static.hf.space/
 
 🐑 這款在小羊遊戲間的頁面
-https://games.csiesheep.com/g/th-quiltrun?src=th_hot_1
+https://games.csiesheep.com/g/<上架後的 id>?src=th_hot_1
 
-🏠 還想在路上跑？《換你騎！載師父回宮》《台灣跑》也在這裡
+🏠 還想打球？《羽球對決 2.5D》《星語萌寵排球》也在這裡
 https://games.csiesheep.com/?src=th_hot_1
 
 圖片來源：遊戲畫面
 
 ## Sources
-- 遊戲公開程式與畫面：RUN_SECONDS 30、冷風 -15、水窪 -11、暖暖包 +6；棉被厚度與膚色跟著體溫變；兩句評語是結算畫面原文
-- 圖 1、3 是線上版；圖 2、4 是同一份程式在本機跑出來的畫面，規則沒改
+- 熱度：https://www.threads.com/@s_m_1006/post/DhR2JuhD3fI ，2026-12-29 16:00 讀到 149K 瀏覽、3.5K 讚、2.2K 分享；留言「真的超難…攻擊起跳的時間怎麼抓」「攻擊很常放鳥」
+- 玩法：遊戲中文選單與實際開局畫面（v0.9.513）；多人連線只讀了選單說明，沒有實際連線
