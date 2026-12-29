@@ -42,6 +42,13 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-26 | tech | HN〈The Grug Brained Developer (2022)〉（695 分、212 則；說不是對付複雜度最好的武器、說 ok 做 80/20、Chesterton 籬笆；無數據）vs 小羊遊戲間 design.md 94 條決策：15 條拿掉／不做／延後（我的分類）；D15 「ok, we can do v1 first.」；D25→D27 說兩次不；D56 先不做匿名 log → D65/65a/65b 說好：24 個 commit、新 Worker 撞名蓋掉 monitor 約一小時；搬家碼 transfer.js 留著＋理由 | https://news.ycombinator.com/item?id=51049398 | — | draft 40 written (Chrome lock busy twice; email sent); Step 0 tomorrow uploads it |
 | 2026-12-27 | tech | (Step 0) uploaded draft 40 from 2026-12-26, Grug Brained Developer 說不 vs 小羊遊戲間 94 條決策; no new topic today | https://news.ycombinator.com/item?id=51049398 | 1040 | private, waiting for owner |
 | 2026-12-28 | games | HN〈I Give Up on Games〉（ivysly.com 12-17，無署名；HN 269 分、213 則；設計長在程式裡、交出程式像委託不懂你想法的人；無數據）vs 生在中國 design.md 78 行 owner 原話挑 7 個小決定：節奏 2.4/1.2/0.4 秒→看字數（10/16）、再慢一倍（11/06）、去世停 3 秒→一秒漸暗、每年音效拿掉（剩 14）、賤籍 60 條 26 條多行當→一生一行當、富家餵豬 893 次（1.1%）→加條件、頭像紅圈歲數÷80→滿圈；AI 自己抓到的：中進士 0/20000→中舉 0→進學 0.27% | https://ivysly.com/blog/i-give-up-on-games | 1042 | private, waiting for owner |
+| 2026-12-29 | vibe coding | HN〈Time to DeClaude〉（de-claude.net，1,876 分、462 則；社群喊取消 Claude，主因預訓練研究封鎖與停權）＋ Anthropic〈Removing a fraud prevention test from Claude〉（882 分；12-15～12-27 桌面版不到一成帳號的裝置檢查）vs 我們綁在 Claude 上的東西：生在中國只有小傳卡 1 處呼叫（claude-haiku-5-5，失敗退回遊戲生平 §98.18）；三個 repo 2,190 commit 有 1,899 個帶 Claude 簽名；90 個排程資料夾（79 個用 Chrome）；34 skill／7 agent／27 記憶；38 個排程用 Gemini／ComfyUI；本機找不到 umber-finch 檔 | https://news.ycombinator.com/item?id=51093837 | 1050 | private, waiting for owner |
+
+## Other candidates seen 2026-12-29 (not used)
+
+- "Claymation with Three.js" github.com/fournarin/claymation (HN 905, 153 comments): web graphics toy; games angle, weak first-hand hook; not read.
+- "The Mind of a DeepSeek Engineer" fredgao.com (HN 755, 347 comments): AI lab culture; no first-hand link; not read.
+- "Ask HN: Why Build a Software Factory?" (HN 30, 46 comments): pairs with TEAM.md / scheduled tasks, but agent-team angle covered often; not read.
 
 ## Other candidates seen 2026-12-28 (not used)
 

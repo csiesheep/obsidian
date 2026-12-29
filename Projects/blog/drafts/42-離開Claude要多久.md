@@ -2,7 +2,7 @@
 title: 【AI 心得】HN 上一千八百分喊「該離開 Claude 了」?我數了自己綁在上面的東西：遊戲斷線照跑，90 個排程會全停
 target_chars: 1500+
 category: AI
-status: draft
+status: private (WP post 1050), waiting for owner, 2026-12-29
 images: img/42/
 sources:
   - https://news.ycombinator.com/item?id=51093837 「Time to DeClaude」(HN 1,876 points, 462 comments at 2026-12-29 ~06:00 PST; read via hn.algolia API: first 25 of 87 top-level comments, cut to 300 chars; most top comments criticise the site's LLM-like design, some say Anthropic and OpenAI trade places, some say they never relied on one vendor)
