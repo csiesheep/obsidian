@@ -89,7 +89,7 @@ owner 2026-12-26：「我們改成每天 post 一篇鬼故事/鬼影片，只有
 | 11:30–11:58 | 20:30–20:58 | csiesheep.games | 開發日記 → Threads、IG、FB | promo-post-devnote-1130 |
 | 12:00–13:00 | 21:00–22:00 | csiesheep.games | 遊戲回覆・中午：發 | games-replies-lunch-2 |
 | 13:00、13:20 | 22:00、22:20 | gui.chang.shi | 鬼唱詩回覆・中午：發 | ghost-reply-post-1300、-1320 |
-| 13:30–14:25 | 22:30–23:25 | csiesheep.games | Threads 回留言：幫留言生日的人投胎回分享卡、回其他留言、記追蹤數 | promo-threads-1330 |
+| 13:30–14:25 | 22:30–23:25 | csiesheep.games | Threads 回留言：回自己貼文下的留言、記追蹤數 | promo-threads-1330 |
 | 14:30–15:25 | 23:30–00:25 | csiesheep.games | 生在中國 Reel・第二場 → YouTube Shorts、FB、IG、Threads（10/29 起） | promo-post-china-reel-1430 |
 | 15:30–16:20 | 00:30–01:20 | gui.chang.shi | 鬼唱詩回覆・晚上：找文 | ghost-reply-daily-0500 |
 | 16:30–17:25 | 01:30–02:25 | csiesheep.games | 遊戲回覆・晚上：找文 | games-replies-evening-2 |
@@ -97,7 +97,7 @@ owner 2026-12-26：「我們改成每天 post 一篇鬼故事/鬼影片，只有
 | 18:30–19:25 | 03:30–04:25 | csiesheep.games | 生在中國 Reel → YouTube Shorts、FB、IG、Threads | promo-post-china-reel |
 | 19:30–19:55 | 04:30–04:55 | csiesheep.games | 遊戲回覆・晚上：發 | games-replies-evening-2 |
 | 20:00–20:55 | 05:00–05:55 | csiesheep.games | 熱門遊戲介紹 → Threads、IG、FB | promo-post-popular |
-| 21:00–21:15 | 06:00–06:15 | csiesheep.games | Threads 自己的貼文：一三五「留言生日幫你投胎」、二四六數據小知識（主貼文不放連結，連結在第一則自己的回覆） | promo-threads-2100 |
+| 21:00–21:15 | 06:00–06:15 | csiesheep.games | Threads 自己的貼文：二四六數據小知識、日遊戲樓；一三五不發（生日號召 12/29 移除）（主貼文不放連結，連結在第一則自己的回覆） | promo-threads-2100 |
 | 21:20–21:57 | 06:20–06:57 | csiesheep.games | 開發日記 → Threads、IG、FB | promo-post-devnote-2120 |
 | 22:00–23:15 | 07:00–08:15 | gui.chang.shi | 鬼唱詩回覆・晚上：發（22:00、22:18、22:36、22:53、23:09） | ghost-reply-post-2200 … -2309 |
 | 每小時 :07 | 每小時 :07 | — | 遊戲數據報告 | games-stats-hourly |
