@@ -23,3 +23,4 @@ tags: [game-hub]
 | 2026-12-28 | 賣畫 | 還沒查出是哪款；Threads @rilla1222 說沉迷的「賣畫遊戲」（https://www.threads.com/@rilla1222/post/Dhe7H3UI2xQ ） | 先查是哪款 | 待補 |
 | 2026-12-29 | 雨天決行、雨傘 | 《雨天決行》https://ykobashi.github.io/asobilab-mocks/rain-or-shine/ （原文 https://www.threads.com/@rinchengg/post/DhhS8RijbFd ，4.1 萬看）；搜不到 | 待收錄 | 待補 |
 | 2026-12-29 | 海水過濾器、海水、過濾 | Threads @namecccccc 問怎麼沒人做（https://www.threads.com/@namecccccc/post/DhhhShhmNPH ）；搜不到，還不知道有沒有這種網頁遊戲 | 先查有沒有 | 待補 |
+| 2026-12-29 | 類魂、魂類、魂系小遊戲 | th-cinder 《燼經 CINDER SUTRA》（搜「魂系」找得到，搜「類魂」搜不到） | 補同義詞：類魂 → 魂系 | 待補 |
