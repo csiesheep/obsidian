@@ -21,3 +21,4 @@ tags: [game-hub]
 | 2026-12-27 | 沉睡的名偵探、眠る名探偵 | 《沉睡的名偵探》https://tesaguridesu.com/games/detective-seat/ （ひらこ，熱門介紹 #128）；搜不到 | 待收錄 | 待補 |
 | 2026-12-27 | 親手做煙火彈、製作煙火彈、煙火彈 | 661 打ち上げ花火の玉をつくる（熱門介紹 #129 用的名字是《親手做煙火彈》，4388 叫《製作煙火彈》） | 補別名 | 待補 |
 | 2026-12-28 | 賣畫 | 還沒查出是哪款；Threads @rilla1222 說沉迷的「賣畫遊戲」（https://www.threads.com/@rilla1222/post/Dhe7H3UI2xQ ） | 先查是哪款 | 待補 |
+| 2026-12-29 | 雨天決行、雨傘 | 《雨天決行》https://ykobashi.github.io/asobilab-mocks/rain-or-shine/ （原文 https://www.threads.com/@rinchengg/post/DhhS8RijbFd ，4.1 萬看）；搜不到 | 待收錄 | 待補 |
