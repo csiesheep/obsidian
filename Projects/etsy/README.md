@@ -102,7 +102,7 @@
 | 目標打洞卡可列印組（50 張現成＋10 張可填） | [[etsy/goal-punch-cards/設計報告]] | — | **草稿**（12/27，listing 4649592711），等 owner 改寫 1 行並核准（新年檔期，越快越好） | $3.49 入門價 |
 | 演唱會票券範本組（12 款送禮／紀念票，可填 PDF） | [[etsy/concert-ticket-template/設計報告]] | — | **草稿**（12/28，listing 4650337144），等 owner 改寫 1 行並核准 | $1.99 入門價 |
 | 可編輯姓名描寫練習單 | [[etsy/name-tracing-worksheets/設計報告]] | — | 已設計（12/27），先測字型 | $1.99 入門價 |
-| 員工排班表 2027（Excel，工時＋人事成本） | [[etsy/employee-schedule-template/設計報告]] | — | 已設計（12/28），下一個做 | $3.99 入門價 |
+| 員工排班表 2027（Excel，工時＋人事成本） | [[etsy/employee-schedule-template/設計報告]] | — | **草稿**（12/29，listing 4651136434），等 owner 改寫 1 行並核准 | $3.99 入門價 |
 | 登機證範本組（10 款驚喜旅行，可填 PDF） | [[etsy/boarding-pass-template/設計報告]] | — | **草稿**（12/29，listing 4651142289），等 owner 改寫 1 行並核准 | $1.99 入門價 |
 | 剪刀練習單（60 頁、5 個難度） | [[etsy/scissor-skills/設計報告]] | — | 已設計（12/28），優先度低 | $1.49 入門價 |
 | 家譜範本組（3–6 代，可填 PDF） | [[etsy/family-tree-template/設計報告]] | — | 已設計（12/29），下一個做 | $3.99 入門價 |
