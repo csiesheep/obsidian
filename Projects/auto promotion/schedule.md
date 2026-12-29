@@ -31,7 +31,7 @@ owner 2026-12-26：「我們改成每天 post 一篇鬼故事/鬼影片，只有
 
 2026-12-24 起，五組找文（05:30、10:00、15:30、16:30、22:00）都先找遊戲樓（推小羊遊戲間、一定放連結），名額沒滿才照原本的方式找遊戲文。規則在 `~/.claude/skills/game-promote/references/lou_first.md`。
 
-週日 21:00（promo-threads-2100）改發自己的遊戲樓，每棟不同主題，稿在 `posts/drafts/weekly-lou.md`，owner 看過才發。
+週日 21:00（promo-threads-2100）改發自己的遊戲樓，每棟不同主題（12/30 起主文只有一兩句、不放連結；隔天 13:30 有 3 人以上留言或超過 1,000 次瀏覽才由 promo-threads-1330 貼連結），稿在 `posts/drafts/weekly-lou.md`，owner 看過才發。
 
 | 時間 | 排程 | Threads | IG |
 |---|---|---|---|
