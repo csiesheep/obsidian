@@ -16,16 +16,16 @@
 ## 商品
 | 商品 | 設計報告 | 銷售報告 | 狀態 | 定價（首月） |
 |---|---|---|---|---|
-| 房東帳本 2026 | [[etsy/landlord-ledger/設計報告]] | [[etsy/landlord-ledger/銷售報告]] | **上架中**（12/5，listing 4632801752）；12/11 換 1 個標籤；12/14 換第一張照片 | $9.99（12/5 晚依 Insights 調整） |
+| 房東帳本 2026 | [[etsy/landlord-ledger/設計報告]] | [[etsy/landlord-ledger/銷售報告]] | **上架中**（12/5，listing 4632801752）；12/11 換 1 個標籤；12/14 換第一張照片；12/29 加影片、換 2 張照片、改說明 | $9.99（12/5 晚依 Insights 調整） |
 | 兒童家事與獎勵表 | [[etsy/kids-chore-chart/設計報告]] | [[etsy/kids-chore-chart/銷售報告]] | **上架中**（12/5，listing 4633069183）；12/19 換第一張照片；12/27 加影片 | $3.49（12/5 晚依 Insights 調整） |
 | 兒童閱讀紀錄可列印組 | [[etsy/kids-reading-log/設計報告]] | [[etsy/kids-reading-log/銷售報告]] | **上架中**（12/5，listing 4633271871）；12/22 換 1 個標籤 | $3.49 |
 | 存錢挑戰可列印組 | [[etsy/savings-challenge/設計報告]] | [[etsy/savings-challenge/銷售報告]] | **上架中**（12/5，listing 4633279324）；12/21 換 1 個標籤 | $2.49 |
 | 小型企業記帳表 2026 | [[etsy/business-bookkeeping/設計報告]] | [[etsy/business-bookkeeping/銷售報告]] | **上架中**（12/5，listing 4633276431）；12/8 改標題 | $5.99 |
 | 婚禮預算表 | [[etsy/wedding-budget/設計報告]] | [[etsy/wedding-budget/銷售報告]] | **上架中**（12/5，listing 4633282975）；12/27 改標題 | $3.99 |
-| 債務清償規劃表 | [[etsy/debt-payoff/設計報告]] | [[etsy/debt-payoff/銷售報告]] | **上架中**（12/5，listing 4633289146）；12/21 換第一張照片 | $3.99 |
+| 債務清償規劃表 | [[etsy/debt-payoff/設計報告]] | [[etsy/debt-payoff/銷售報告]] | **上架中**（12/5，listing 4633289146）；12/21 換第一張照片；12/29 加影片 | $3.99 |
 | 拼貼手帳素材包 | [[etsy/junk-journal-kit/設計報告]] | [[etsy/junk-journal-kit/銷售報告]] | **上架中**（12/5，listing 4633384504） | $3.99 |
 | 聖誕禮物標籤 | [[etsy/christmas-gift-tags/設計報告]] | [[etsy/christmas-gift-tags/銷售報告]] | **上架中**（12/5，listing 4633424748） | $1.99 |
-| 數位手帳貼紙組 | [[etsy/planner-stickers/設計報告]] | [[etsy/planner-stickers/銷售報告]] | **上架中**（12/5，listing 4633475451） | $2.99 |
+| 數位手帳貼紙組 | [[etsy/planner-stickers/設計報告]] | [[etsy/planner-stickers/銷售報告]] | **上架中**（12/5，listing 4633475451）；12/29 加影片、改正文字 | $2.99 |
 | 賽博龐克聖誕貼紙 | [[etsy/cyberpunk-xmas-stickers/設計報告]] | [[etsy/cyberpunk-xmas-stickers/銷售報告]] | **上架中**（12/6，listing 4633540488） | $2.99 |
 | Creepmas 恐怖聖誕貼紙 | [[etsy/creepmas-stickers/設計報告]] | [[etsy/creepmas-stickers/銷售報告]] | **上架中**（12/6，listing 4633552969） | $2.99 |
 | 數位貼紙組合包（726 張） | [[etsy/sticker-bundle/設計報告]] | [[etsy/sticker-bundle/銷售報告]] | **上架中**（12/7，listing 4634681629，owner 指名核准） | $5.99 |
@@ -103,8 +103,11 @@
 | 演唱會票券範本組（12 款送禮／紀念票，可填 PDF） | [[etsy/concert-ticket-template/設計報告]] | — | **草稿**（12/28，listing 4650337144），等 owner 改寫 1 行並核准 | $1.99 入門價 |
 | 可編輯姓名描寫練習單 | [[etsy/name-tracing-worksheets/設計報告]] | — | 已設計（12/27），先測字型 | $1.99 入門價 |
 | 員工排班表 2027（Excel，工時＋人事成本） | [[etsy/employee-schedule-template/設計報告]] | — | 已設計（12/28），下一個做 | $3.99 入門價 |
-| 登機證範本組（10 款驚喜旅行，可填 PDF） | [[etsy/boarding-pass-template/設計報告]] | — | 已設計（12/28） | $1.99 入門價 |
+| 登機證範本組（10 款驚喜旅行，可填 PDF） | [[etsy/boarding-pass-template/設計報告]] | — | **草稿**（12/29，listing 4651142289），等 owner 改寫 1 行並核准 | $1.99 入門價 |
 | 剪刀練習單（60 頁、5 個難度） | [[etsy/scissor-skills/設計報告]] | — | 已設計（12/28），優先度低 | $1.49 入門價 |
+| 家譜範本組（3–6 代，可填 PDF） | [[etsy/family-tree-template/設計報告]] | — | 已設計（12/29），下一個做 | $3.99 入門價 |
+| 按薪水日預算表 2027（Excel） | [[etsy/paycheck-budget/設計報告]] | — | 已設計（12/29） | $3.49 入門價 |
+| 視覺作息圖卡（120 張） | [[etsy/visual-schedule-cards/設計報告]] | — | 已設計（12/29） | $3.49 入門價 |
 
 ## 每日回報
 放在 `etsy/daily/YYYY-MM-DD.md`。
