@@ -539,11 +539,19 @@ date,account,platform,followers,followers_delta,posts,views,views_7d,nonfollower
 2026-12-27,gui.chang.shi,Pinterest,1,0,10,558,,,,1,,,0,,,,月瀏覽 22.5k；第 87 首 封面＋漫畫 8 張＋影片 Pin；單日未讀
 2026-12-27,gui.chang.shi,Threads,191,6,3,,227453,,,,,,29,234,13,1,"個人頁 191；7 天 views 227,453（+30%，12/20–12/26）、viewers 189,480、淨追蹤 +9、互動 1,248；單日沒有數字；第 87 首〈超市的集點卡〉故事、漫畫、影片 3 則（23:38 起發）；回別人含 12:10 組補記的 4 則"
 2026-12-27,gui.chang.shi,YouTube,21,0,1,5,,,,,,,0,,,,28 天 views 313、訂閱 +2、48 小時 11；第 87 首 Short；D 日未結算
-2026-12-28,csiesheep.games,Facebook,11,0,7,,,,,,1,0,0,,,,Business Suite 首頁 11 位追蹤者；D 日 Pacific 未結算；#130 相簿、今日挑戰 相片＋Reel、#89 中晚唐 Reel、#126 相簿、新收錄 圖文＋Reel
-2026-12-28,csiesheep.games,Threads,76,0,9,,32656,,,,6,3,37,,,,"Threads=@csiesheep（Chrome ad2977e1）；#130 釣蝦、今日挑戰 圖文＋影片、知識百科 汽車引擎、知識烏托邦新收錄、#126 最後一部電梯、生日留言串、新收錄 圖文＋影片；7 天 views 32,656（-27%，12/21–12/27）、viewers 25,469、淨追蹤 +2、互動 120；單日沒有數字；回別人含作者通知與知識烏托邦；IG 已移除不收"
-2026-12-28,csiesheep.games,YouTube,5,0,3,,,,,,,,0,,,,Studio 28 天 views 4.3K、訂閱 +1、48 小時 222；今日挑戰、#89 中晚唐、新收錄 3 支 Short；D 日未結算
-2026-12-28,gui.chang.shi,Facebook,148,2,3,,,,,,,,0,,,,Business Suite 首頁 148 位追蹤者（30 天非追蹤者 99.2%）；D 日 Pacific 未結算；第 88 首 Reel、漫畫相片、故事文字
-2026-12-28,gui.chang.shi,Instagram,539,8,2,,1247,74,535,2,,,15,,,,7 天 viewers 551、互動 18；profile_visits 與 link_clicks 為 7 天值；第 88 首 Reel＋輪播（23:33 起發）；D-6（12/22）沒有 IG Reel，scorecard 無需新增
-2026-12-28,gui.chang.shi,Pinterest,1,0,9,,,,,,,,0,,,,月瀏覽 22.1k；第 88 首 封面＋漫畫 7 張＋影片 Pin；D 日讀到曝光 415，日界時區不明、可能未結算，明晚回填
-2026-12-28,gui.chang.shi,Threads,190,-1,3,,219723,,,,,,29,,,,"個人頁 190（insights 179）；7 天 views 219,723（+28%，12/21–12/27）、viewers 185,140、淨追蹤 +14、互動 1,378；單日沒有數字；第 88 首〈月子中心的嬰兒房〉故事、漫畫、影片 3 則（23:36 起發）；回別人含自己留言樓 2 則"
-2026-12-28,gui.chang.shi,YouTube,21,0,1,,,,,,,,0,,,,28 天 views 309、訂閱 +2、48 小時 8；第 88 首 Short；D 日未結算；第 87 首因配樂版權主張被全球封鎖
+2026-12-28,csiesheep.games,Facebook,11,0,7,283,,,,,1,0,0,,,,Business Suite 首頁 11 位追蹤者；D 日 Pacific 未結算；#130 相簿、今日挑戰 相片＋Reel、#89 中晚唐 Reel、#126 相簿、新收錄 圖文＋Reel
+2026-12-28,csiesheep.games,Threads,76,0,9,,32656,,,,6,3,37,1,0,,"Threads=@csiesheep（Chrome ad2977e1）；#130 釣蝦、今日挑戰 圖文＋影片、知識百科 汽車引擎、知識烏托邦新收錄、#126 最後一部電梯、生日留言串、新收錄 圖文＋影片；7 天 views 32,656（-27%，12/21–12/27）、viewers 25,469、淨追蹤 +2、互動 120；單日沒有數字；回別人含作者通知與知識烏托邦；IG 已移除不收"
+2026-12-28,csiesheep.games,YouTube,5,0,3,116,,,,,,,0,,,,Studio 28 天 views 4.3K、訂閱 +1、48 小時 222；今日挑戰、#89 中晚唐、新收錄 3 支 Short；D 日未結算
+2026-12-28,gui.chang.shi,Facebook,148,2,3,329,,,,,,,0,,,,Business Suite 首頁 148 位追蹤者（30 天非追蹤者 99.2%）；D 日 Pacific 未結算；第 88 首 Reel、漫畫相片、故事文字
+2026-12-28,gui.chang.shi,Instagram,539,8,2,,1247,74,535,2,,,15,230,6,1,7 天 viewers 551、互動 18；profile_visits 與 link_clicks 為 7 天值；第 88 首 Reel＋輪播（23:33 起發）；D-6（12/22）沒有 IG Reel，scorecard 無需新增
+2026-12-28,gui.chang.shi,Pinterest,1,0,9,540,,,,0,,,0,,,,月瀏覽 22.1k；第 88 首 封面＋漫畫 7 張＋影片 Pin；D 日讀到曝光 415，日界時區不明、可能未結算，明晚回填
+2026-12-28,gui.chang.shi,Threads,190,-1,3,,219723,,,,,,29,30,10,0,"個人頁 190（insights 179）；7 天 views 219,723（+28%，12/21–12/27）、viewers 185,140、淨追蹤 +14、互動 1,378；單日沒有數字；第 88 首〈月子中心的嬰兒房〉故事、漫畫、影片 3 則（23:36 起發）；回別人含自己留言樓 2 則"
+2026-12-28,gui.chang.shi,YouTube,21,0,1,4,,,,,,,0,,,,28 天 views 309、訂閱 +2、48 小時 8；第 88 首 Short；D 日未結算；第 87 首因配樂版權主張被全球封鎖
+2026-12-29,csiesheep.games,Facebook,11,0,7,,,,,,0,0,0,,,,Business Suite 首頁 11 位追蹤者；D 日 Pacific 未結算；#129 相簿、今日挑戰 相片＋Reel、#90 東晉南渡 Reel、#131 相簿、新收錄 圖文＋Reel
+2026-12-29,csiesheep.games,Threads,76,0,7,,31067,,,,6,3,40,,,,"Threads=@csiesheep（Chrome ad2977e1）；#129、今日挑戰 圖文＋影片、母音森林、知識烏托邦新收錄、#131、數據小知識；7 天 views 31,067（-19%，12/22–12/28）、viewers 24,749、淨追蹤 +2、互動 92；單日沒有數字；回別人含作者通知與知識烏托邦；IG 已移除不收"
+2026-12-29,csiesheep.games,YouTube,5,0,3,,,,,,,,0,,,,Studio 28 天 views 4.2K、訂閱 +1、48 小時 198；今日挑戰、#90 東晉南渡、新收錄 3 支 Short；D 日未結算
+2026-12-29,gui.chang.shi,Facebook,149,1,3,,,,,,,,0,,,,Business Suite 首頁 149 位追蹤者（30 天非追蹤者 99.2%）；D 日 Pacific 未結算；第 90 首 Reel、漫畫相片、故事文字
+2026-12-29,gui.chang.shi,Instagram,544,5,2,,1766,71.9,574,2,,,15,,,,7 天 viewers 829、互動 34；profile_visits 與 link_clicks 為 7 天值；第 90 首 Reel＋輪播（23:34 起發）；D-6（12/23）沒有 IG Reel，scorecard 無需新增
+2026-12-29,gui.chang.shi,Pinterest,1,0,18,,,,,,,,0,,,,月瀏覽 21.9k；第 90 首 封面＋漫畫 16 張＋影片 Pin；D 日明晚回填
+2026-12-29,gui.chang.shi,Threads,191,1,3,,216895,,,,,,32,,,,"個人頁 191；7 天 views 216,895（+23%，12/22–12/28）、viewers 185,547、淨追蹤 +14、互動 1,313；單日沒有數字；第 90 首〈大賣場的尋人廣播〉故事、漫畫、影片 3 則（23:38 起發）；回別人含自己留言樓 2 則"
+2026-12-29,gui.chang.shi,YouTube,21,0,1,,,,,,,,0,,,,28 天 views 305、訂閱 +2、48 小時 11；第 90 首 Short；D 日未結算
