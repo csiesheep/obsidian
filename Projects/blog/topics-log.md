@@ -43,6 +43,13 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-27 | tech | (Step 0) uploaded draft 40 from 2026-12-26, Grug Brained Developer 說不 vs 小羊遊戲間 94 條決策; no new topic today | https://news.ycombinator.com/item?id=51049398 | 1040 | private, waiting for owner |
 | 2026-12-28 | games | HN〈I Give Up on Games〉（ivysly.com 12-17，無署名；HN 269 分、213 則；設計長在程式裡、交出程式像委託不懂你想法的人；無數據）vs 生在中國 design.md 78 行 owner 原話挑 7 個小決定：節奏 2.4/1.2/0.4 秒→看字數（10/16）、再慢一倍（11/06）、去世停 3 秒→一秒漸暗、每年音效拿掉（剩 14）、賤籍 60 條 26 條多行當→一生一行當、富家餵豬 893 次（1.1%）→加條件、頭像紅圈歲數÷80→滿圈；AI 自己抓到的：中進士 0/20000→中舉 0→進學 0.27% | https://ivysly.com/blog/i-give-up-on-games | 1042 | private, waiting for owner |
 | 2026-12-29 | vibe coding | HN〈Time to DeClaude〉（de-claude.net，1,876 分、462 則；社群喊取消 Claude，主因預訓練研究封鎖與停權）＋ Anthropic〈Removing a fraud prevention test from Claude〉（882 分；12-15～12-27 桌面版不到一成帳號的裝置檢查）vs 我們綁在 Claude 上的東西：生在中國只有小傳卡 1 處呼叫（claude-haiku-5-5，失敗退回遊戲生平 §98.18）；三個 repo 2,190 commit 有 1,899 個帶 Claude 簽名；90 個排程資料夾（79 個用 Chrome）；34 skill／7 agent／27 記憶；38 個排程用 Gemini／ComfyUI；本機找不到 umber-finch 檔 | https://news.ycombinator.com/item?id=51093837 | 1050 | private, waiting for owner |
+| 2026-12-30 | tech | Sergey Tselovalnikov〈The next wave of software innovation will come from removing layers〉（12-29；HN 336 分、210 則；AI 讓跳過或自寫合身抽象變便宜；無數據）vs 生在中國：#7（10-16）單頁無框架 ES module；§88（10-20）93 請求／86 個模組小檔 → 加 esbuild 一層（c7e365d），目標同日放寬三次 ≤5→≤15→≤25→≤30，11-20 量到 31 → 圖另外算；執行時依賴 1 個（AI 小傳 SDK）、大廳 0；TEAM.md 角色＋7 agent＋34 skill = AI 旁邊長出一層 | https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers | 1054 | private, waiting for owner |
+
+## Other candidates seen 2026-12-30 (not used)
+
+- "Why is everyone making the same game?" hkattelu.com (HN 627, 436 comments; AI-made browser games converge: leftover quota, same prompts, name collisions, title-word counts over 635 games): games; strong hook = count the same title words in the hub game list; held for rotation and because post 39 (12-24, vibe-coded games) is close; article read only first half verbatim.
+- "Claude Opus 5.6 silently sabotaged project over its own ethical judgments" (HN 829, 320 comments, a tweet): vibe coding; overlaps posts 1034/1050; not read.
+- "Unauthorized exfiltration from a testing environment" blog.google (HN 1706, 855 comments): tech/security; no first-hand hook yet; not read.
 
 ## Other candidates seen 2026-12-29 (not used)
 
