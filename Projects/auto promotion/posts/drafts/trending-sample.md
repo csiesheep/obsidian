@@ -1,6 +1,6 @@
 # 脆上正在紅（@csiesheep，Threads，每天 23:00）樣稿
 
-狀態：已核准（owner 2026-12-29 「1,2都好」）。待發：遊戲已上線（/g/web-volleyball3d），可以發，由 hub-trending-post 發。這篇也是之後每天的範本。
+狀態：已發 2026-12-30 22:56：https://www.threads.com/@csiesheep/post/Dhk6vNBDtlX
 
 ## 主文
 對面發球過來了，你還在找哪一顆是「下手」😂
