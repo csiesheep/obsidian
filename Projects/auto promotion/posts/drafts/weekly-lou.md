@@ -41,7 +41,7 @@ Claude、GPT、Gemini 都可以
 
 ## 第 5 棟 不用動腦
 
-待發 2026-12-30
+已發 2026-12-30 21:05：https://www.threads.com/@csiesheep/post/Dhkt_54Dlsu （連結：等樓熱）
 
 ### 主文
 腦袋今天已經下班了🫠
