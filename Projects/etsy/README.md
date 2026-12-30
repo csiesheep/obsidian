@@ -77,7 +77,7 @@
 | 肯定語小卡可列印組（120 張） | [[etsy/affirmation-cards/設計報告]] | — | **草稿**（12/20，listing 4644840236），等 owner 改寫列印說明、校對 120 句並核准 | $2.49 入門價 |
 | 成人／長者大字找字謎 100 題 | [[etsy/word-search-adults/設計報告]] | — | **草稿**（12/22，listing 4646363129），等 owner 改寫 1 行並核准 | $2.99 入門價（12/22 由 $2.49 上調） |
 | 存錢目標追蹤表 2027（Sinking Funds） | [[etsy/savings-tracker/設計報告]] | — | **草稿**（12/20，listing 4644842764），等 owner 核准 | $2.49 入門價 |
-| 價目表範本組（可填寫 PDF＋Excel） | [[etsy/price-list-template/設計報告]] | — | 已設計（12/18） | $2.49 入門價 |
+| 價目表範本組（可填寫 PDF＋Excel） | [[etsy/price-list-template/設計報告]] | — | **草稿**（12/30，listing 4651976176），等 owner 改寫 1 行並核准 | $1.99 入門價（12/30 由 $2.49 下修） |
 | 性別揭曉派對遊戲組 | [[etsy/gender-reveal-games/設計報告]] | — | **草稿**（12/23，listing 4647136061），等 owner 改寫 15 行並核准 | $2.99 入門價 |
 | 學齡前學習活頁本（3–5 歲） | [[etsy/preschool-learning-binder/設計報告]] | — | 已設計（12/19） | $1.99 入門價 |
 | 購物清單可列印組 | [[etsy/grocery-list/設計報告]] | — | 已設計（12/19） | $1.49 入門價 |
