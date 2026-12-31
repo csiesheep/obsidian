@@ -44,6 +44,12 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-28 | games | HN〈I Give Up on Games〉（ivysly.com 12-17，無署名；HN 269 分、213 則；設計長在程式裡、交出程式像委託不懂你想法的人；無數據）vs 生在中國 design.md 78 行 owner 原話挑 7 個小決定：節奏 2.4/1.2/0.4 秒→看字數（10/16）、再慢一倍（11/06）、去世停 3 秒→一秒漸暗、每年音效拿掉（剩 14）、賤籍 60 條 26 條多行當→一生一行當、富家餵豬 893 次（1.1%）→加條件、頭像紅圈歲數÷80→滿圈；AI 自己抓到的：中進士 0/20000→中舉 0→進學 0.27% | https://ivysly.com/blog/i-give-up-on-games | 1042 | private, waiting for owner |
 | 2026-12-29 | vibe coding | HN〈Time to DeClaude〉（de-claude.net，1,876 分、462 則；社群喊取消 Claude，主因預訓練研究封鎖與停權）＋ Anthropic〈Removing a fraud prevention test from Claude〉（882 分；12-15～12-27 桌面版不到一成帳號的裝置檢查）vs 我們綁在 Claude 上的東西：生在中國只有小傳卡 1 處呼叫（claude-haiku-5-5，失敗退回遊戲生平 §98.18）；三個 repo 2,190 commit 有 1,899 個帶 Claude 簽名；90 個排程資料夾（79 個用 Chrome）；34 skill／7 agent／27 記憶；38 個排程用 Gemini／ComfyUI；本機找不到 umber-finch 檔 | https://news.ycombinator.com/item?id=51093837 | 1050 | private, waiting for owner |
 | 2026-12-30 | tech | Sergey Tselovalnikov〈The next wave of software innovation will come from removing layers〉（12-29；HN 336 分、210 則；AI 讓跳過或自寫合身抽象變便宜；無數據）vs 生在中國：#7（10-16）單頁無框架 ES module；§88（10-20）93 請求／86 個模組小檔 → 加 esbuild 一層（c7e365d），目標同日放寬三次 ≤5→≤15→≤25→≤30，11-20 量到 31 → 圖另外算；執行時依賴 1 個（AI 小傳 SDK）、大廳 0；TEAM.md 角色＋7 agent＋34 skill = AI 旁邊長出一層 | https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers | 1054 | private, waiting for owner |
+| 2026-12-31 | games | （無外部來源，自家材料）生在中國 2026-10-20 歷史審查：92 條人生、讀 49、637 條事件；32 條＝確定錯 19／可能錯 9／可以更好 4；我分五種錯法：差一年（西元前 41/41 紅）、不看政權（遼人收北宋保甲法、當十錢）、不看城市（上海人死於 1998 洪水）、句子太早（679 年蜀道難、1133 會子）、制度變了人沒變（開豁賤籍、土改）；第三次試玩 13 局抓到元初科舉、女子捐功名；一致性等級 v3／v9／v12 讓舊網址照舊重播 | （無；china_life docs/audits/2026-10-20-history.md、design.md §51 §81 §84） | 1085 | private, waiting for owner |
+
+## Other candidates seen 2026-12-31 (not used)
+
+- 生在中國英文版五輪 AI 審稿（docs/review/en_round1–5.md、20 個固定 seed）：翻譯時史實與語氣怎麼守；自家材料，可做下一篇遊戲日記。
+- 新玩家試玩五次的分數 6→6→6→6→5（docs/roadmap.md）：打磨越多分數沒升的原因；自家材料。
 
 ## Other candidates seen 2026-12-30 (not used)
 
@@ -102,10 +108,4 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 
 - "Pangram Bounty Claimed" pangram.com (HN 267, 204 comments): AI-text detector false positive bounty; could pair with 'is our game AI slop' (post 956) and AI bio card labels; not read.
 - "Show HN: Fredrin – The Multiplayer Software Factory" (HN 33) / "Goodbye Electron: Native desktop and web on Rune" opencode (HN 973): vibe-coding tooling; weak first-hand hook; not read.
-
-## Other candidates seen 2026-12-16 (not used)
-
-- "AI was cheap until we couldn't work without it" thepricer.org (HN 320, 361 comments): AI cost lock-in; pairs with AI bio card cap and 81 scheduled tasks, but cost angle overlaps post 987; not read.
-- "10 years after 'stop training radiologists', AI fails 81-93% of full CT reports" radaibench.org (HN 458): benchmark vs real-world; pairs with our verification posts; not read.
-- "Go Contributions in the LLM Era" go.dev (HN 469) / "Ask HN: Are you using your co-workers vibecoded tools?" (HN 380): vibe coding, held for rotation; not read.
 
