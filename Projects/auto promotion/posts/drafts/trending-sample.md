@@ -19,10 +19,7 @@
 ![[trending-sample/01.jpg]] ![[trending-sample/02.jpg]] ![[trending-sample/03.jpg]]
 
 ## 唯一一則回覆
-🎮 直接玩《VOLLEYBALL 3D 排球》，作者 Enyu Chen
-https://enyu913-3dvolleyball.static.hf.space/
-
-🐑 這款在小羊遊戲間的頁面
+🐑 在小羊遊戲間玩這款，作者 Enyu Chen
 https://games.csiesheep.com/g/web-volleyball3d?src=th_hot_1
 
 🏠 還想打球？《羽球對決 2.5D》《星語萌寵排球》也在這裡

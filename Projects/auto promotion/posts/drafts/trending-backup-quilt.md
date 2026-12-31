@@ -19,10 +19,7 @@
 ![[trending-backup-quilt/01.jpg]] ![[trending-backup-quilt/02.jpg]] ![[trending-backup-quilt/03.jpg]] ![[trending-backup-quilt/04.jpg]]
 
 ## 唯一一則回覆
-🎮 直接玩《裹棉被去買飯》，作者 @onandon1017
-https://quilt-bento-run.vercel.app/
-
-🐑 這款在小羊遊戲間的頁面
+🐑 在小羊遊戲間玩這款，作者 @onandon1017
 https://games.csiesheep.com/g/th-quiltrun?src=th_hot_1
 
 🏠 還想在路上跑？《換你騎！載師父回宮》《台灣跑》也在這裡
