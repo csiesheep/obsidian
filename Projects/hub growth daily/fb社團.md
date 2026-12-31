@@ -8,7 +8,9 @@
 |---|---|---|
 | 國小語文教學討論 | 已公開（管理員已核可） | https://www.facebook.com/groups/162020867199308/my_posted_content |
 | 國小自學網 | 已公開 | https://www.facebook.com/groups/532962027361914/my_posted_content |
-| 注音教學訊息交流 | 等管理員核可 | https://www.facebook.com/groups/577231475642085/my_posted_content |
+| 注音教學訊息交流 | 管理員拒絕，沒寫理由，不重發 | https://www.facebook.com/groups/577231475642085/my_declined_content |
+
+發文約 6 小時後（23:20）：國小語文 20 讚、8 分享、2 留言，帶來 59 人；國小自學網 2 讚，帶來 11 人。留言由任務 knowtopia-fb-replies 回（小羊：「你來做」）。
 
 Chrome（Default）的 FB 平常是鬼唱詩粉專的身分：在社團做任何事前先切到個人帳號，做完切回鬼唱詩。
 
