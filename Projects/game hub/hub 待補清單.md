@@ -27,3 +27,4 @@ tags: [game-hub]
 | 2026-12-30 | 春聯、寫春聯 | 寫春聯小遊戲 https://letswritetw.github.io/lets-write-spring-couplets/ （Threads @i.am.letswrite，https://www.threads.com/@i.am.letswrite/post/DhjWNRaE6xC ）；搜不到 | 待收錄 | 待補 |
 | 2026-12-30 | 奠基石、水平、工地 | 《終極奠基石》caen.games（Threads @homeplus_a8，https://www.threads.com/@homeplus_a8/post/DhkJKoEn6Rt ，今天好幾個人在玩）；搜不到 | 待收錄 | 待補 |
 | 2026-12-30 | 切魚、砍魚 | web-slicefish 《Slice That Fish!》（搜英文找得到，搜中文搜不到） | 補同義詞：切魚、砍魚 → Slice That Fish! | 待補 |
+| 2026-12-31 | 殺價、講價、買菜 | Threads @helen.kuo 在遊戲樓求市場殺價遊戲（https://www.threads.com/@helen.kuo/post/Dhj4elan6_h ）；「殺價」「講價」搜不到，只有「議價」找到《香港當鋪》 | 補同義詞：殺價、講價 → 議價；另查有沒有市場買菜殺價的遊戲 | 待補 |
