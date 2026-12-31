@@ -10,7 +10,7 @@
 owner：「交給你了，你每日根據歷史紀錄，提案和實作如何 增加我們兩個hub的流量」
 
 - 新任務 hub-growth-daily：每天 03:30 看昨天幾人、檢討實驗、每站最多改一件事並上線、回報。
-- 計畫、實驗、日誌在 `Projects/hub growth/`。
+- 計畫、實驗、日誌在 `Projects/hub growth daily/`。
 
 ## 2026-12-31 多回別人的遊戲樓
 
