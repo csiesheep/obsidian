@@ -22,10 +22,10 @@
 | 存錢挑戰可列印組 | [[etsy/savings-challenge/設計報告]] | [[etsy/savings-challenge/銷售報告]] | **上架中**（12/5，listing 4633279324）；12/21 換 1 個標籤；12/30 改標題 | $2.49 |
 | 小型企業記帳表 2026 | [[etsy/business-bookkeeping/設計報告]] | [[etsy/business-bookkeeping/銷售報告]] | **上架中**（12/5，listing 4633276431）；12/8 改標題；12/31 加影片 | $5.99 |
 | 婚禮預算表 | [[etsy/wedding-budget/設計報告]] | [[etsy/wedding-budget/銷售報告]] | **上架中**（12/5，listing 4633282975）；12/27 改標題 | $3.99 |
-| 債務清償規劃表 | [[etsy/debt-payoff/設計報告]] | [[etsy/debt-payoff/銷售報告]] | **上架中**（12/5，listing 4633289146）；12/21 換第一張照片；12/29 加影片 | $3.99 |
+| 債務清償規劃表 | [[etsy/debt-payoff/設計報告]] | [[etsy/debt-payoff/銷售報告]] | **上架中**（12/5，listing 4633289146）；12/21 換第一張照片；12/29 加影片；1/1 改標題 | $3.99 |
 | 拼貼手帳素材包 | [[etsy/junk-journal-kit/設計報告]] | [[etsy/junk-journal-kit/銷售報告]] | **上架中**（12/5，listing 4633384504）；12/30 加影片、改正 1 張照片 | $3.99 |
 | 聖誕禮物標籤 | [[etsy/christmas-gift-tags/設計報告]] | [[etsy/christmas-gift-tags/銷售報告]] | **上架中**（12/5，listing 4633424748） | $1.99 |
-| 數位手帳貼紙組 | [[etsy/planner-stickers/設計報告]] | [[etsy/planner-stickers/銷售報告]] | **上架中**（12/5，listing 4633475451）；12/29 加影片、改正文字 | $2.99 |
+| 數位手帳貼紙組 | [[etsy/planner-stickers/設計報告]] | [[etsy/planner-stickers/銷售報告]] | **上架中**（12/5，listing 4633475451）；12/29 加影片、改正文字；1/1 改標題 | $2.99 |
 | 賽博龐克聖誕貼紙 | [[etsy/cyberpunk-xmas-stickers/設計報告]] | [[etsy/cyberpunk-xmas-stickers/銷售報告]] | **上架中**（12/6，listing 4633540488） | $2.99 |
 | Creepmas 恐怖聖誕貼紙 | [[etsy/creepmas-stickers/設計報告]] | [[etsy/creepmas-stickers/銷售報告]] | **上架中**（12/6，listing 4633552969） | $2.99 |
 | 數位貼紙組合包（726 張） | [[etsy/sticker-bundle/設計報告]] | [[etsy/sticker-bundle/銷售報告]] | **上架中**（12/7，listing 4634681629，owner 指名核准） | $5.99 |
@@ -86,7 +86,7 @@
 | 告別式程序單範本組 | [[etsy/funeral-program-template/設計報告]] | — | **草稿**（12/24，listing 4647863273），等 owner 改寫 1 行並核准 | $3.49 入門價（12/24 由 $2.99 上調） |
 | 書籍追蹤試算表 2027 | [[etsy/book-tracker/設計報告]] | — | **草稿**（12/21，listing 4645559038），等 owner 核准（新年旺季） | $4.99 入門價 |
 | 2027 閱讀手帳可列印組 | [[etsy/reading-journal/設計報告]] | — | **草稿**（12/22，listing 4646343138），等 owner 改寫 1 行並核准 | $2.99 入門價 |
-| 可列印密室逃脫（10 道謎題） | [[etsy/printable-escape-room/設計報告]] | — | 已設計（12/21），1 月再查一次需求 | $4.49 入門價 |
+| 可列印密室逃脫（10 道謎題） | [[etsy/printable-escape-room/設計報告]] | — | **草稿**（1/1，listing 4653254810），等 owner 改寫說明文字並核准 | $4.49 入門價 |
 | 2027 願景板素材包（600+ 文字短語、物件插圖、無人物） | [[etsy/vision-board-kit/設計報告]] | — | 已設計（12/22）；12/23 跳過（來不及 12/30 前核准），留到明年 12 月 | $2.99 入門價 |
 | 座位表範本 Excel（名單打一次自動排好） | [[etsy/seating-chart-template/設計報告]] | — | **草稿**（12/23，listing 4647174623），等 owner 改寫 1 行並核准 | $3.99 入門價 |
 | 如廁訓練貼紙表（8 個原創主題） | [[etsy/potty-training-chart/設計報告]] | — | **草稿**（12/25，listing 4648425319），等 owner 改寫 1 行並核准 | $2.49 入門價（12/25 由 $1.99 上調） |
@@ -110,10 +110,13 @@
 | 視覺作息圖卡（120 張） | [[etsy/visual-schedule-cards/設計報告]] | — | 已設計（12/29） | $3.49 入門價 |
 | 專案管理試算表（多專案、甘特圖、看板、人力） | [[etsy/project-management-spreadsheet/設計報告]] | — | **草稿**（12/31，listing 4652686202），等 owner 改寫 1 行並核准 | $4.49 入門價 |
 | 成人整齊字跡練習單（印刷體，約 80 頁） | [[etsy/neat-handwriting-adults/設計報告]] | — | **草稿**（12/31，listing 4652700595），等 owner 改寫 1 行並核准 | $2.49 入門價 |
-| 情緒輪海報組（成人＋兒童＋溫度計） | [[etsy/feelings-wheel-posters/設計報告]] | — | 已設計（12/30），下一個做 | $2.49 入門價 |
+| 情緒輪海報組（成人＋兒童＋溫度計） | [[etsy/feelings-wheel-posters/設計報告]] | — | **草稿**（1/1，listing 4653230056），等 owner 改寫 1 行並核准 | $2.99 入門價（1/1 由 $2.49 上調） |
 | 英文書法練習單（筆刷體，約 80 頁，只有描寫列） | [[etsy/calligraphy-practice-sheets/設計報告]] | — | 已設計（12/31），先問 owner | $2.49 入門價 |
-| 家庭財產清冊（Excel，保險紀錄與搬家） | [[etsy/home-inventory-spreadsheet/設計報告]] | — | 已設計（12/31） | $3.49 入門價 |
+| 家庭財產清冊（Excel，保險紀錄與搬家） | [[etsy/home-inventory-spreadsheet/設計報告]] | — | 已設計（12/31）；1/1 往後排（轉換又掉到 Very low） | $3.49 入門價 |
 | 香料罐與食品櫃標籤（可填 PDF） | [[etsy/spice-pantry-labels/設計報告]] | — | 已設計（12/31），優先度低 | $1.99 入門價 |
+| GoodNotes 數位筆記本（12 個分頁、40 種頁面） | [[etsy/goodnotes-notebook/設計報告]] | — | 已設計（1/1），下一個做 | $2.99 入門價 |
+| 成人療癒著色頁（40 張，AI 圖、無人物） | [[etsy/cozy-coloring-pages/設計報告]] | — | 已設計（1/1） | $1.99 入門價 |
+| 地址標籤範本組（可填 PDF＋Word，12 款） | [[etsy/address-label-template/設計報告]] | — | 已設計（1/1） | $2.99 入門價 |
 
 ## 每日回報
 放在 `etsy/daily/YYYY-MM-DD.md`。
