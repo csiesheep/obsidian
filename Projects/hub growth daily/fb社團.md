@@ -88,11 +88,19 @@ https://knowtopia.csiesheep.com/tag/zhuyin/?src=fb-g-zhuyin
 | 兒童英文自學、討論 | fb-g-kidseng | https://www.facebook.com/groups/238000056834218/permalink/2148785302422341/ |
 | 國中數學討論區 | fb-g-jhmath | https://www.facebook.com/groups/255491528925821/permalink/1871714703970154/ |
 | 國中小行動學習~玩數學 | fb-g-playmath | https://www.facebook.com/groups/878361832182959/permalink/30284223894503363/ |
+| 陪伴小孩學英文 | fb-g-peien | https://www.facebook.com/groups/218542622359591/permalink/2208169116730255/（公開） |
+| 英文不可怕-國小討論區 | fb-g-engeasy | https://www.facebook.com/groups/551156750496633/permalink/1514074520871513/（公開） |
+| 國中自學網 | fb-g-jhself | https://www.facebook.com/groups/2649343238441818/permalink/29944912831791490/（公開） |
+| 英文學習交流 | fb-g-engex | https://www.facebook.com/groups/835307466837606/permalink/3014928755542122/（公開） |
+| 國中數學討論 | fb-g-jhmathtalk | https://www.facebook.com/groups/3538920289586175/permalink/4650777455067114/（公開） |
+| 雙語教育與英語學習 | fb-g-bilingual | https://www.facebook.com/groups/888646881989878/my_pending_content（等管理員核可（12/31）） |
+| 家有國中生 | fb-g-jhparent | https://www.facebook.com/groups/359756492414361/my_pending_content（等管理員核可（12/31）） |
+| 誰說學英文一定要花錢 | fb-g-freeeng | https://www.facebook.com/groups/learnenglishlanguageeasily11/（已申請加入，等核准；還沒發） |
 
 第一輪：兒童英文自學、討論（3.5 萬，https://www.facebook.com/groups/238000056834218/ ）、國中數學討論區（15 萬，只能談國中數學，https://www.facebook.com/groups/255491528925821 ）、國中小行動學習~玩數學（2,635，https://www.facebook.com/groups/878361832182959 ）
-第二輪（看第一輪數字）：陪伴小孩學英文（5.2 萬）、雙語教育與英語學習（4,116）、英文不可怕-國小討論區（3,155）、國中自學網（16.2 萬，廣告多）
+第二輪（小羊 12/31：「你推薦的社團都promote」「現在能發的都發」，當晚發完）：陪伴小孩學英文（5.2 萬）、雙語教育與英語學習（4,116）、英文不可怕-國小討論區（3,155）、國中自學網（16.2 萬，廣告多）
 先問管理員：自學數學團（2.9 萬）、國小(中)數學解題專區（26.9 萬）、國小數學討論區（12.1 萬）、英語教學創意發想社（1.7 萬）、快樂閱讀的孩子（2.8 萬）、Engspiring（1.9 萬，限學校教師）、國小學思達英語（2.2 萬）
-第三批（12/31 晚上又搜了 11 組關鍵字；都沒加入、沒發，等小羊選）：
+第三批（12/31 晚上又搜了 11 組關鍵字；「可以發」的四個同一晚處理，見上表）：
 - 可以發：誰說學英文一定要花錢（11.8 萬，私密，「以免費資源學習英文為導向」，只禁付費教學廣告，https://www.facebook.com/groups/learnenglishlanguageeasily11/ ）、家有國中生（10.9 萬，「國中生各種相關的皆可討論」，沒列其他規定，https://www.facebook.com/groups/359756492414361/ ）、英文學習交流（1.4 萬，非營利演講會經營，只禁補習班、家教廣告和無關訊息，https://www.facebook.com/groups/835307466837606/ ）、國中數學討論（7,217，沒列規定，主要是解題，https://www.facebook.com/groups/3538920289586175/ ）
 - 先問管理員：英文認真學習團（9,159，逐篇審查，禁廣告推銷）、學思達小學國語與數學（2.3 萬，教師社群，一個月 3 篇）、國中學習討論群（37.9 萬，說明很長，只讀到一部分）
 - 不要發：國中國小課業學習群（2.1 萬，不准帶自己的社團／粉專連結）、親子數學(小學)補給站（1.1 萬，香港，禁自我推銷）、英文繪本的異想世界（6.2 萬，賣書社團）
@@ -139,3 +147,111 @@ https://knowtopia.csiesheep.com/tag/math/?src=fb-g-jhmath
 https://knowtopia.csiesheep.com/tag/math/?src=fb-g-playmath
 
 老師們上課還會用哪些？跟我說，我再補進去。
+
+# 第二批貼文（2026-12-31 晚上）
+
+## 陪伴小孩學英文
+
+陪小孩讀英文的時候，可以一起看的免費網站，不用登入：
+
+・香港故事書：40 個圖畫故事，同一個故事可以聽國語，也可以聽英語
+・Literacy Cloud：世界各地的童書，同一本能換成英文來讀
+・豆嘻寶：英文字母的學習單，線上寫或印出來都可以
+
+都是別人用心做的，我收在自己做的網站「知識烏托邦」，英文類目前有 14 個：
+https://knowtopia.csiesheep.com/tag/english/?src=fb-g-peien
+
+大家平常陪小孩讀哪些英文故事？跟我說，我再補進去。
+
+## 英文不可怕-國小討論區
+
+小孩怕背單字的話，可以先從玩的開始。這幾個網站免費、不用登入：
+
+・Games to Learn English：聽到單字就點圖，也能看圖排句子
+・母音森林：一次玩一小關，沒有倒數，也不扣分
+・單字與文法大冒險：跟小貓麻吉讀英文故事，每課有六種小遊戲
+
+我把這些收在自己做的網站「知識烏托邦」，英文類目前有 14 個：
+https://knowtopia.csiesheep.com/tag/english/?src=fb-g-engeasy
+
+你家小孩最怕英文的哪個部分？我照著再找。
+
+## 國中自學網
+
+國中自己複習可以用的免費網站，不用登入：
+
+・英語練功總站：會考英文考古題，單字也照程度排好
+・數學腦開發中：照年級和段考範圍挑題目，先自己算再看解法
+・阿特師的運輸作用島：在 3D 地圖上一課一課學生物，有會考專區
+・生物實驗室：96 個實驗，調一調數字就看到細胞怎麼變
+
+都是別人做的好東西，我收在自己做的網站「知識烏托邦」，照科目找：
+https://knowtopia.csiesheep.com/?src=fb-g-jhself
+
+你現在最想補哪一科？跟我說，我照著多找幾個。
+
+## 英文學習交流
+
+每天練一點英文，可以用這幾個免費網站，不用登入：
+
+・英語練功總站：「英語日日聽」有 365 個生活情境，每天 5 句，先聽再跟讀
+・Freerice：選單字的意思，答對一題就捐出 10 粒米
+・Games to Learn English：聽單字點圖、看圖組句子，每個遊戲只練一件事
+
+我把它們收在自己做的網站「知識烏托邦」，英文類目前有 14 個：
+https://knowtopia.csiesheep.com/tag/english/?src=fb-g-engex
+
+大家每天固定用哪個網站練英文？跟我說，我再補進去。
+
+## 國中數學討論
+
+解國中數學題時，可以搭配的免費網站，不用登入：
+
+・GeoGebra：幾何題自己作圖，拖一個點，整個圖形跟著動
+・數學腦開發中：1,914 題，每題都能看兩三種解法
+・Hsiang 的學習空間：國中老師做的，用天平理解聯立方程式
+
+我把這些收在自己做的網站「知識烏托邦」，數學類目前有 13 個：
+https://knowtopia.csiesheep.com/tag/math/?src=fb-g-jhmathtalk
+
+你們解題時還會用哪些工具？跟我說，我再補進去。
+
+## 雙語教育與英語學習
+
+同一個故事，可以用兩種語言讀的免費網站，不用登入：
+
+・香港故事書：40 個故事分成五級，每一句都能聽國語和英語
+・Literacy Cloud：各國的童書，同一本可以換好幾種語言
+・Unite for Literacy：英文圖畫書，按一下就唸，也能換別的語言來聽
+
+我把它們收在自己做的網站「知識烏托邦」的閱讀島：
+https://knowtopia.csiesheep.com/tag/reading/?src=fb-g-bilingual
+
+雙語課還會用哪些網站？跟我說，我再補進去。
+
+## 家有國中生
+
+家裡有國中生，想找不用花錢、不用登入的複習網站，可以先看這幾個：
+
+・均一教育平台：影片配練習題，不會的可以一直重看（要記錄進度才需登入）
+・英語練功總站：背單字、練聽說、寫會考考古題
+・阿特師的營養島：逛五座島弄懂消化和養分，附會考題
+・PhET：電路、浮力、原子這些模擬，拉一拉就看得懂
+
+我把這些收在自己做的網站「知識烏托邦」，也有其他科目：
+https://knowtopia.csiesheep.com/?src=fb-g-jhparent
+
+你家國中生最需要哪一科？我照著找。
+
+## 誰說學英文一定要花錢
+
+學英文不花錢，這幾個網站也不用登入：
+
+・英語練功總站：單字從 1200 字練到高中 6000 字，還有每天 5 句生活英語
+・Freerice：聯合國世界糧食計劃署做的單字題，答對一題捐 10 粒米
+・Literacy Cloud：世界各地的童書，同一本可以換成英文來讀
+
+我把免費的英文網站收成一頁，目前有 14 個：
+https://knowtopia.csiesheep.com/tag/english/?src=fb-g-freeeng
+
+你學英文最常用哪個免費網站？跟我說，我再補進去。
