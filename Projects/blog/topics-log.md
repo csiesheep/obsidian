@@ -45,6 +45,13 @@ One line per day: date | area | topic | source | post id | outcome (private / pu
 | 2026-12-29 | vibe coding | HN〈Time to DeClaude〉（de-claude.net，1,876 分、462 則；社群喊取消 Claude，主因預訓練研究封鎖與停權）＋ Anthropic〈Removing a fraud prevention test from Claude〉（882 分；12-15～12-27 桌面版不到一成帳號的裝置檢查）vs 我們綁在 Claude 上的東西：生在中國只有小傳卡 1 處呼叫（claude-haiku-5-5，失敗退回遊戲生平 §98.18）；三個 repo 2,190 commit 有 1,899 個帶 Claude 簽名；90 個排程資料夾（79 個用 Chrome）；34 skill／7 agent／27 記憶；38 個排程用 Gemini／ComfyUI；本機找不到 umber-finch 檔 | https://news.ycombinator.com/item?id=51093837 | 1050 | private, waiting for owner |
 | 2026-12-30 | tech | Sergey Tselovalnikov〈The next wave of software innovation will come from removing layers〉（12-29；HN 336 分、210 則；AI 讓跳過或自寫合身抽象變便宜；無數據）vs 生在中國：#7（10-16）單頁無框架 ES module；§88（10-20）93 請求／86 個模組小檔 → 加 esbuild 一層（c7e365d），目標同日放寬三次 ≤5→≤15→≤25→≤30，11-20 量到 31 → 圖另外算；執行時依賴 1 個（AI 小傳 SDK）、大廳 0；TEAM.md 角色＋7 agent＋34 skill = AI 旁邊長出一層 | https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers | 1054 | private, waiting for owner |
 | 2026-12-31 | games | （無外部來源，自家材料）生在中國 2026-10-20 歷史審查：92 條人生、讀 49、637 條事件；32 條＝確定錯 19／可能錯 9／可以更好 4；我分五種錯法：差一年（西元前 41/41 紅）、不看政權（遼人收北宋保甲法、當十錢）、不看城市（上海人死於 1998 洪水）、句子太早（679 年蜀道難、1133 會子）、制度變了人沒變（開豁賤籍、土改）；第三次試玩 13 局抓到元初科舉、女子捐功名；一致性等級 v3／v9／v12 讓舊網址照舊重播 | （無；china_life docs/audits/2026-10-20-history.md、design.md §51 §81 §84） | 1085 | private, waiting for owner |
+| 2027-01-01 | vibe coding | （無新聞鉤子，自家材料）生在中國 2026-10-18 凌晨 01:55–05:57：#65 首屏 56 請求／526 KB／4G 3.66 秒 → 延後載入（能按 3278→576 ms、按下到戶帖 42→3034 ms）；FE 交付單兩次「等了 3000 ms」判成環境抖動；背景預取「失敗會清掉 promise、按下時重載」；瀏覽器記住失敗的模組載入 → 預取失敗後出生鍵永遠沒反應；orchestrator 整套測試看到「8 秒沒到戶帖」→ §50「網路不穩，再按一次」重新整理同種子（failload=1）；#194 英文表重試三次、註解自認只有重新整理能救；WHATWG #6768（2021 開、2026-07-15 關，HTTP 錯誤不快取） | https://github.com/whatwg/html/issues/6768 | 1087 | private, waiting for owner |
+
+## Other candidates seen 2027-01-01 (not used)
+
+- "ChatGPT Desktop uploads local code with training and analytics off" mooth.ai (HN 1,429, 491 comments) + "Codex Desktop sends raw Git diffs to analytics" (HN 680): AI tools and data leaving the machine; overlaps post 959 (data destination) unless angle changes; not read.
+- "Tell HN: Opus 5.5 is aggressively checking licenses" (HN 757, 555 comments): refusals again; overlaps post 1034; usable only with first-hand license-check records; not read.
+- "Open Problems in History" historyproblems.com (HN 193): history research angle for 生在中國 (what the game had to guess); not read.
 
 ## Other candidates seen 2026-12-31 (not used)
 
