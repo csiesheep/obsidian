@@ -54,7 +54,7 @@ Claude、GPT、Gemini 都可以
 
 ## 第 6 棟 2027 第一款
 
-已發 2027-01-01 21:04：https://www.threads.com/@csiesheep/post/Dhp3ivHmnmx （連結：等樓熱）
+已發 2027-01-01 21:04：https://www.threads.com/@csiesheep/post/Dhp3ivHmnmx （隔天 0 人留言、19 次瀏覽；不放連結）
 
 ### 主文
 新年快樂🎉
