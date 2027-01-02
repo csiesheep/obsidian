@@ -93,9 +93,9 @@ https://knowtopia.csiesheep.com/tag/zhuyin/?src=fb-g-zhuyin
 | 國中自學網 | fb-g-jhself | https://www.facebook.com/groups/2649343238441818/permalink/29944912831791490/（公開） |
 | 英文學習交流 | fb-g-engex | https://www.facebook.com/groups/835307466837606/permalink/3014928755542122/（公開） |
 | 國中數學討論 | fb-g-jhmathtalk | https://www.facebook.com/groups/3538920289586175/permalink/4650777455067114/（公開） |
-| 雙語教育與英語學習 | fb-g-bilingual | https://www.facebook.com/groups/888646881989878/my_pending_content（等管理員核可（12/31）） |
+| 雙語教育與英語學習 | fb-g-bilingual | https://www.facebook.com/groups/888646881989878/permalink/2385452925642592/（公開） |
 | 家有國中生 | fb-g-jhparent | https://www.facebook.com/groups/359756492414361/my_pending_content（等管理員核可（12/31）） |
-| 誰說學英文一定要花錢 | fb-g-freeeng | https://www.facebook.com/groups/learnenglishlanguageeasily11/（已申請加入，等核准；還沒發） |
+| 誰說學英文一定要花錢 | fb-g-freeeng | https://www.facebook.com/groups/learnenglishlanguageeasily11/my_pending_content（加入已核准，1/1 已發，等管理員核可） |
 
 第一輪：兒童英文自學、討論（3.5 萬，https://www.facebook.com/groups/238000056834218/ ）、國中數學討論區（15 萬，只能談國中數學，https://www.facebook.com/groups/255491528925821 ）、國中小行動學習~玩數學（2,635，https://www.facebook.com/groups/878361832182959 ）
 第二輪（小羊 12/31：「你推薦的社團都promote」「現在能發的都發」，當晚發完）：陪伴小孩學英文（5.2 萬）、雙語教育與英語學習（4,116）、英文不可怕-國小討論區（3,155）、國中自學網（16.2 萬，廣告多）
